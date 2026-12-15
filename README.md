@@ -1,1102 +1,1121 @@
+========== COMPLETE PLT ==========
+00012700: 04 e0 2d e5  str       lr, [sp, #-4]!
+00012704: 04 e0 9f e5  ldr       lr, [pc, #4]
+00012708: 0e e0 8f e0  add       lr, pc, lr
+0001270C: 08 f0 be e5  ldr       pc, [lr, #8]!
+00012710: 34 53 0b 00  andeq     r5, fp, r4, lsr r3
+00012714: 00 c6 8f e2  add       ip, pc, #0, #12
+00012718: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001271C: 34 f3 bc e5  ldr       pc, [ip, #0x334]!
+00012720: 00 c6 8f e2  add       ip, pc, #0, #12
+00012724: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012728: 2c f3 bc e5  ldr       pc, [ip, #0x32c]!
+0001272C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012730: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012734: 24 f3 bc e5  ldr       pc, [ip, #0x324]!
+00012738: 00 c6 8f e2  add       ip, pc, #0, #12
+0001273C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012740: 1c f3 bc e5  ldr       pc, [ip, #0x31c]!
+00012744: 00 c6 8f e2  add       ip, pc, #0, #12
+00012748: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001274C: 14 f3 bc e5  ldr       pc, [ip, #0x314]!
+00012750: 00 c6 8f e2  add       ip, pc, #0, #12
+00012754: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012758: 0c f3 bc e5  ldr       pc, [ip, #0x30c]!
+0001275C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012760: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012764: 04 f3 bc e5  ldr       pc, [ip, #0x304]!
+00012768: 00 c6 8f e2  add       ip, pc, #0, #12
+0001276C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012770: fc f2 bc e5  ldr       pc, [ip, #0x2fc]!
+00012774: 00 c6 8f e2  add       ip, pc, #0, #12
+00012778: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001277C: f4 f2 bc e5  ldr       pc, [ip, #0x2f4]!
+00012780: 00 c6 8f e2  add       ip, pc, #0, #12
+00012784: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012788: ec f2 bc e5  ldr       pc, [ip, #0x2ec]!
+0001278C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012790: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012794: e4 f2 bc e5  ldr       pc, [ip, #0x2e4]!
+00012798: 00 c6 8f e2  add       ip, pc, #0, #12
+0001279C: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127A0: dc f2 bc e5  ldr       pc, [ip, #0x2dc]!
+000127A4: 00 c6 8f e2  add       ip, pc, #0, #12
+000127A8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127AC: d4 f2 bc e5  ldr       pc, [ip, #0x2d4]!
+000127B0: 00 c6 8f e2  add       ip, pc, #0, #12
+000127B4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127B8: cc f2 bc e5  ldr       pc, [ip, #0x2cc]!
+000127BC: 00 c6 8f e2  add       ip, pc, #0, #12
+000127C0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127C4: c4 f2 bc e5  ldr       pc, [ip, #0x2c4]!
+000127C8: 00 c6 8f e2  add       ip, pc, #0, #12
+000127CC: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127D0: bc f2 bc e5  ldr       pc, [ip, #0x2bc]!
+000127D4: 00 c6 8f e2  add       ip, pc, #0, #12
+000127D8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127DC: b4 f2 bc e5  ldr       pc, [ip, #0x2b4]!
+000127E0: 00 c6 8f e2  add       ip, pc, #0, #12
+000127E4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127E8: ac f2 bc e5  ldr       pc, [ip, #0x2ac]!
+000127EC: 00 c6 8f e2  add       ip, pc, #0, #12
+000127F0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000127F4: a4 f2 bc e5  ldr       pc, [ip, #0x2a4]!
+000127F8: 00 c6 8f e2  add       ip, pc, #0, #12
+000127FC: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012800: 9c f2 bc e5  ldr       pc, [ip, #0x29c]!
+00012804: 00 c6 8f e2  add       ip, pc, #0, #12
+00012808: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001280C: 94 f2 bc e5  ldr       pc, [ip, #0x294]!
+00012810: 00 c6 8f e2  add       ip, pc, #0, #12
+00012814: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012818: 8c f2 bc e5  ldr       pc, [ip, #0x28c]!
+0001281C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012820: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012824: 84 f2 bc e5  ldr       pc, [ip, #0x284]!
+00012828: 00 c6 8f e2  add       ip, pc, #0, #12
+0001282C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012830: 7c f2 bc e5  ldr       pc, [ip, #0x27c]!
+00012834: 00 c6 8f e2  add       ip, pc, #0, #12
+00012838: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001283C: 74 f2 bc e5  ldr       pc, [ip, #0x274]!
+00012840: 00 c6 8f e2  add       ip, pc, #0, #12
+00012844: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012848: 6c f2 bc e5  ldr       pc, [ip, #0x26c]!
+0001284C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012850: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012854: 64 f2 bc e5  ldr       pc, [ip, #0x264]!
+00012858: 00 c6 8f e2  add       ip, pc, #0, #12
+0001285C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012860: 5c f2 bc e5  ldr       pc, [ip, #0x25c]!
+00012864: 00 c6 8f e2  add       ip, pc, #0, #12
+00012868: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001286C: 54 f2 bc e5  ldr       pc, [ip, #0x254]!
+00012870: 00 c6 8f e2  add       ip, pc, #0, #12
+00012874: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012878: 4c f2 bc e5  ldr       pc, [ip, #0x24c]!
+0001287C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012880: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012884: 44 f2 bc e5  ldr       pc, [ip, #0x244]!
+00012888: 00 c6 8f e2  add       ip, pc, #0, #12
+0001288C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012890: 3c f2 bc e5  ldr       pc, [ip, #0x23c]!
+00012894: 00 c6 8f e2  add       ip, pc, #0, #12
+00012898: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001289C: 34 f2 bc e5  ldr       pc, [ip, #0x234]!
+000128A0: 00 c6 8f e2  add       ip, pc, #0, #12
+000128A4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128A8: 2c f2 bc e5  ldr       pc, [ip, #0x22c]!
+000128AC: 00 c6 8f e2  add       ip, pc, #0, #12
+000128B0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128B4: 24 f2 bc e5  ldr       pc, [ip, #0x224]!
+000128B8: 00 c6 8f e2  add       ip, pc, #0, #12
+000128BC: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128C0: 1c f2 bc e5  ldr       pc, [ip, #0x21c]!
+000128C4: 00 c6 8f e2  add       ip, pc, #0, #12
+000128C8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128CC: 14 f2 bc e5  ldr       pc, [ip, #0x214]!
+000128D0: 00 c6 8f e2  add       ip, pc, #0, #12
+000128D4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128D8: 0c f2 bc e5  ldr       pc, [ip, #0x20c]!
+000128DC: 00 c6 8f e2  add       ip, pc, #0, #12
+000128E0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128E4: 04 f2 bc e5  ldr       pc, [ip, #0x204]!
+000128E8: 00 c6 8f e2  add       ip, pc, #0, #12
+000128EC: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128F0: fc f1 bc e5  ldr       pc, [ip, #0x1fc]!
+000128F4: 00 c6 8f e2  add       ip, pc, #0, #12
+000128F8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000128FC: f4 f1 bc e5  ldr       pc, [ip, #0x1f4]!
+00012900: 00 c6 8f e2  add       ip, pc, #0, #12
+00012904: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012908: ec f1 bc e5  ldr       pc, [ip, #0x1ec]!
+0001290C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012910: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012914: e4 f1 bc e5  ldr       pc, [ip, #0x1e4]!
+00012918: 00 c6 8f e2  add       ip, pc, #0, #12
+0001291C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012920: dc f1 bc e5  ldr       pc, [ip, #0x1dc]!
+00012924: 00 c6 8f e2  add       ip, pc, #0, #12
+00012928: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001292C: d4 f1 bc e5  ldr       pc, [ip, #0x1d4]!
+00012930: 00 c6 8f e2  add       ip, pc, #0, #12
+00012934: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012938: cc f1 bc e5  ldr       pc, [ip, #0x1cc]!
+0001293C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012940: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012944: c4 f1 bc e5  ldr       pc, [ip, #0x1c4]!
+00012948: 00 c6 8f e2  add       ip, pc, #0, #12
+0001294C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012950: bc f1 bc e5  ldr       pc, [ip, #0x1bc]!
+00012954: 00 c6 8f e2  add       ip, pc, #0, #12
+00012958: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001295C: b4 f1 bc e5  ldr       pc, [ip, #0x1b4]!
+00012960: 00 c6 8f e2  add       ip, pc, #0, #12
+00012964: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012968: ac f1 bc e5  ldr       pc, [ip, #0x1ac]!
+0001296C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012970: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012974: a4 f1 bc e5  ldr       pc, [ip, #0x1a4]!
+00012978: 00 c6 8f e2  add       ip, pc, #0, #12
+0001297C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012980: 9c f1 bc e5  ldr       pc, [ip, #0x19c]!
+00012984: 00 c6 8f e2  add       ip, pc, #0, #12
+00012988: b5 ca 8c e2  add       ip, ip, #0xb5000
+0001298C: 94 f1 bc e5  ldr       pc, [ip, #0x194]!
+00012990: 00 c6 8f e2  add       ip, pc, #0, #12
+00012994: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012998: 8c f1 bc e5  ldr       pc, [ip, #0x18c]!
+0001299C: 00 c6 8f e2  add       ip, pc, #0, #12
+000129A0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129A4: 84 f1 bc e5  ldr       pc, [ip, #0x184]!
+000129A8: 00 c6 8f e2  add       ip, pc, #0, #12
+000129AC: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129B0: 7c f1 bc e5  ldr       pc, [ip, #0x17c]!
+000129B4: 00 c6 8f e2  add       ip, pc, #0, #12
+000129B8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129BC: 74 f1 bc e5  ldr       pc, [ip, #0x174]!
+000129C0: 00 c6 8f e2  add       ip, pc, #0, #12
+000129C4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129C8: 6c f1 bc e5  ldr       pc, [ip, #0x16c]!
+000129CC: 00 c6 8f e2  add       ip, pc, #0, #12
+000129D0: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129D4: 64 f1 bc e5  ldr       pc, [ip, #0x164]!
+000129D8: 00 c6 8f e2  add       ip, pc, #0, #12
+000129DC: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129E0: 5c f1 bc e5  ldr       pc, [ip, #0x15c]!
+000129E4: 00 c6 8f e2  add       ip, pc, #0, #12
+000129E8: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129EC: 54 f1 bc e5  ldr       pc, [ip, #0x154]!
+000129F0: 00 c6 8f e2  add       ip, pc, #0, #12
+000129F4: b5 ca 8c e2  add       ip, ip, #0xb5000
+000129F8: 4c f1 bc e5  ldr       pc, [ip, #0x14c]!
+000129FC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A00: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A04: 44 f1 bc e5  ldr       pc, [ip, #0x144]!
+00012A08: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A0C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A10: 3c f1 bc e5  ldr       pc, [ip, #0x13c]!
+00012A14: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A18: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A1C: 34 f1 bc e5  ldr       pc, [ip, #0x134]!
+00012A20: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A24: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A28: 2c f1 bc e5  ldr       pc, [ip, #0x12c]!
+00012A2C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A30: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A34: 24 f1 bc e5  ldr       pc, [ip, #0x124]!
+00012A38: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A3C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A40: 1c f1 bc e5  ldr       pc, [ip, #0x11c]!
+00012A44: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A48: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A4C: 14 f1 bc e5  ldr       pc, [ip, #0x114]!
+00012A50: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A54: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A58: 0c f1 bc e5  ldr       pc, [ip, #0x10c]!
+00012A5C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A60: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A64: 04 f1 bc e5  ldr       pc, [ip, #0x104]!
+00012A68: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A6C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A70: fc f0 bc e5  ldr       pc, [ip, #0xfc]!
+00012A74: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A78: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A7C: f4 f0 bc e5  ldr       pc, [ip, #0xf4]!
+00012A80: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A84: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A88: ec f0 bc e5  ldr       pc, [ip, #0xec]!
+00012A8C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A90: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012A94: e4 f0 bc e5  ldr       pc, [ip, #0xe4]!
+00012A98: 00 c6 8f e2  add       ip, pc, #0, #12
+00012A9C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AA0: dc f0 bc e5  ldr       pc, [ip, #0xdc]!
+00012AA4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AA8: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AAC: d4 f0 bc e5  ldr       pc, [ip, #0xd4]!
+00012AB0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AB4: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AB8: cc f0 bc e5  ldr       pc, [ip, #0xcc]!
+00012ABC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AC0: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AC4: c4 f0 bc e5  ldr       pc, [ip, #0xc4]!
+00012AC8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012ACC: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AD0: bc f0 bc e5  ldr       pc, [ip, #0xbc]!
+00012AD4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AD8: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012ADC: b4 f0 bc e5  ldr       pc, [ip, #0xb4]!
+00012AE0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AE4: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AE8: ac f0 bc e5  ldr       pc, [ip, #0xac]!
+00012AEC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AF0: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012AF4: a4 f0 bc e5  ldr       pc, [ip, #0xa4]!
+00012AF8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012AFC: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B00: 9c f0 bc e5  ldr       pc, [ip, #0x9c]!
+00012B04: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B08: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B0C: 94 f0 bc e5  ldr       pc, [ip, #0x94]!
+00012B10: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B14: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B18: 8c f0 bc e5  ldr       pc, [ip, #0x8c]!
+00012B1C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B20: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B24: 84 f0 bc e5  ldr       pc, [ip, #0x84]!
+00012B28: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B2C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B30: 7c f0 bc e5  ldr       pc, [ip, #0x7c]!
+00012B34: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B38: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B3C: 74 f0 bc e5  ldr       pc, [ip, #0x74]!
+00012B40: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B44: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B48: 6c f0 bc e5  ldr       pc, [ip, #0x6c]!
+00012B4C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B50: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B54: 64 f0 bc e5  ldr       pc, [ip, #0x64]!
+00012B58: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B5C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B60: 5c f0 bc e5  ldr       pc, [ip, #0x5c]!
+00012B64: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B68: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B6C: 54 f0 bc e5  ldr       pc, [ip, #0x54]!
+00012B70: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B74: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B78: 4c f0 bc e5  ldr       pc, [ip, #0x4c]!
+00012B7C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B80: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B84: 44 f0 bc e5  ldr       pc, [ip, #0x44]!
+00012B88: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B8C: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B90: 3c f0 bc e5  ldr       pc, [ip, #0x3c]!
+00012B94: 00 c6 8f e2  add       ip, pc, #0, #12
+00012B98: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012B9C: 34 f0 bc e5  ldr       pc, [ip, #0x34]!
+00012BA0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BA4: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BA8: 2c f0 bc e5  ldr       pc, [ip, #0x2c]!
+00012BAC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BB0: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BB4: 24 f0 bc e5  ldr       pc, [ip, #0x24]!
+00012BB8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BBC: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BC0: 1c f0 bc e5  ldr       pc, [ip, #0x1c]!
+00012BC4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BC8: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BCC: 14 f0 bc e5  ldr       pc, [ip, #0x14]!
+00012BD0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BD4: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BD8: 0c f0 bc e5  ldr       pc, [ip, #0xc]!
+00012BDC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BE0: b5 ca 8c e2  add       ip, ip, #0xb5000
+00012BE4: 04 f0 bc e5  ldr       pc, [ip, #4]!
+00012BE8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BEC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012BF0: fc ff bc e5  ldr       pc, [ip, #0xffc]!
+00012BF4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012BF8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012BFC: f4 ff bc e5  ldr       pc, [ip, #0xff4]!
+00012C00: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C04: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C08: ec ff bc e5  ldr       pc, [ip, #0xfec]!
+00012C0C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C10: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C14: e4 ff bc e5  ldr       pc, [ip, #0xfe4]!
+00012C18: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C1C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C20: dc ff bc e5  ldr       pc, [ip, #0xfdc]!
+00012C24: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C28: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C2C: d4 ff bc e5  ldr       pc, [ip, #0xfd4]!
+00012C30: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C34: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C38: cc ff bc e5  ldr       pc, [ip, #0xfcc]!
+00012C3C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C40: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C44: c4 ff bc e5  ldr       pc, [ip, #0xfc4]!
+00012C48: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C4C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C50: bc ff bc e5  ldr       pc, [ip, #0xfbc]!
+00012C54: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C58: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C5C: b4 ff bc e5  ldr       pc, [ip, #0xfb4]!
+00012C60: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C64: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C68: ac ff bc e5  ldr       pc, [ip, #0xfac]!
+00012C6C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C70: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C74: a4 ff bc e5  ldr       pc, [ip, #0xfa4]!
+00012C78: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C7C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C80: 9c ff bc e5  ldr       pc, [ip, #0xf9c]!
+00012C84: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C88: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C8C: 94 ff bc e5  ldr       pc, [ip, #0xf94]!
+00012C90: 00 c6 8f e2  add       ip, pc, #0, #12
+00012C94: b4 ca 8c e2  add       ip, ip, #180, #20
+00012C98: 8c ff bc e5  ldr       pc, [ip, #0xf8c]!
+00012C9C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CA0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CA4: 84 ff bc e5  ldr       pc, [ip, #0xf84]!
+00012CA8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CAC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CB0: 7c ff bc e5  ldr       pc, [ip, #0xf7c]!
+00012CB4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CB8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CBC: 74 ff bc e5  ldr       pc, [ip, #0xf74]!
+00012CC0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CC4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CC8: 6c ff bc e5  ldr       pc, [ip, #0xf6c]!
+00012CCC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CD0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CD4: 64 ff bc e5  ldr       pc, [ip, #0xf64]!
+00012CD8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CDC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CE0: 5c ff bc e5  ldr       pc, [ip, #0xf5c]!
+00012CE4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CE8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CEC: 54 ff bc e5  ldr       pc, [ip, #0xf54]!
+00012CF0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012CF4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012CF8: 4c ff bc e5  ldr       pc, [ip, #0xf4c]!
+00012CFC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D00: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D04: 44 ff bc e5  ldr       pc, [ip, #0xf44]!
+00012D08: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D0C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D10: 3c ff bc e5  ldr       pc, [ip, #0xf3c]!
+00012D14: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D18: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D1C: 34 ff bc e5  ldr       pc, [ip, #0xf34]!
+00012D20: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D24: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D28: 2c ff bc e5  ldr       pc, [ip, #0xf2c]!
+00012D2C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D30: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D34: 24 ff bc e5  ldr       pc, [ip, #0xf24]!
+00012D38: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D3C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D40: 1c ff bc e5  ldr       pc, [ip, #0xf1c]!
+00012D44: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D48: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D4C: 14 ff bc e5  ldr       pc, [ip, #0xf14]!
+00012D50: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D54: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D58: 0c ff bc e5  ldr       pc, [ip, #0xf0c]!
+00012D5C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D60: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D64: 04 ff bc e5  ldr       pc, [ip, #0xf04]!
+00012D68: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D6C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D70: fc fe bc e5  ldr       pc, [ip, #0xefc]!
+00012D74: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D78: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D7C: f4 fe bc e5  ldr       pc, [ip, #0xef4]!
+00012D80: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D84: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D88: ec fe bc e5  ldr       pc, [ip, #0xeec]!
+00012D8C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D90: b4 ca 8c e2  add       ip, ip, #180, #20
+00012D94: e4 fe bc e5  ldr       pc, [ip, #0xee4]!
+00012D98: 00 c6 8f e2  add       ip, pc, #0, #12
+00012D9C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DA0: dc fe bc e5  ldr       pc, [ip, #0xedc]!
+00012DA4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DA8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DAC: d4 fe bc e5  ldr       pc, [ip, #0xed4]!
+00012DB0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DB4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DB8: cc fe bc e5  ldr       pc, [ip, #0xecc]!
+00012DBC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DC0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DC4: c4 fe bc e5  ldr       pc, [ip, #0xec4]!
+00012DC8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DCC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DD0: bc fe bc e5  ldr       pc, [ip, #0xebc]!
+00012DD4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DD8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DDC: b4 fe bc e5  ldr       pc, [ip, #0xeb4]!
+00012DE0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DE4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DE8: ac fe bc e5  ldr       pc, [ip, #0xeac]!
+00012DEC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DF0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012DF4: a4 fe bc e5  ldr       pc, [ip, #0xea4]!
+00012DF8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012DFC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E00: 9c fe bc e5  ldr       pc, [ip, #0xe9c]!
+00012E04: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E08: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E0C: 94 fe bc e5  ldr       pc, [ip, #0xe94]!
+00012E10: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E14: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E18: 8c fe bc e5  ldr       pc, [ip, #0xe8c]!
+00012E1C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E20: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E24: 84 fe bc e5  ldr       pc, [ip, #0xe84]!
+00012E28: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E2C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E30: 7c fe bc e5  ldr       pc, [ip, #0xe7c]!
+00012E34: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E38: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E3C: 74 fe bc e5  ldr       pc, [ip, #0xe74]!
+00012E40: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E44: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E48: 6c fe bc e5  ldr       pc, [ip, #0xe6c]!
+00012E4C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E50: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E54: 64 fe bc e5  ldr       pc, [ip, #0xe64]!
+00012E58: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E5C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E60: 5c fe bc e5  ldr       pc, [ip, #0xe5c]!
+00012E64: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E68: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E6C: 54 fe bc e5  ldr       pc, [ip, #0xe54]!
+00012E70: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E74: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E78: 4c fe bc e5  ldr       pc, [ip, #0xe4c]!
+00012E7C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E80: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E84: 44 fe bc e5  ldr       pc, [ip, #0xe44]!
+00012E88: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E8C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E90: 3c fe bc e5  ldr       pc, [ip, #0xe3c]!
+00012E94: 00 c6 8f e2  add       ip, pc, #0, #12
+00012E98: b4 ca 8c e2  add       ip, ip, #180, #20
+00012E9C: 34 fe bc e5  ldr       pc, [ip, #0xe34]!
+00012EA0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EA4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EA8: 2c fe bc e5  ldr       pc, [ip, #0xe2c]!
+00012EAC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EB0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EB4: 24 fe bc e5  ldr       pc, [ip, #0xe24]!
+00012EB8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EBC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EC0: 1c fe bc e5  ldr       pc, [ip, #0xe1c]!
+00012EC4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EC8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012ECC: 14 fe bc e5  ldr       pc, [ip, #0xe14]!
+00012ED0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012ED4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012ED8: 0c fe bc e5  ldr       pc, [ip, #0xe0c]!
+00012EDC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EE0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EE4: 04 fe bc e5  ldr       pc, [ip, #0xe04]!
+00012EE8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EEC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EF0: fc fd bc e5  ldr       pc, [ip, #0xdfc]!
+00012EF4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012EF8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012EFC: f4 fd bc e5  ldr       pc, [ip, #0xdf4]!
+00012F00: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F04: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F08: ec fd bc e5  ldr       pc, [ip, #0xdec]!
+00012F0C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F10: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F14: e4 fd bc e5  ldr       pc, [ip, #0xde4]!
+00012F18: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F1C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F20: dc fd bc e5  ldr       pc, [ip, #0xddc]!
+00012F24: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F28: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F2C: d4 fd bc e5  ldr       pc, [ip, #0xdd4]!
+00012F30: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F34: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F38: cc fd bc e5  ldr       pc, [ip, #0xdcc]!
+00012F3C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F40: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F44: c4 fd bc e5  ldr       pc, [ip, #0xdc4]!
+00012F48: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F4C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F50: bc fd bc e5  ldr       pc, [ip, #0xdbc]!
+00012F54: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F58: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F5C: b4 fd bc e5  ldr       pc, [ip, #0xdb4]!
+00012F60: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F64: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F68: ac fd bc e5  ldr       pc, [ip, #0xdac]!
+00012F6C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F70: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F74: a4 fd bc e5  ldr       pc, [ip, #0xda4]!
+00012F78: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F7C: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F80: 9c fd bc e5  ldr       pc, [ip, #0xd9c]!
+00012F84: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F88: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F8C: 94 fd bc e5  ldr       pc, [ip, #0xd94]!
+00012F90: 00 c6 8f e2  add       ip, pc, #0, #12
+00012F94: b4 ca 8c e2  add       ip, ip, #180, #20
+00012F98: 8c fd bc e5  ldr       pc, [ip, #0xd8c]!
+00012F9C: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FA0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FA4: 84 fd bc e5  ldr       pc, [ip, #0xd84]!
+00012FA8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FAC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FB0: 7c fd bc e5  ldr       pc, [ip, #0xd7c]!
+00012FB4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FB8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FBC: 74 fd bc e5  ldr       pc, [ip, #0xd74]!
+00012FC0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FC4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FC8: 6c fd bc e5  ldr       pc, [ip, #0xd6c]!
+00012FCC: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FD0: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FD4: 64 fd bc e5  ldr       pc, [ip, #0xd64]!
+00012FD8: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FDC: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FE0: 5c fd bc e5  ldr       pc, [ip, #0xd5c]!
+00012FE4: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FE8: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FEC: 54 fd bc e5  ldr       pc, [ip, #0xd54]!
+00012FF0: 00 c6 8f e2  add       ip, pc, #0, #12
+00012FF4: b4 ca 8c e2  add       ip, ip, #180, #20
+00012FF8: 4c fd bc e5  ldr       pc, [ip, #0xd4c]!
+00012FFC: 00 c6 8f e2  add       ip, pc, #0, #12
+00013000: b4 ca 8c e2  add       ip, ip, #180, #20
+00013004: 44 fd bc e5  ldr       pc, [ip, #0xd44]!
+00013008: 00 c6 8f e2  add       ip, pc, #0, #12
+0001300C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013010: 3c fd bc e5  ldr       pc, [ip, #0xd3c]!
+00013014: 00 c6 8f e2  add       ip, pc, #0, #12
+00013018: b4 ca 8c e2  add       ip, ip, #180, #20
+0001301C: 34 fd bc e5  ldr       pc, [ip, #0xd34]!
+00013020: 00 c6 8f e2  add       ip, pc, #0, #12
+00013024: b4 ca 8c e2  add       ip, ip, #180, #20
+00013028: 2c fd bc e5  ldr       pc, [ip, #0xd2c]!
+0001302C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013030: b4 ca 8c e2  add       ip, ip, #180, #20
+00013034: 24 fd bc e5  ldr       pc, [ip, #0xd24]!
+00013038: 00 c6 8f e2  add       ip, pc, #0, #12
+0001303C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013040: 1c fd bc e5  ldr       pc, [ip, #0xd1c]!
+00013044: 00 c6 8f e2  add       ip, pc, #0, #12
+00013048: b4 ca 8c e2  add       ip, ip, #180, #20
+0001304C: 14 fd bc e5  ldr       pc, [ip, #0xd14]!
+00013050: 00 c6 8f e2  add       ip, pc, #0, #12
+00013054: b4 ca 8c e2  add       ip, ip, #180, #20
+00013058: 0c fd bc e5  ldr       pc, [ip, #0xd0c]!
+0001305C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013060: b4 ca 8c e2  add       ip, ip, #180, #20
+00013064: 04 fd bc e5  ldr       pc, [ip, #0xd04]!
+00013068: 00 c6 8f e2  add       ip, pc, #0, #12
+0001306C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013070: fc fc bc e5  ldr       pc, [ip, #0xcfc]!
+00013074: 00 c6 8f e2  add       ip, pc, #0, #12
+00013078: b4 ca 8c e2  add       ip, ip, #180, #20
+0001307C: f4 fc bc e5  ldr       pc, [ip, #0xcf4]!
+00013080: 00 c6 8f e2  add       ip, pc, #0, #12
+00013084: b4 ca 8c e2  add       ip, ip, #180, #20
+00013088: ec fc bc e5  ldr       pc, [ip, #0xcec]!
+0001308C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013090: b4 ca 8c e2  add       ip, ip, #180, #20
+00013094: e4 fc bc e5  ldr       pc, [ip, #0xce4]!
+00013098: 00 c6 8f e2  add       ip, pc, #0, #12
+0001309C: b4 ca 8c e2  add       ip, ip, #180, #20
+000130A0: dc fc bc e5  ldr       pc, [ip, #0xcdc]!
+000130A4: 00 c6 8f e2  add       ip, pc, #0, #12
+000130A8: b4 ca 8c e2  add       ip, ip, #180, #20
+000130AC: d4 fc bc e5  ldr       pc, [ip, #0xcd4]!
+000130B0: 00 c6 8f e2  add       ip, pc, #0, #12
+000130B4: b4 ca 8c e2  add       ip, ip, #180, #20
+000130B8: cc fc bc e5  ldr       pc, [ip, #0xccc]!
+000130BC: 00 c6 8f e2  add       ip, pc, #0, #12
+000130C0: b4 ca 8c e2  add       ip, ip, #180, #20
+000130C4: c4 fc bc e5  ldr       pc, [ip, #0xcc4]!
+000130C8: 00 c6 8f e2  add       ip, pc, #0, #12
+000130CC: b4 ca 8c e2  add       ip, ip, #180, #20
+000130D0: bc fc bc e5  ldr       pc, [ip, #0xcbc]!
+000130D4: 00 c6 8f e2  add       ip, pc, #0, #12
+000130D8: b4 ca 8c e2  add       ip, ip, #180, #20
+000130DC: b4 fc bc e5  ldr       pc, [ip, #0xcb4]!
+000130E0: 00 c6 8f e2  add       ip, pc, #0, #12
+000130E4: b4 ca 8c e2  add       ip, ip, #180, #20
+000130E8: ac fc bc e5  ldr       pc, [ip, #0xcac]!
+000130EC: 00 c6 8f e2  add       ip, pc, #0, #12
+000130F0: b4 ca 8c e2  add       ip, ip, #180, #20
+000130F4: a4 fc bc e5  ldr       pc, [ip, #0xca4]!
+000130F8: 00 c6 8f e2  add       ip, pc, #0, #12
+000130FC: b4 ca 8c e2  add       ip, ip, #180, #20
+00013100: 9c fc bc e5  ldr       pc, [ip, #0xc9c]!
+00013104: 00 c6 8f e2  add       ip, pc, #0, #12
+00013108: b4 ca 8c e2  add       ip, ip, #180, #20
+0001310C: 94 fc bc e5  ldr       pc, [ip, #0xc94]!
+00013110: 00 c6 8f e2  add       ip, pc, #0, #12
+00013114: b4 ca 8c e2  add       ip, ip, #180, #20
+00013118: 8c fc bc e5  ldr       pc, [ip, #0xc8c]!
+0001311C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013120: b4 ca 8c e2  add       ip, ip, #180, #20
+00013124: 84 fc bc e5  ldr       pc, [ip, #0xc84]!
+00013128: 00 c6 8f e2  add       ip, pc, #0, #12
+0001312C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013130: 7c fc bc e5  ldr       pc, [ip, #0xc7c]!
+00013134: 00 c6 8f e2  add       ip, pc, #0, #12
+00013138: b4 ca 8c e2  add       ip, ip, #180, #20
+0001313C: 74 fc bc e5  ldr       pc, [ip, #0xc74]!
+00013140: 00 c6 8f e2  add       ip, pc, #0, #12
+00013144: b4 ca 8c e2  add       ip, ip, #180, #20
+00013148: 6c fc bc e5  ldr       pc, [ip, #0xc6c]!
+0001314C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013150: b4 ca 8c e2  add       ip, ip, #180, #20
+00013154: 64 fc bc e5  ldr       pc, [ip, #0xc64]!
+00013158: 00 c6 8f e2  add       ip, pc, #0, #12
+0001315C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013160: 5c fc bc e5  ldr       pc, [ip, #0xc5c]!
+00013164: 00 c6 8f e2  add       ip, pc, #0, #12
+00013168: b4 ca 8c e2  add       ip, ip, #180, #20
+0001316C: 54 fc bc e5  ldr       pc, [ip, #0xc54]!
+00013170: 00 c6 8f e2  add       ip, pc, #0, #12
+00013174: b4 ca 8c e2  add       ip, ip, #180, #20
+00013178: 4c fc bc e5  ldr       pc, [ip, #0xc4c]!
+0001317C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013180: b4 ca 8c e2  add       ip, ip, #180, #20
+00013184: 44 fc bc e5  ldr       pc, [ip, #0xc44]!
+00013188: 00 c6 8f e2  add       ip, pc, #0, #12
+0001318C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013190: 3c fc bc e5  ldr       pc, [ip, #0xc3c]!
+00013194: 00 c6 8f e2  add       ip, pc, #0, #12
+00013198: b4 ca 8c e2  add       ip, ip, #180, #20
+0001319C: 34 fc bc e5  ldr       pc, [ip, #0xc34]!
+000131A0: 00 c6 8f e2  add       ip, pc, #0, #12
+000131A4: b4 ca 8c e2  add       ip, ip, #180, #20
+000131A8: 2c fc bc e5  ldr       pc, [ip, #0xc2c]!
+000131AC: 00 c6 8f e2  add       ip, pc, #0, #12
+000131B0: b4 ca 8c e2  add       ip, ip, #180, #20
+000131B4: 24 fc bc e5  ldr       pc, [ip, #0xc24]!
+000131B8: 00 c6 8f e2  add       ip, pc, #0, #12
+000131BC: b4 ca 8c e2  add       ip, ip, #180, #20
+000131C0: 1c fc bc e5  ldr       pc, [ip, #0xc1c]!
+000131C4: 00 c6 8f e2  add       ip, pc, #0, #12
+000131C8: b4 ca 8c e2  add       ip, ip, #180, #20
+000131CC: 14 fc bc e5  ldr       pc, [ip, #0xc14]!
+000131D0: 00 c6 8f e2  add       ip, pc, #0, #12
+000131D4: b4 ca 8c e2  add       ip, ip, #180, #20
+000131D8: 0c fc bc e5  ldr       pc, [ip, #0xc0c]!
+000131DC: 00 c6 8f e2  add       ip, pc, #0, #12
+000131E0: b4 ca 8c e2  add       ip, ip, #180, #20
+000131E4: 04 fc bc e5  ldr       pc, [ip, #0xc04]!
+000131E8: 00 c6 8f e2  add       ip, pc, #0, #12
+000131EC: b4 ca 8c e2  add       ip, ip, #180, #20
+000131F0: fc fb bc e5  ldr       pc, [ip, #0xbfc]!
+000131F4: 00 c6 8f e2  add       ip, pc, #0, #12
+000131F8: b4 ca 8c e2  add       ip, ip, #180, #20
+000131FC: f4 fb bc e5  ldr       pc, [ip, #0xbf4]!
+00013200: 00 c6 8f e2  add       ip, pc, #0, #12
+00013204: b4 ca 8c e2  add       ip, ip, #180, #20
+00013208: ec fb bc e5  ldr       pc, [ip, #0xbec]!
+0001320C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013210: b4 ca 8c e2  add       ip, ip, #180, #20
+00013214: e4 fb bc e5  ldr       pc, [ip, #0xbe4]!
+00013218: 00 c6 8f e2  add       ip, pc, #0, #12
+0001321C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013220: dc fb bc e5  ldr       pc, [ip, #0xbdc]!
+00013224: 00 c6 8f e2  add       ip, pc, #0, #12
+00013228: b4 ca 8c e2  add       ip, ip, #180, #20
+0001322C: d4 fb bc e5  ldr       pc, [ip, #0xbd4]!
+00013230: 00 c6 8f e2  add       ip, pc, #0, #12
+00013234: b4 ca 8c e2  add       ip, ip, #180, #20
+00013238: cc fb bc e5  ldr       pc, [ip, #0xbcc]!
+0001323C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013240: b4 ca 8c e2  add       ip, ip, #180, #20
+00013244: c4 fb bc e5  ldr       pc, [ip, #0xbc4]!
+00013248: 00 c6 8f e2  add       ip, pc, #0, #12
+0001324C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013250: bc fb bc e5  ldr       pc, [ip, #0xbbc]!
+00013254: 00 c6 8f e2  add       ip, pc, #0, #12
+00013258: b4 ca 8c e2  add       ip, ip, #180, #20
+0001325C: b4 fb bc e5  ldr       pc, [ip, #0xbb4]!
+00013260: 00 c6 8f e2  add       ip, pc, #0, #12
+00013264: b4 ca 8c e2  add       ip, ip, #180, #20
+00013268: ac fb bc e5  ldr       pc, [ip, #0xbac]!
+0001326C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013270: b4 ca 8c e2  add       ip, ip, #180, #20
+00013274: a4 fb bc e5  ldr       pc, [ip, #0xba4]!
+00013278: 00 c6 8f e2  add       ip, pc, #0, #12
+0001327C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013280: 9c fb bc e5  ldr       pc, [ip, #0xb9c]!
+00013284: 00 c6 8f e2  add       ip, pc, #0, #12
+00013288: b4 ca 8c e2  add       ip, ip, #180, #20
+0001328C: 94 fb bc e5  ldr       pc, [ip, #0xb94]!
+00013290: 00 c6 8f e2  add       ip, pc, #0, #12
+00013294: b4 ca 8c e2  add       ip, ip, #180, #20
+00013298: 8c fb bc e5  ldr       pc, [ip, #0xb8c]!
+0001329C: 00 c6 8f e2  add       ip, pc, #0, #12
+000132A0: b4 ca 8c e2  add       ip, ip, #180, #20
+000132A4: 84 fb bc e5  ldr       pc, [ip, #0xb84]!
+000132A8: 00 c6 8f e2  add       ip, pc, #0, #12
+000132AC: b4 ca 8c e2  add       ip, ip, #180, #20
+000132B0: 7c fb bc e5  ldr       pc, [ip, #0xb7c]!
+000132B4: 00 c6 8f e2  add       ip, pc, #0, #12
+000132B8: b4 ca 8c e2  add       ip, ip, #180, #20
+000132BC: 74 fb bc e5  ldr       pc, [ip, #0xb74]!
+000132C0: 00 c6 8f e2  add       ip, pc, #0, #12
+000132C4: b4 ca 8c e2  add       ip, ip, #180, #20
+000132C8: 6c fb bc e5  ldr       pc, [ip, #0xb6c]!
+000132CC: 00 c6 8f e2  add       ip, pc, #0, #12
+000132D0: b4 ca 8c e2  add       ip, ip, #180, #20
+000132D4: 64 fb bc e5  ldr       pc, [ip, #0xb64]!
+000132D8: 00 c6 8f e2  add       ip, pc, #0, #12
+000132DC: b4 ca 8c e2  add       ip, ip, #180, #20
+000132E0: 5c fb bc e5  ldr       pc, [ip, #0xb5c]!
+000132E4: 00 c6 8f e2  add       ip, pc, #0, #12
+000132E8: b4 ca 8c e2  add       ip, ip, #180, #20
+000132EC: 54 fb bc e5  ldr       pc, [ip, #0xb54]!
+000132F0: 00 c6 8f e2  add       ip, pc, #0, #12
+000132F4: b4 ca 8c e2  add       ip, ip, #180, #20
+000132F8: 4c fb bc e5  ldr       pc, [ip, #0xb4c]!
+000132FC: 00 c6 8f e2  add       ip, pc, #0, #12
+00013300: b4 ca 8c e2  add       ip, ip, #180, #20
+00013304: 44 fb bc e5  ldr       pc, [ip, #0xb44]!
+00013308: 00 c6 8f e2  add       ip, pc, #0, #12
+0001330C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013310: 3c fb bc e5  ldr       pc, [ip, #0xb3c]!
+00013314: 00 c6 8f e2  add       ip, pc, #0, #12
+00013318: b4 ca 8c e2  add       ip, ip, #180, #20
+0001331C: 34 fb bc e5  ldr       pc, [ip, #0xb34]!
+00013320: 00 c6 8f e2  add       ip, pc, #0, #12
+00013324: b4 ca 8c e2  add       ip, ip, #180, #20
+00013328: 2c fb bc e5  ldr       pc, [ip, #0xb2c]!
+0001332C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013330: b4 ca 8c e2  add       ip, ip, #180, #20
+00013334: 24 fb bc e5  ldr       pc, [ip, #0xb24]!
+00013338: 00 c6 8f e2  add       ip, pc, #0, #12
+0001333C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013340: 1c fb bc e5  ldr       pc, [ip, #0xb1c]!
+00013344: 00 c6 8f e2  add       ip, pc, #0, #12
+00013348: b4 ca 8c e2  add       ip, ip, #180, #20
+0001334C: 14 fb bc e5  ldr       pc, [ip, #0xb14]!
+00013350: 00 c6 8f e2  add       ip, pc, #0, #12
+00013354: b4 ca 8c e2  add       ip, ip, #180, #20
+00013358: 0c fb bc e5  ldr       pc, [ip, #0xb0c]!
+0001335C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013360: b4 ca 8c e2  add       ip, ip, #180, #20
+00013364: 04 fb bc e5  ldr       pc, [ip, #0xb04]!
+00013368: 00 c6 8f e2  add       ip, pc, #0, #12
+0001336C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013370: fc fa bc e5  ldr       pc, [ip, #0xafc]!
+00013374: 00 c6 8f e2  add       ip, pc, #0, #12
+00013378: b4 ca 8c e2  add       ip, ip, #180, #20
+0001337C: f4 fa bc e5  ldr       pc, [ip, #0xaf4]!
+00013380: 00 c6 8f e2  add       ip, pc, #0, #12
+00013384: b4 ca 8c e2  add       ip, ip, #180, #20
+00013388: ec fa bc e5  ldr       pc, [ip, #0xaec]!
+0001338C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013390: b4 ca 8c e2  add       ip, ip, #180, #20
+00013394: e4 fa bc e5  ldr       pc, [ip, #0xae4]!
+00013398: 00 c6 8f e2  add       ip, pc, #0, #12
+0001339C: b4 ca 8c e2  add       ip, ip, #180, #20
+000133A0: dc fa bc e5  ldr       pc, [ip, #0xadc]!
+000133A4: 00 c6 8f e2  add       ip, pc, #0, #12
+000133A8: b4 ca 8c e2  add       ip, ip, #180, #20
+000133AC: d4 fa bc e5  ldr       pc, [ip, #0xad4]!
+000133B0: 00 c6 8f e2  add       ip, pc, #0, #12
+000133B4: b4 ca 8c e2  add       ip, ip, #180, #20
+000133B8: cc fa bc e5  ldr       pc, [ip, #0xacc]!
+000133BC: 00 c6 8f e2  add       ip, pc, #0, #12
+000133C0: b4 ca 8c e2  add       ip, ip, #180, #20
+000133C4: c4 fa bc e5  ldr       pc, [ip, #0xac4]!
+000133C8: 00 c6 8f e2  add       ip, pc, #0, #12
+000133CC: b4 ca 8c e2  add       ip, ip, #180, #20
+000133D0: bc fa bc e5  ldr       pc, [ip, #0xabc]!
+000133D4: 00 c6 8f e2  add       ip, pc, #0, #12
+000133D8: b4 ca 8c e2  add       ip, ip, #180, #20
+000133DC: b4 fa bc e5  ldr       pc, [ip, #0xab4]!
+000133E0: 00 c6 8f e2  add       ip, pc, #0, #12
+000133E4: b4 ca 8c e2  add       ip, ip, #180, #20
+000133E8: ac fa bc e5  ldr       pc, [ip, #0xaac]!
+000133EC: 00 c6 8f e2  add       ip, pc, #0, #12
+000133F0: b4 ca 8c e2  add       ip, ip, #180, #20
+000133F4: a4 fa bc e5  ldr       pc, [ip, #0xaa4]!
+000133F8: 00 c6 8f e2  add       ip, pc, #0, #12
+000133FC: b4 ca 8c e2  add       ip, ip, #180, #20
+00013400: 9c fa bc e5  ldr       pc, [ip, #0xa9c]!
+00013404: 00 c6 8f e2  add       ip, pc, #0, #12
+00013408: b4 ca 8c e2  add       ip, ip, #180, #20
+0001340C: 94 fa bc e5  ldr       pc, [ip, #0xa94]!
+00013410: 00 c6 8f e2  add       ip, pc, #0, #12
+00013414: b4 ca 8c e2  add       ip, ip, #180, #20
+00013418: 8c fa bc e5  ldr       pc, [ip, #0xa8c]!
+0001341C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013420: b4 ca 8c e2  add       ip, ip, #180, #20
+00013424: 84 fa bc e5  ldr       pc, [ip, #0xa84]!
+00013428: 00 c6 8f e2  add       ip, pc, #0, #12
+0001342C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013430: 7c fa bc e5  ldr       pc, [ip, #0xa7c]!
+00013434: 00 c6 8f e2  add       ip, pc, #0, #12
+00013438: b4 ca 8c e2  add       ip, ip, #180, #20
+0001343C: 74 fa bc e5  ldr       pc, [ip, #0xa74]!
+00013440: 00 c6 8f e2  add       ip, pc, #0, #12
+00013444: b4 ca 8c e2  add       ip, ip, #180, #20
+00013448: 6c fa bc e5  ldr       pc, [ip, #0xa6c]!
+0001344C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013450: b4 ca 8c e2  add       ip, ip, #180, #20
+00013454: 64 fa bc e5  ldr       pc, [ip, #0xa64]!
+00013458: 00 c6 8f e2  add       ip, pc, #0, #12
+0001345C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013460: 5c fa bc e5  ldr       pc, [ip, #0xa5c]!
+00013464: 00 c6 8f e2  add       ip, pc, #0, #12
+00013468: b4 ca 8c e2  add       ip, ip, #180, #20
+0001346C: 54 fa bc e5  ldr       pc, [ip, #0xa54]!
+00013470: 00 c6 8f e2  add       ip, pc, #0, #12
+00013474: b4 ca 8c e2  add       ip, ip, #180, #20
+00013478: 4c fa bc e5  ldr       pc, [ip, #0xa4c]!
+0001347C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013480: b4 ca 8c e2  add       ip, ip, #180, #20
+00013484: 44 fa bc e5  ldr       pc, [ip, #0xa44]!
+00013488: 00 c6 8f e2  add       ip, pc, #0, #12
+0001348C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013490: 3c fa bc e5  ldr       pc, [ip, #0xa3c]!
+00013494: 00 c6 8f e2  add       ip, pc, #0, #12
+00013498: b4 ca 8c e2  add       ip, ip, #180, #20
+0001349C: 34 fa bc e5  ldr       pc, [ip, #0xa34]!
+000134A0: 00 c6 8f e2  add       ip, pc, #0, #12
+000134A4: b4 ca 8c e2  add       ip, ip, #180, #20
+000134A8: 2c fa bc e5  ldr       pc, [ip, #0xa2c]!
+000134AC: 00 c6 8f e2  add       ip, pc, #0, #12
+000134B0: b4 ca 8c e2  add       ip, ip, #180, #20
+000134B4: 24 fa bc e5  ldr       pc, [ip, #0xa24]!
+000134B8: 00 c6 8f e2  add       ip, pc, #0, #12
+000134BC: b4 ca 8c e2  add       ip, ip, #180, #20
+000134C0: 1c fa bc e5  ldr       pc, [ip, #0xa1c]!
+000134C4: 00 c6 8f e2  add       ip, pc, #0, #12
+000134C8: b4 ca 8c e2  add       ip, ip, #180, #20
+000134CC: 14 fa bc e5  ldr       pc, [ip, #0xa14]!
+000134D0: 00 c6 8f e2  add       ip, pc, #0, #12
+000134D4: b4 ca 8c e2  add       ip, ip, #180, #20
+000134D8: 0c fa bc e5  ldr       pc, [ip, #0xa0c]!
+000134DC: 00 c6 8f e2  add       ip, pc, #0, #12
+000134E0: b4 ca 8c e2  add       ip, ip, #180, #20
+000134E4: 04 fa bc e5  ldr       pc, [ip, #0xa04]!
+000134E8: 00 c6 8f e2  add       ip, pc, #0, #12
+000134EC: b4 ca 8c e2  add       ip, ip, #180, #20
+000134F0: fc f9 bc e5  ldr       pc, [ip, #0x9fc]!
+000134F4: 00 c6 8f e2  add       ip, pc, #0, #12
+000134F8: b4 ca 8c e2  add       ip, ip, #180, #20
+000134FC: f4 f9 bc e5  ldr       pc, [ip, #0x9f4]!
+00013500: 00 c6 8f e2  add       ip, pc, #0, #12
+00013504: b4 ca 8c e2  add       ip, ip, #180, #20
+00013508: ec f9 bc e5  ldr       pc, [ip, #0x9ec]!
+0001350C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013510: b4 ca 8c e2  add       ip, ip, #180, #20
+00013514: e4 f9 bc e5  ldr       pc, [ip, #0x9e4]!
+00013518: 00 c6 8f e2  add       ip, pc, #0, #12
+0001351C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013520: dc f9 bc e5  ldr       pc, [ip, #0x9dc]!
+00013524: 00 c6 8f e2  add       ip, pc, #0, #12
+00013528: b4 ca 8c e2  add       ip, ip, #180, #20
+0001352C: d4 f9 bc e5  ldr       pc, [ip, #0x9d4]!
+00013530: 00 c6 8f e2  add       ip, pc, #0, #12
+00013534: b4 ca 8c e2  add       ip, ip, #180, #20
+00013538: cc f9 bc e5  ldr       pc, [ip, #0x9cc]!
+0001353C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013540: b4 ca 8c e2  add       ip, ip, #180, #20
+00013544: c4 f9 bc e5  ldr       pc, [ip, #0x9c4]!
+00013548: 00 c6 8f e2  add       ip, pc, #0, #12
+0001354C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013550: bc f9 bc e5  ldr       pc, [ip, #0x9bc]!
+00013554: 00 c6 8f e2  add       ip, pc, #0, #12
+00013558: b4 ca 8c e2  add       ip, ip, #180, #20
+0001355C: b4 f9 bc e5  ldr       pc, [ip, #0x9b4]!
+00013560: 00 c6 8f e2  add       ip, pc, #0, #12
+00013564: b4 ca 8c e2  add       ip, ip, #180, #20
+00013568: ac f9 bc e5  ldr       pc, [ip, #0x9ac]!
+0001356C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013570: b4 ca 8c e2  add       ip, ip, #180, #20
+00013574: a4 f9 bc e5  ldr       pc, [ip, #0x9a4]!
+00013578: 00 c6 8f e2  add       ip, pc, #0, #12
+0001357C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013580: 9c f9 bc e5  ldr       pc, [ip, #0x99c]!
+00013584: 00 c6 8f e2  add       ip, pc, #0, #12
+00013588: b4 ca 8c e2  add       ip, ip, #180, #20
+0001358C: 94 f9 bc e5  ldr       pc, [ip, #0x994]!
+00013590: 00 c6 8f e2  add       ip, pc, #0, #12
+00013594: b4 ca 8c e2  add       ip, ip, #180, #20
+00013598: 8c f9 bc e5  ldr       pc, [ip, #0x98c]!
+0001359C: 00 c6 8f e2  add       ip, pc, #0, #12
+000135A0: b4 ca 8c e2  add       ip, ip, #180, #20
+000135A4: 84 f9 bc e5  ldr       pc, [ip, #0x984]!
+000135A8: 00 c6 8f e2  add       ip, pc, #0, #12
+000135AC: b4 ca 8c e2  add       ip, ip, #180, #20
+000135B0: 7c f9 bc e5  ldr       pc, [ip, #0x97c]!
+000135B4: 00 c6 8f e2  add       ip, pc, #0, #12
+000135B8: b4 ca 8c e2  add       ip, ip, #180, #20
+000135BC: 74 f9 bc e5  ldr       pc, [ip, #0x974]!
+000135C0: 00 c6 8f e2  add       ip, pc, #0, #12
+000135C4: b4 ca 8c e2  add       ip, ip, #180, #20
+000135C8: 6c f9 bc e5  ldr       pc, [ip, #0x96c]!
+000135CC: 00 c6 8f e2  add       ip, pc, #0, #12
+000135D0: b4 ca 8c e2  add       ip, ip, #180, #20
+000135D4: 64 f9 bc e5  ldr       pc, [ip, #0x964]!
+000135D8: 00 c6 8f e2  add       ip, pc, #0, #12
+000135DC: b4 ca 8c e2  add       ip, ip, #180, #20
+000135E0: 5c f9 bc e5  ldr       pc, [ip, #0x95c]!
+000135E4: 00 c6 8f e2  add       ip, pc, #0, #12
+000135E8: b4 ca 8c e2  add       ip, ip, #180, #20
+000135EC: 54 f9 bc e5  ldr       pc, [ip, #0x954]!
+000135F0: 00 c6 8f e2  add       ip, pc, #0, #12
+000135F4: b4 ca 8c e2  add       ip, ip, #180, #20
+000135F8: 4c f9 bc e5  ldr       pc, [ip, #0x94c]!
+000135FC: 00 c6 8f e2  add       ip, pc, #0, #12
+00013600: b4 ca 8c e2  add       ip, ip, #180, #20
+00013604: 44 f9 bc e5  ldr       pc, [ip, #0x944]!
+00013608: 00 c6 8f e2  add       ip, pc, #0, #12
+0001360C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013610: 3c f9 bc e5  ldr       pc, [ip, #0x93c]!
+00013614: 00 c6 8f e2  add       ip, pc, #0, #12
+00013618: b4 ca 8c e2  add       ip, ip, #180, #20
+0001361C: 34 f9 bc e5  ldr       pc, [ip, #0x934]!
+00013620: 00 c6 8f e2  add       ip, pc, #0, #12
+00013624: b4 ca 8c e2  add       ip, ip, #180, #20
+00013628: 2c f9 bc e5  ldr       pc, [ip, #0x92c]!
+0001362C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013630: b4 ca 8c e2  add       ip, ip, #180, #20
+00013634: 24 f9 bc e5  ldr       pc, [ip, #0x924]!
+00013638: 00 c6 8f e2  add       ip, pc, #0, #12
+0001363C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013640: 1c f9 bc e5  ldr       pc, [ip, #0x91c]!
+00013644: 00 c6 8f e2  add       ip, pc, #0, #12
+00013648: b4 ca 8c e2  add       ip, ip, #180, #20
+0001364C: 14 f9 bc e5  ldr       pc, [ip, #0x914]!
+00013650: 00 c6 8f e2  add       ip, pc, #0, #12
+00013654: b4 ca 8c e2  add       ip, ip, #180, #20
+00013658: 0c f9 bc e5  ldr       pc, [ip, #0x90c]!
+0001365C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013660: b4 ca 8c e2  add       ip, ip, #180, #20
+00013664: 04 f9 bc e5  ldr       pc, [ip, #0x904]!
+00013668: 00 c6 8f e2  add       ip, pc, #0, #12
+0001366C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013670: fc f8 bc e5  ldr       pc, [ip, #0x8fc]!
+00013674: 00 c6 8f e2  add       ip, pc, #0, #12
+00013678: b4 ca 8c e2  add       ip, ip, #180, #20
+0001367C: f4 f8 bc e5  ldr       pc, [ip, #0x8f4]!
+00013680: 00 c6 8f e2  add       ip, pc, #0, #12
+00013684: b4 ca 8c e2  add       ip, ip, #180, #20
+00013688: ec f8 bc e5  ldr       pc, [ip, #0x8ec]!
+0001368C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013690: b4 ca 8c e2  add       ip, ip, #180, #20
+00013694: e4 f8 bc e5  ldr       pc, [ip, #0x8e4]!
+00013698: 00 c6 8f e2  add       ip, pc, #0, #12
+0001369C: b4 ca 8c e2  add       ip, ip, #180, #20
+000136A0: dc f8 bc e5  ldr       pc, [ip, #0x8dc]!
+000136A4: 00 c6 8f e2  add       ip, pc, #0, #12
+000136A8: b4 ca 8c e2  add       ip, ip, #180, #20
+000136AC: d4 f8 bc e5  ldr       pc, [ip, #0x8d4]!
+000136B0: 00 c6 8f e2  add       ip, pc, #0, #12
+000136B4: b4 ca 8c e2  add       ip, ip, #180, #20
+000136B8: cc f8 bc e5  ldr       pc, [ip, #0x8cc]!
+000136BC: 00 c6 8f e2  add       ip, pc, #0, #12
+000136C0: b4 ca 8c e2  add       ip, ip, #180, #20
+000136C4: c4 f8 bc e5  ldr       pc, [ip, #0x8c4]!
+000136C8: 00 c6 8f e2  add       ip, pc, #0, #12
+000136CC: b4 ca 8c e2  add       ip, ip, #180, #20
+000136D0: bc f8 bc e5  ldr       pc, [ip, #0x8bc]!
+000136D4: 00 c6 8f e2  add       ip, pc, #0, #12
+000136D8: b4 ca 8c e2  add       ip, ip, #180, #20
+000136DC: b4 f8 bc e5  ldr       pc, [ip, #0x8b4]!
+000136E0: 00 c6 8f e2  add       ip, pc, #0, #12
+000136E4: b4 ca 8c e2  add       ip, ip, #180, #20
+000136E8: ac f8 bc e5  ldr       pc, [ip, #0x8ac]!
+000136EC: 00 c6 8f e2  add       ip, pc, #0, #12
+000136F0: b4 ca 8c e2  add       ip, ip, #180, #20
+000136F4: a4 f8 bc e5  ldr       pc, [ip, #0x8a4]!
+000136F8: 00 c6 8f e2  add       ip, pc, #0, #12
+000136FC: b4 ca 8c e2  add       ip, ip, #180, #20
+00013700: 9c f8 bc e5  ldr       pc, [ip, #0x89c]!
+00013704: 00 c6 8f e2  add       ip, pc, #0, #12
+00013708: b4 ca 8c e2  add       ip, ip, #180, #20
+0001370C: 94 f8 bc e5  ldr       pc, [ip, #0x894]!
+00013710: 00 c6 8f e2  add       ip, pc, #0, #12
+00013714: b4 ca 8c e2  add       ip, ip, #180, #20
+00013718: 8c f8 bc e5  ldr       pc, [ip, #0x88c]!
+0001371C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013720: b4 ca 8c e2  add       ip, ip, #180, #20
+00013724: 84 f8 bc e5  ldr       pc, [ip, #0x884]!
+00013728: 00 c6 8f e2  add       ip, pc, #0, #12
+0001372C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013730: 7c f8 bc e5  ldr       pc, [ip, #0x87c]!
+00013734: 00 c6 8f e2  add       ip, pc, #0, #12
+00013738: b4 ca 8c e2  add       ip, ip, #180, #20
+0001373C: 74 f8 bc e5  ldr       pc, [ip, #0x874]!
+00013740: 00 c6 8f e2  add       ip, pc, #0, #12
+00013744: b4 ca 8c e2  add       ip, ip, #180, #20
+00013748: 6c f8 bc e5  ldr       pc, [ip, #0x86c]!
+0001374C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013750: b4 ca 8c e2  add       ip, ip, #180, #20
+00013754: 64 f8 bc e5  ldr       pc, [ip, #0x864]!
+00013758: 00 c6 8f e2  add       ip, pc, #0, #12
+0001375C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013760: 5c f8 bc e5  ldr       pc, [ip, #0x85c]!
+00013764: 00 c6 8f e2  add       ip, pc, #0, #12
+00013768: b4 ca 8c e2  add       ip, ip, #180, #20
+0001376C: 54 f8 bc e5  ldr       pc, [ip, #0x854]!
+00013770: 00 c6 8f e2  add       ip, pc, #0, #12
+00013774: b4 ca 8c e2  add       ip, ip, #180, #20
+00013778: 4c f8 bc e5  ldr       pc, [ip, #0x84c]!
+0001377C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013780: b4 ca 8c e2  add       ip, ip, #180, #20
+00013784: 44 f8 bc e5  ldr       pc, [ip, #0x844]!
+00013788: 00 c6 8f e2  add       ip, pc, #0, #12
+0001378C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013790: 3c f8 bc e5  ldr       pc, [ip, #0x83c]!
+00013794: 00 c6 8f e2  add       ip, pc, #0, #12
+00013798: b4 ca 8c e2  add       ip, ip, #180, #20
+0001379C: 34 f8 bc e5  ldr       pc, [ip, #0x834]!
+000137A0: 00 c6 8f e2  add       ip, pc, #0, #12
+000137A4: b4 ca 8c e2  add       ip, ip, #180, #20
+000137A8: 2c f8 bc e5  ldr       pc, [ip, #0x82c]!
+000137AC: 00 c6 8f e2  add       ip, pc, #0, #12
+000137B0: b4 ca 8c e2  add       ip, ip, #180, #20
+000137B4: 24 f8 bc e5  ldr       pc, [ip, #0x824]!
+000137B8: 00 c6 8f e2  add       ip, pc, #0, #12
+000137BC: b4 ca 8c e2  add       ip, ip, #180, #20
+000137C0: 1c f8 bc e5  ldr       pc, [ip, #0x81c]!
+000137C4: 00 c6 8f e2  add       ip, pc, #0, #12
+000137C8: b4 ca 8c e2  add       ip, ip, #180, #20
+000137CC: 14 f8 bc e5  ldr       pc, [ip, #0x814]!
+000137D0: 00 c6 8f e2  add       ip, pc, #0, #12
+000137D4: b4 ca 8c e2  add       ip, ip, #180, #20
+000137D8: 0c f8 bc e5  ldr       pc, [ip, #0x80c]!
+000137DC: 00 c6 8f e2  add       ip, pc, #0, #12
+000137E0: b4 ca 8c e2  add       ip, ip, #180, #20
+000137E4: 04 f8 bc e5  ldr       pc, [ip, #0x804]!
+000137E8: 00 c6 8f e2  add       ip, pc, #0, #12
+000137EC: b4 ca 8c e2  add       ip, ip, #180, #20
+000137F0: fc f7 bc e5  ldr       pc, [ip, #0x7fc]!
+000137F4: 00 c6 8f e2  add       ip, pc, #0, #12
+000137F8: b4 ca 8c e2  add       ip, ip, #180, #20
+000137FC: f4 f7 bc e5  ldr       pc, [ip, #0x7f4]!
+00013800: 00 c6 8f e2  add       ip, pc, #0, #12
+00013804: b4 ca 8c e2  add       ip, ip, #180, #20
+00013808: ec f7 bc e5  ldr       pc, [ip, #0x7ec]!
+0001380C: 00 c6 8f e2  add       ip, pc, #0, #12
+00013810: b4 ca 8c e2  add       ip, ip, #180, #20
+00013814: e4 f7 bc e5  ldr       pc, [ip, #0x7e4]!
+00013818: 00 c6 8f e2  add       ip, pc, #0, #12
+0001381C: b4 ca 8c e2  add       ip, ip, #180, #20
+00013820: dc f7 bc e5  ldr       pc, [ip, #0x7dc]!
 
-========================================================================
-FUNCTION CANDIDATE: 0xcc7fc
-RAW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-000cc7fc: movs         r0, r0
-000cc7fe: movs         r0, r0
-000cc800: movs         r0, r0
-000cc802: movs         r0, r0
-000cc804: movs         r0, r0
-000cc806: movs         r0, r0
-000cc808: movs         r0, r0
-000cc80a: movs         r0, r0
-000cc80c: movs         r0, r0
-000cc80e: movs         r0, r0
-000cc810: movs         r0, r0
-000cc812: movs         r0, r0
-000cc814: movs         r0, r0
-000cc816: movs         r0, r0
-000cc818: movs         r0, r0
-000cc81a: movs         r0, r0
-000cc81c: movs         r0, r0
-000cc81e: movs         r0, r0
-000cc820: movs         r0, r0
-000cc822: movs         r0, r0
-000cc824: movs         r0, r0
-000cc826: movs         r0, r0
-000cc828: movs         r0, r0
-000cc82a: movs         r0, r0
-000cc82c: movs         r0, r0
-000cc82e: movs         r0, r0
-000cc830: movs         r0, r0
-000cc832: movs         r0, r0
-000cc834: movs         r0, r0
-000cc836: movs         r0, r0
-000cc838: movs         r0, r0
-000cc83a: movs         r0, r0
-000cc83c: movs         r0, r0
-000cc83e: movs         r0, r0
-000cc840: movs         r0, r0
-000cc842: movs         r0, r0
-000cc844: movs         r0, r0
-000cc846: movs         r0, r0
-000cc848: movs         r0, r0
-000cc84a: movs         r0, r0
-000cc84c: movs         r0, r0
-000cc84e: movs         r0, r0
-000cc850: movs         r0, r0
-000cc852: movs         r0, r0
-000cc854: movs         r0, r0
-000cc856: movs         r0, r0
-000cc858: movs         r0, r0
-000cc85a: movs         r0, r0
-000cc85c: movs         r0, r0
-000cc85e: movs         r0, r0
-000cc860: movs         r0, r0
-000cc862: movs         r0, r0
-000cc864: movs         r0, r0
-000cc866: movs         r0, r0
-000cc868: movs         r0, r0
-000cc86a: movs         r0, r0
-000cc86c: movs         r0, r0
-000cc86e: movs         r0, r0
-000cc870: movs         r0, r0
-000cc872: movs         r0, r0
-000cc874: movs         r0, r0
-000cc876: movs         r0, r0
-000cc878: movs         r0, r0
-000cc87a: movs         r0, r0
-000cc87c: movs         r0, r0
-000cc87e: movs         r0, r0
-000cc880: movs         r0, r0
-000cc882: movs         r0, r0
-000cc884: movs         r0, r0
-000cc886: movs         r0, r0
-000cc888: movs         r0, r0
-000cc88a: movs         r0, r0
-000cc88c: movs         r0, r0
-000cc88e: movs         r0, r0
-000cc890: movs         r0, r0
-000cc892: movs         r0, r0
-000cc894: movs         r0, r0
-000cc896: movs         r0, r0
-000cc898: movs         r0, r0
-000cc89a: movs         r0, r0
+========== PLT0 GOT ==========
+0x000c7a44 -> 0x00000000
+0x000c7a48 -> 0x00000000
+0x000c7a4c -> 0x00000000
+0x000c7a50 -> 0x00012700
+0x000c7a54 -> 0x00012700
+0x000c7a58 -> 0x00012700
+0x000c7a5c -> 0x00012700
+0x000c7a60 -> 0x00012700
+0x000c7a64 -> 0x00012700
+0x000c7a68 -> 0x00012700
+0x000c7a6c -> 0x00012700
 
-========================================================================
-FUNCTION CANDIDATE: 0xccaa8
-RAW: 5a 00 00 00 00 00 00 00 00 00 00 00 11 00 00 00 6c 00 00 00 00 00 00 00 00 00 00 00 12 00 00 00 71 00 00 00 00 00 00 00 00 00 00 00 12 00 00 00 78 00 00 00 00 00 00 00 00 00 00 00 12 00 00 00
-000ccaa8: lsls         r2, r3, #1
-000ccaaa: movs         r0, r0
-000ccaac: movs         r0, r0
-000ccaae: movs         r0, r0
-000ccab0: movs         r0, r0
-000ccab2: movs         r0, r0
-000ccab4: movs         r1, r2
-000ccab6: movs         r0, r0
-000ccab8: lsls         r4, r5, #1
-000ccaba: movs         r0, r0
-000ccabc: movs         r0, r0
-000ccabe: movs         r0, r0
-000ccac0: movs         r0, r0
-000ccac2: movs         r0, r0
-000ccac4: movs         r2, r2
-000ccac6: movs         r0, r0
-000ccac8: lsls         r1, r6, #1
-000ccaca: movs         r0, r0
-000ccacc: movs         r0, r0
-000ccace: movs         r0, r0
-000ccad0: movs         r0, r0
-000ccad2: movs         r0, r0
-000ccad4: movs         r2, r2
-000ccad6: movs         r0, r0
-000ccad8: lsls         r0, r7, #1
-000ccada: movs         r0, r0
-000ccadc: movs         r0, r0
-000ccade: movs         r0, r0
-000ccae0: movs         r0, r0
-000ccae2: movs         r0, r0
-000ccae4: movs         r2, r2
-000ccae6: movs         r0, r0
-000ccae8: lsls         r0, r1, #2
-000ccaea: movs         r0, r0
-000ccaec: movs         r0, r0
-000ccaee: movs         r0, r0
-000ccaf0: movs         r0, r0
-000ccaf2: movs         r0, r0
-000ccaf4: movs         r2, r2
-000ccaf6: movs         r0, r0
-000ccaf8: lsls         r0, r3, #2
-000ccafa: movs         r0, r0
-000ccafc: movs         r0, r0
-000ccafe: movs         r0, r0
-000ccb00: movs         r0, r0
-000ccb02: movs         r0, r0
-000ccb04: movs         r2, r2
-000ccb06: movs         r0, r0
-000ccb08: lsls         r6, r5, #2
-000ccb0a: movs         r0, r0
-000ccb0c: movs         r0, r0
-000ccb0e: movs         r0, r0
-000ccb10: movs         r0, r0
-000ccb12: movs         r0, r0
-000ccb14: movs         r2, r2
-000ccb16: movs         r0, r0
-000ccb18: lsls         r1, r0, #3
-000ccb1a: movs         r0, r0
-000ccb1c: movs         r0, r0
-000ccb1e: movs         r0, r0
-000ccb20: movs         r0, r0
-000ccb22: movs         r0, r0
-000ccb24: movs         r2, r2
-000ccb26: movs         r0, r0
-000ccb28: lsls         r6, r2, #3
-000ccb2a: movs         r0, r0
-000ccb2c: movs         r0, r0
-000ccb2e: movs         r0, r0
-000ccb30: movs         r0, r0
-000ccb32: movs         r0, r0
-000ccb34: movs         r2, r2
-000ccb36: movs         r0, r0
-000ccb38: lsls         r6, r4, #3
-000ccb3a: movs         r0, r0
-000ccb3c: movs         r0, r0
-000ccb3e: movs         r0, r0
-000ccb40: movs         r0, r0
-000ccb42: movs         r0, r0
-000ccb44: movs         r2, r2
-000ccb46: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd250
-RAW: 10 00 00 00 12 00 0d 00 52 3c 00 00 75 29 08 00 a8 01 00 00 12 00 0d 00 a2 64 00 00 dc 63 0c 00 08 00 00 00 11 00 11 00 d4 56 00 00 79 4f 09 00 54 00 00 00 12 00 0d 00 cf 5c 00 00 e1 db 09 00
-000cd250: movs         r0, r2
-000cd252: movs         r0, r0
-000cd254: movs         r2, r2
-000cd256: movs         r5, r1
-000cd258: subs         r4, #0x52
-000cd25a: movs         r0, r0
-000cd25c: cmp          r1, #0x75
-000cd25e: movs         r0, r1
-000cd260: lsls         r0, r5, #6
-000cd262: movs         r0, r0
-000cd264: movs         r2, r2
-000cd266: movs         r5, r1
-000cd268: str          r2, [r4, #0x48]
-000cd26a: movs         r0, r0
-000cd26c: str          r4, [r3, #0x3c]
-000cd26e: movs         r4, r1
-000cd270: movs         r0, r1
-000cd272: movs         r0, r0
-000cd274: movs         r1, r2
-000cd276: movs         r1, r2
-000cd278: ldrsb        r4, [r2, r3]
-000cd27a: movs         r0, r0
-000cd27c: ldr          r7, [pc, #0x1e4]
-000cd27e: movs         r1, r1
-000cd280: lsls         r4, r2, #1
-000cd282: movs         r0, r0
-000cd284: movs         r2, r2
-000cd286: movs         r5, r1
-000cd288: ldrb         r7, [r1, r3]
-000cd28a: movs         r0, r0
-000cd28c: blt          #0xcd252
-000cd28e: movs         r1, r1
-000cd290: movs         r4, r3
-000cd292: movs         r0, r0
-000cd294: movs         r2, r2
-000cd296: movs         r5, r1
-000cd298: ldrsh        r2, [r6, r5]
-000cd29a: movs         r0, r0
-000cd29c: b            #0xcd522
-000cd29e: movs         r1, r1
-000cd2a0: movs         r4, r6
-000cd2a2: movs         r0, r0
-000cd2a4: movs         r2, r2
-000cd2a6: movs         r5, r1
-000cd2a8: str          r0, [r5, #0x48]
-000cd2aa: movs         r0, r0
-000cd2ac: str          r4, [r0, #0x40]
-000cd2ae: movs         r4, r1
-000cd2b0: movs         r0, r1
-000cd2b2: movs         r0, r0
-000cd2b4: movs         r1, r2
-000cd2b6: movs         r1, r2
-000cd2b8: str          r6, [r5, #0x48]
-000cd2ba: movs         r0, r0
-000cd2bc: str          r4, [r3, #0x28]
-000cd2be: movs         r4, r1
-000cd2c0: movs         r0, r1
-000cd2c2: movs         r0, r0
-000cd2c4: movs         r1, r2
-000cd2c6: movs         r1, r2
-000cd2c8: ldr          r1, [pc, #0x1bc]
-000cd2ca: movs         r0, r0
-000cd2cc: lsls         r1, r5, #0x17
-000cd2ce: movs         r1, r1
-000cd2d0: lsls         r4, r0, #2
-000cd2d2: movs         r0, r0
-000cd2d4: movs         r2, r2
-000cd2d6: movs         r5, r1
-000cd2d8: str          r4, [r6, #0x48]
-000cd2da: movs         r0, r0
-000cd2dc: str          r4, [r0, #0x2c]
-000cd2de: movs         r4, r1
-000cd2e0: movs         r0, r1
-000cd2e2: movs         r0, r0
-000cd2e4: movs         r1, r2
-000cd2e6: movs         r1, r2
-000cd2e8: movs         r4, #0xd2
-000cd2ea: movs         r0, r0
-000cd2ec: bhi          #0xcd352
-000cd2ee: movs         r4, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd2ec
-RAW: 31 d8 04 00 38 01 00 00 22 00 0d 00 18 1d 00 00 95 2f 05 00 34 00 00 00 22 00 0d 00 39 48 00 00 cd 0f 09 00 d8 00 00 00 12 00 0d 00 ba 64 00 00 84 61 0c 00 08 00 00 00 11 00 11 00 96 42 00 00
-000cd2ec: bhi          #0xcd352
-000cd2ee: movs         r4, r0
-000cd2f0: lsls         r0, r7, #4
-000cd2f2: movs         r0, r0
-000cd2f4: movs         r2, r4
-000cd2f6: movs         r5, r1
-000cd2f8: adds         r0, r3, #4
-000cd2fa: movs         r0, r0
-000cd2fc: cmp          r7, #0x95
-000cd2fe: movs         r5, r0
-000cd300: movs         r4, r6
-000cd302: movs         r0, r0
-000cd304: movs         r2, r4
-000cd306: movs         r5, r1
-000cd308: ldr          r0, [pc, #0xe4]
-000cd30a: movs         r0, r0
-000cd30c: lsrs         r5, r1, #0x1f
-000cd30e: movs         r1, r1
-000cd310: lsls         r0, r3, #3
-000cd312: movs         r0, r0
-000cd314: movs         r2, r2
-000cd316: movs         r5, r1
-000cd318: str          r2, [r7, #0x48]
-000cd31a: movs         r0, r0
-000cd31c: str          r4, [r0, #0x18]
-000cd31e: movs         r4, r1
-000cd320: movs         r0, r1
-000cd322: movs         r0, r0
-000cd324: movs         r1, r2
-000cd326: movs         r1, r2
-000cd328: cmp          r6, r2
-000cd32a: movs         r0, r0
-000cd32c: movs         r7, #0xf1
-000cd32e: movs         r1, r1
-000cd330: movs         r4, r1
-000cd332: movs         r0, r0
-000cd334: movs         r2, r2
-000cd336: movs         r5, r1
-000cd338: str          r0, [r0, #0x4c]
-000cd33a: movs         r0, r0
-000cd33c: str          r4, [r7, #0x1c]
-000cd33e: movs         r4, r1
-000cd340: movs         r0, r1
-000cd342: movs         r0, r0
-000cd344: movs         r1, r2
-000cd346: movs         r1, r2
-000cd348: str          r6, [r0, #0x4c]
-000cd34a: movs         r0, r0
-000cd34c: str          r4, [r1, #0x38]
-000cd34e: movs         r4, r1
-000cd350: movs         r0, r1
-000cd352: movs         r0, r0
-000cd354: movs         r1, r2
-000cd356: movs         r1, r2
-000cd358: subs         r5, r4, r3
-000cd35a: movs         r0, r0
-000cd35c: strh         r1, [r5, r6]
-000cd35e: movs         r4, r0
-000cd360: lsls         r0, r1, #3
-000cd362: movs         r0, r0
-000cd364: movs         r2, r2
-000cd366: movs         r5, r1
-000cd368: str          r4, [r1, #0x4c]
-000cd36a: movs         r0, r0
-000cd36c: str          r4, [r6, #0x38]
-000cd36e: movs         r4, r1
-000cd370: movs         r0, r1
-000cd372: movs         r0, r0
-000cd374: movs         r1, r2
-000cd376: movs         r1, r2
-000cd378: cmp          r5, #0x4a
-000cd37a: movs         r0, r0
-000cd37c: lsls         r5, r6, #5
-000cd37e: movs         r6, r0
-000cd380: lsls         r4, r2, #4
-000cd382: movs         r0, r0
-000cd384: movs         r2, r4
-000cd386: movs         r5, r1
-000cd388: lsrs         r7, r1, #7
-000cd38a: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd41c
-RAW: e5 1d 09 00 28 03 00 00 12 00 0d 00 3b 22 00 00 61 a9 09 00 0c 00 00 00 12 00 0d 00 6b 24 00 00 dd d2 04 00 38 01 00 00 22 00 0d 00 53 34 00 00 8d 9d 07 00 14 01 00 00 22 00 0d 00 77 53 00 00
-000cd41c: adds         r5, r4, #7
-000cd41e: movs         r1, r1
-000cd420: lsls         r0, r5, #0xc
-000cd422: movs         r0, r0
-000cd424: movs         r2, r2
-000cd426: movs         r5, r1
-000cd428: movs         r2, #0x3b
-000cd42a: movs         r0, r0
-000cd42c: add          r1, sp, #0x184
-000cd42e: movs         r1, r1
-000cd430: movs         r4, r1
-000cd432: movs         r0, r0
-000cd434: movs         r2, r2
-000cd436: movs         r5, r1
-000cd438: movs         r4, #0x6b
-000cd43a: movs         r0, r0
-000cd43c: bhs          #0xcd3fa
-000cd43e: movs         r4, r0
-000cd440: lsls         r0, r7, #4
-000cd442: movs         r0, r0
-000cd444: movs         r2, r4
-000cd446: movs         r5, r1
-000cd448: adds         r4, #0x53
-000cd44a: movs         r0, r0
-000cd44c: ldr          r5, [sp, #0x234]
-000cd44e: movs         r7, r0
-000cd450: lsls         r4, r2, #4
-000cd452: movs         r0, r0
-000cd454: movs         r2, r4
-000cd456: movs         r5, r1
-000cd458: strh         r7, [r6, r5]
-000cd45a: movs         r0, r0
-000cd45c: adds         r1, #0xd9
-000cd45e: movs         r1, r1
-000cd460: movs         r4, r2
-000cd462: movs         r0, r0
-000cd464: movs         r2, r2
-000cd466: movs         r5, r1
-000cd468: ldr          r3, [r3, #0x28]
-000cd46a: movs         r0, r0
-000cd46c: vld4.8       {d16, d17, d18, d19}, [sb], sb
-000cd470: movs         r4, r0
-000cd472: movs         r0, r0
-000cd474: movs         r2, r2
-000cd476: movs         r5, r1
-000cd478: asrs         r7, r4, #0x1e
-000cd47a: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd600
-RAW: 6c 00 00 00 12 00 0d 00 ba 40 00 00 01 25 09 00 10 00 00 00 12 00 0d 00 ee 15 00 00 09 4d 04 00 8e 00 00 00 12 00 0d 00 2e 57 00 00 01 5f 09 00 f0 00 00 00 12 00 0d 00 40 06 00 00 54 e2 03 00
-000cd600: lsls         r4, r5, #1
-000cd602: movs         r0, r0
-000cd604: movs         r2, r2
-000cd606: movs         r5, r1
-000cd608: lsls         r2, r7
-000cd60a: movs         r0, r0
-000cd60c: movs         r5, #1
-000cd60e: movs         r1, r1
-000cd610: movs         r0, r2
-000cd612: movs         r0, r0
-000cd614: movs         r2, r2
-000cd616: movs         r5, r1
-000cd618: asrs         r6, r5, #0x17
-000cd61a: movs         r0, r0
-000cd61c: ldr          r5, [pc, #0x24]
-000cd61e: movs         r4, r0
-000cd620: lsls         r6, r1, #2
-000cd622: movs         r0, r0
-000cd624: movs         r2, r2
-000cd626: movs         r5, r1
-000cd628: ldrsb        r6, [r5, r4]
-000cd62a: movs         r0, r0
-000cd62c: ldrsh        r1, [r0, r4]
-000cd62e: movs         r1, r1
-000cd630: lsls         r0, r6, #3
-000cd632: movs         r0, r0
-000cd634: movs         r2, r2
-000cd636: movs         r5, r1
-000cd638: lsls         r0, r0, #0x19
-000cd63a: movs         r0, r0
-000cd63c: b            #0xcdae8
-000cd63e: movs         r3, r0
-000cd640: lsls         r0, r6, #2
-000cd642: movs         r0, r0
-000cd644: movs         r2, r2
-000cd646: movs         r5, r1
-000cd648: asrs         r2, r1, #0x20
-000cd64a: movs         r0, r0
-000cd64c: strh         r0, [r4, #0x1c]
-000cd64e: movs         r4, r1
-000cd650: movs         r4, r0
-000cd652: movs         r0, r0
-000cd654: movs         r1, r2
-000cd656: movs         r7, r2
-000cd658: subs         r7, r1, r7
-000cd65a: movs         r0, r0
-000cd65c: stm          r3!, {r0, r2}
-000cd65e: movs         r4, r0
-000cd660: movs         r2, r2
-000cd662: movs         r0, r0
-000cd664: movs         r2, r2
-000cd666: movs         r5, r1
-000cd668: adds         r6, r2, #0
-000cd66a: movs         r0, r0
-000cd66c: stm          r3!, {r0, r1, r3, r7}
-000cd66e: movs         r4, r0
-000cd670: movs         r4, r5
-000cd672: movs         r0, r0
-000cd674: movs         r2, r2
-000cd676: movs         r5, r1
-000cd678: lsrs         r5, r6, #5
-000cd67a: movs         r0, r0
-000cd67c: adds         r2, #0x17
-000cd67e: movs         r4, r0
-000cd680: lsls         r2, r5, #1
-000cd682: movs         r0, r0
-000cd684: movs         r2, r2
-000cd686: movs         r5, r1
-000cd688: cmp          r2, #0x5a
-000cd68a: movs         r0, r0
-000cd68c: movs         r2, #0x45
-000cd68e: movs         r5, r0
-000cd690: lsls         r0, r2, #4
-000cd692: movs         r0, r0
-000cd694: movs         r2, r4
-000cd696: movs         r5, r1
-000cd698: subs         r5, #0x94
-000cd69a: movs         r0, r0
-000cd69c: strb         r7, [r6, #0x10]
-000cd69e: movs         r0, r1
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd73c
-RAW: f9 e0 09 00 48 00 00 00 12 00 0d 00 cc 02 00 00 c5 dc 09 00 5c 00 00 00 12 00 0d 00 93 69 00 00 34 66 0c 00 28 00 00 00 11 00 11 00 bd 69 00 00 5c 61 0c 00 1c 00 00 00 11 00 11 00 a6 45 00 00
-000cd73c: b            #0xcd932
-000cd73e: movs         r1, r1
-000cd740: lsls         r0, r1, #1
-000cd742: movs         r0, r0
-000cd744: movs         r2, r2
-000cd746: movs         r5, r1
-000cd748: lsls         r4, r1, #0xb
-000cd74a: movs         r0, r0
-000cd74c: bgt          #0xcd6da
-000cd74e: movs         r1, r1
-000cd750: lsls         r4, r3, #1
-000cd752: movs         r0, r0
-000cd754: movs         r2, r2
-000cd756: movs         r5, r1
-000cd758: ldr          r3, [r2, #0x18]
-000cd75a: movs         r0, r0
-000cd75c: str          r4, [r6, #0x60]
-000cd75e: movs         r4, r1
-000cd760: movs         r0, r5
-000cd762: movs         r0, r0
-000cd764: movs         r1, r2
-000cd766: movs         r1, r2
-000cd768: ldr          r5, [r7, #0x18]
-000cd76a: movs         r0, r0
-000cd76c: str          r4, [r3, #0x14]
-000cd76e: movs         r4, r1
-000cd770: movs         r4, r3
-000cd772: movs         r0, r0
-000cd774: movs         r1, r2
-000cd776: movs         r1, r2
-000cd778: cmp          lr, r4
-000cd77a: movs         r0, r0
-000cd77c: rev          r5, r6
-000cd77e: movs         r0, r1
-000cd780: movs         r4, r0
-000cd782: movs         r0, r0
-000cd784: movs         r2, r2
-000cd786: movs         r5, r1
-000cd788: adds         r3, #0x3a
-000cd78a: movs         r0, r0
-000cd78c: ldr          r4, [sp, #0x184]
-000cd78e: movs         r7, r0
-000cd790: lsls         r2, r2, #3
-000cd792: movs         r0, r0
-000cd794: movs         r2, r4
-000cd796: movs         r5, r1
-000cd798: ldr          r5, [r7, #0x50]
-000cd79a: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd7d0
-RAW: d8 00 00 00 12 00 0d 00 00 3d 00 00 cd 87 08 00 c8 0d 00 00 12 00 0d 00 bb 66 00 00 5f 28 0c 00 04 00 00 00 11 00 10 00 b4 08 00 00 3d 3c 04 00 d4 00 00 00 12 00 0d 00 4d 18 00 00 1d 48 04 00
-000cd7d0: lsls         r0, r3, #3
-000cd7d2: movs         r0, r0
-000cd7d4: movs         r2, r2
-000cd7d6: movs         r5, r1
-000cd7d8: subs         r5, #0
-000cd7da: movs         r0, r0
-000cd7dc: strh         r5, [r1, #0x3e]
-000cd7de: movs         r0, r1
-000cd7e0: lsrs         r0, r1, #0x17
-000cd7e2: movs         r0, r0
-000cd7e4: movs         r2, r2
-000cd7e6: movs         r5, r1
-000cd7e8: str          r3, [r7, #0x68]
-000cd7ea: movs         r0, r0
-000cd7ec: cmp          r0, #0x5f
-000cd7ee: movs         r4, r1
-000cd7f0: movs         r4, r0
-000cd7f2: movs         r0, r0
-000cd7f4: movs         r1, r2
-000cd7f6: movs         r0, r2
-000cd7f8: lsrs         r4, r6, #2
-000cd7fa: movs         r0, r0
-000cd7fc: subs         r4, #0x3d
-000cd7fe: movs         r4, r0
-000cd800: lsls         r4, r2, #3
-000cd802: movs         r0, r0
-000cd804: movs         r2, r2
-000cd806: movs         r5, r1
-000cd808: adds         r5, r1, r1
-000cd80a: movs         r0, r0
-000cd80c: ldr          r0, [pc, #0x74]
-000cd80e: movs         r4, r0
-000cd810: movs         r6, r4
-000cd812: movs         r0, r0
-000cd814: movs         r2, r2
-000cd816: movs         r5, r1
-000cd818: str          r5, [r6, #8]
-000cd81a: movs         r0, r0
-000cd81c: str          r0, [r0, #0x70]
-000cd81e: movs         r4, r1
-000cd820: movs         r4, r2
-000cd822: movs         r0, r0
-000cd824: movs         r1, r2
-000cd826: movs         r1, r2
-000cd828: str          r6, [r0, #8]
-000cd82a: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd7ec
-RAW: 5f 28 0c 00 04 00 00 00 11 00 10 00 b4 08 00 00 3d 3c 04 00 d4 00 00 00 12 00 0d 00 4d 18 00 00 1d 48 04 00 26 00 00 00 12 00 0d 00 b5 60 00 00 00 67 0c 00 14 00 00 00 11 00 11 00 86 60 00 00
-000cd7ec: cmp          r0, #0x5f
-000cd7ee: movs         r4, r1
-000cd7f0: movs         r4, r0
-000cd7f2: movs         r0, r0
-000cd7f4: movs         r1, r2
-000cd7f6: movs         r0, r2
-000cd7f8: lsrs         r4, r6, #2
-000cd7fa: movs         r0, r0
-000cd7fc: subs         r4, #0x3d
-000cd7fe: movs         r4, r0
-000cd800: lsls         r4, r2, #3
-000cd802: movs         r0, r0
-000cd804: movs         r2, r2
-000cd806: movs         r5, r1
-000cd808: adds         r5, r1, r1
-000cd80a: movs         r0, r0
-000cd80c: ldr          r0, [pc, #0x74]
-000cd80e: movs         r4, r0
-000cd810: movs         r6, r4
-000cd812: movs         r0, r0
-000cd814: movs         r2, r2
-000cd816: movs         r5, r1
-000cd818: str          r5, [r6, #8]
-000cd81a: movs         r0, r0
-000cd81c: str          r0, [r0, #0x70]
-000cd81e: movs         r4, r1
-000cd820: movs         r4, r2
-000cd822: movs         r0, r0
-000cd824: movs         r1, r2
-000cd826: movs         r1, r2
-000cd828: str          r6, [r0, #8]
-000cd82a: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd848
-RAW: c3 66 00 00 84 27 0c 00 04 00 00 00 11 00 10 00 db 66 00 00 1b 28 0c 00 05 00 00 00 11 00 10 00 fe 1b 00 00 d5 c3 04 00 18 00 00 00 12 00 0d 00 e4 66 00 00 63 28 0c 00 05 00 00 00 11 00 10 00
-000cd848: str          r3, [r0, #0x6c]
-000cd84a: movs         r0, r0
-000cd84c: movs         r7, #0x84
-000cd84e: movs         r4, r1
-000cd850: movs         r4, r0
-000cd852: movs         r0, r0
-000cd854: movs         r1, r2
-000cd856: movs         r0, r2
-000cd858: str          r3, [r3, #0x6c]
-000cd85a: movs         r0, r0
-000cd85c: cmp          r0, #0x1b
-000cd85e: movs         r4, r1
-000cd860: movs         r5, r0
-000cd862: movs         r0, r0
-000cd864: movs         r1, r2
-000cd866: movs         r0, r2
-000cd868: subs         r6, r7, r7
-000cd86a: movs         r0, r0
-000cd86c: stm          r3!, {r0, r2, r4, r6, r7}
-000cd86e: movs         r4, r0
-000cd870: movs         r0, r3
-000cd872: movs         r0, r0
-000cd874: movs         r2, r2
-000cd876: movs         r5, r1
-000cd878: str          r4, [r4, #0x6c]
-000cd87a: movs         r0, r0
-000cd87c: cmp          r0, #0x63
-000cd87e: movs         r4, r1
-000cd880: movs         r5, r0
-000cd882: movs         r0, r0
-000cd884: movs         r1, r2
-000cd886: movs         r0, r2
-000cd888: strh         r1, [r2, r2]
-000cd88a: movs         r0, r0
-000cd88c: adds         r1, #0x11
-000cd88e: movs         r1, r1
-000cd890: lsls         r4, r5, #1
-000cd892: movs         r0, r0
-000cd894: movs         r2, r2
-000cd896: movs         r5, r1
-000cd898: lsls         r2, r3, #0x11
-000cd89a: movs         r0, r0
-000cd89c: lsrs         r7, r5, #5
-000cd89e: movs         r4, r0
-000cd8a0: movs         r4, r5
-000cd8a2: movs         r0, r0
-000cd8a4: movs         r2, r2
-000cd8a6: movs         r5, r1
-000cd8a8: asrs         r6, r3, #0xf
-000cd8aa: movs         r0, r0
-000cd8ac: subs         r4, #0x15
-000cd8ae: movs         r4, r0
-000cd8b0: movs         r0, r5
-000cd8b2: movs         r0, r0
-000cd8b4: movs         r2, r2
-000cd8b6: movs         r5, r1
-000cd8b8: ldr          r1, [pc, #0xa4]
-000cd8ba: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd9a4
-RAW: 12 00 0d 00 96 4a 00 00 63 f2 08 00 04 00 00 00 12 00 0d 00 e0 4f 00 00 2d 25 09 00 dc 00 00 00 12 00 0d 00 a0 07 00 00 2d 41 04 00 0c 00 00 00 12 00 0d 00 29 5f 00 00 bf dc 09 00 04 00 00 00
-000cd9a4: movs         r2, r2
-000cd9a6: movs         r5, r1
-000cd9a8: ldr          r2, [pc, #0x258]
-000cd9aa: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcd9f4
-RAW: 11 00 17 00 2c 20 00 00 61 cd 06 00 a4 03 00 00 12 00 0d 00 ea 0f 00 00 ac 83 0c 00 38 00 00 00 11 00 17 00 58 5c 00 00 75 a6 09 00 58 00 00 00 12 00 0d 00 d4 61 00 00 1c 61 0c 00 0c 00 00 00
-000cd9f4: movs         r1, r2
-000cd9f6: movs         r7, r2
-000cd9f8: movs         r0, #0x2c
-000cd9fa: movs         r0, r0
-000cd9fc: ldm          r5, {r0, r5, r6}
-000cd9fe: movs         r6, r0
-000cda00: lsls         r4, r4, #0xe
-000cda02: movs         r0, r0
-000cda04: movs         r2, r2
-000cda06: movs         r5, r1
-000cda08: lsrs         r2, r5, #0x1f
-000cda0a: movs         r0, r0
-000cda0c: strh         r4, [r5, #0x1c]
-000cda0e: movs         r4, r1
-000cda10: movs         r0, r7
-000cda12: movs         r0, r0
-000cda14: movs         r1, r2
-000cda16: movs         r7, r2
-000cda18: ldrb         r0, [r3, r1]
-000cda1a: movs         r0, r0
-000cda1c: adr          r6, #0x1d4
-000cda1e: movs         r1, r1
-000cda20: lsls         r0, r3, #1
-000cda22: movs         r0, r0
-000cda24: movs         r2, r2
-000cda26: movs         r5, r1
-000cda28: str          r4, [r2, #0x1c]
-000cda2a: movs         r0, r0
-000cda2c: str          r4, [r3, #0x10]
-000cda2e: movs         r4, r1
-000cda30: movs         r4, r1
-000cda32: movs         r0, r0
-000cda34: movs         r1, r2
-000cda36: movs         r1, r2
-000cda38: subs         r7, #0x75
-000cda3a: movs         r0, r0
-000cda3c: push         {r0, r1, r3, r4, r5, lr}
-000cda3e: movs         r1, r1
-000cda40: lsls         r0, r2, #1
-000cda42: movs         r0, r0
-000cda44: movs         r2, r2
-000cda46: movs         r5, r1
-000cda48: ldrh         r1, [r1, r4]
-000cda4a: movs         r0, r0
-000cda4c: ldrb         r1, [r5, #0x1b]
-000cda4e: movs         r1, r1
-000cda50: lsls         r2, r2, #7
-000cda52: movs         r0, r0
-000cda54: movs         r2, r2
-000cda56: movs         r5, r1
-000cda58: lsls         r6, r2, #0xc
-000cda5a: movs         r0, r0
-000cda5c: str          r0, [r0, #0x60]
-000cda5e: movs         r4, r1
-000cda60: movs         r0, r5
-000cda62: movs         r0, r0
-000cda64: movs         r1, r2
-000cda66: movs         r1, r2
-000cda68: asrs         r1, r3, #0x1f
-000cda6a: movs         r0, r0
-000cda6c: bxns         r7
-000cda6e: movs         r1, r1
-000cda70: lsls         r4, r4, #1
-000cda72: movs         r0, r0
-000cda74: movs         r2, r2
-000cda76: movs         r5, r1
-000cda78: subs         r0, #0xb5
-000cda7a: movs         r0, r0
-000cda7c: adds         r6, #0xd5
-000cda7e: movs         r0, r1
-000cda80: lsls         r0, r5, #3
-000cda82: movs         r0, r0
-000cda84: movs         r2, r2
-000cda86: movs         r5, r1
-000cda88: strb         r4, [r7, r7]
-000cda8a: movs         r0, r0
-000cda8c: mov          r3, ip
-000cda8e: movs         r1, r1
-000cda90: lsls         r4, r3, #3
-000cda92: movs         r0, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xcdab0
-RAW: 1e 00 00 00 12 00 0d 00 29 5c 00 00 81 9f 09 00 24 03 00 00 12 00 0d 00 55 41 00 00 b5 24 09 00 4c 00 00 00 12 00 0d 00 13 2c 00 00 c1 5a 08 00 24 01 00 00 12 00 0d 00 ba 3e 00 00 ad 27 08 00
-000cdab0: movs         r6, r3
-000cdab2: movs         r0, r0
-000cdab4: movs         r2, r2
-000cdab6: movs         r5, r1
-000cdab8: ldrb         r1, [r5, r0]
-000cdaba: movs         r0, r0
-000cdabc: ldr          r7, [sp, #0x204]
-000cdabe: movs         r1, r1
-000cdac0: lsls         r4, r4, #0xc
-000cdac2: movs         r0, r0
-000cdac4: movs         r2, r2
-000cdac6: movs         r5, r1
-000cdac8: adcs         r5, r2
-000cdaca: movs         r0, r0
-000cdacc: movs         r4, #0xb5
-000cdace: movs         r1, r1
-000cdad0: lsls         r4, r1, #1
-000cdad2: movs         r0, r0
-000cdad4: movs         r2, r2
-000cdad6: movs         r5, r1
-000cdad8: cmp          r4, #0x13
-000cdada: movs         r0, r0
-000cdadc: ldrh         r1, [r0, r3]
-000cdade: movs         r0, r1
-000cdae0: lsls         r4, r4, #4
-000cdae2: movs         r0, r0
-000cdae4: movs         r2, r2
-000cdae6: movs         r5, r1
-000cdae8: subs         r6, #0xba
-000cdaea: movs         r0, r0
-000cdaec: movs         r7, #0xad
-000cdaee: movs         r0, r1
-000cdaf0: lsls         r0, r1, #7
-000cdaf2: movs         r0, r0
-000cdaf4: movs         r2, r2
-000cdaf6: movs         r5, r1
-000cdaf8: cmp          r0, #0x53
-000cdafa: movs         r0, r0
-000cdafc: adds         r0, #0xdd
-000cdafe: movs         r5, r0
-000cdb00: lsls         r4, r0, #7
-000cdb02: movs         r0, r0
-000cdb04: movs         r2, r4
-000cdb06: movs         r5, r1
-000cdb08: adds         r6, r7, #3
-000cdb0a: movs         r0, r0
-000cdb0c: ldr          r5, [sp, #0x394]
-000cdb0e: movs         r0, r1
-000cdb10: movs         r0, r7
-000cdb12: movs         r0, r0
-000cdb14: movs         r2, r2
-000cdb16: movs         r5, r1
-000cdb18: cmp          r6, #0x28
-000cdb1a: movs         r0, r0
-000cdb1c: adr          r1, #0x2f4
-000cdb1e: movs         r7, r0
-000cdb20: lsls         r4, r1, #2
-000cdb22: movs         r0, r0
-000cdb24: movs         r2, r4
-000cdb26: movs         r5, r1
-000cdb28: subs         r0, #0xe2
-000cdb2a: movs         r0, r0
-000cdb2c: ldm          r4, {r0, r4, r5}
-000cdb2e: movs         r7, r0
-000cdb30: lsls         r2, r3, #5
-000cdb32: movs         r0, r0
-000cdb34: movs         r2, r2
-000cdb36: movs         r5, r1
-000cdb38: ldr          r6, [r7, r7]
-000cdb3a: movs         r0, r0
-000cdb3c: ldrb         r1, [r7, #0xd]
-000cdb3e: movs         r1, r1
-000cdb40: lsls         r4, r6, #5
-000cdb42: movs         r0, r0
-000cdb44: movs         r2, r2
-000cdb46: movs         r5, r1
-000cdb48: cmp          r3, #0x32
-000cdb4a: movs         r0, r0
-000cdb4c: lsls         r5, r3, #4
-000cdb4e: movs         r6, r0
-
-========================================================================
-FUNCTION CANDIDATE: 0xccfa8
-RAW: 77 05 00 00 00 00 00 00 00 00 00 00 12 00 00 00 7c 05 00 00 00 00 00 00 00 00 00 00 12 00 00 00 82 05 00 00 00 00 00 00 00 00 00 00 12 00 00 00 89 05 00 00 00 00 00 00 00 00 00 00 12 00 00 00
-000ccfa8: lsls         r7, r6, #0x15
-000ccfaa: movs         r0, r0
-000ccfac: movs         r0, r0
-000ccfae: movs         r0, r0
-000ccfb0: movs         r0, r0
-000ccfb2: movs         r0, r0
-000ccfb4: movs         r2, r2
-000ccfb6: movs         r0, r0
-000ccfb8: lsls         r4, r7, #0x15
-000ccfba: movs         r0, r0
-000ccfbc: movs         r0, r0
-000ccfbe: movs         r0, r0
-000ccfc0: movs         r0, r0
-000ccfc2: movs         r0, r0
-000ccfc4: movs         r2, r2
-000ccfc6: movs         r0, r0
-000ccfc8: lsls         r2, r0, #0x16
-000ccfca: movs         r0, r0
-000ccfcc: movs         r0, r0
-000ccfce: movs         r0, r0
-000ccfd0: movs         r0, r0
-000ccfd2: movs         r0, r0
-000ccfd4: movs         r2, r2
-000ccfd6: movs         r0, r0
-000ccfd8: lsls         r1, r1, #0x16
-000ccfda: movs         r0, r0
-000ccfdc: movs         r0, r0
-000ccfde: movs         r0, r0
-000ccfe0: movs         r0, r0
-000ccfe2: movs         r0, r0
-000ccfe4: movs         r2, r2
-000ccfe6: movs         r0, r0
-000ccfe8: lsls         r7, r1, #0x16
-000ccfea: movs         r0, r0
-000ccfec: movs         r0, r0
-000ccfee: movs         r0, r0
-000ccff0: movs         r0, r0
-000ccff2: movs         r0, r0
-000ccff4: movs         r2, r2
-000ccff6: movs         r0, r0
-000ccff8: lsls         r3, r5, #0x16
-000ccffa: movs         r0, r0
-000ccffc: movs         r0, r0
-000ccffe: movs         r0, r0
-000cd000: movs         r0, r0
-000cd002: movs         r0, r0
-000cd004: movs         r2, r2
-000cd006: movs         r0, r0
-000cd008: lsls         r2, r6, #0x16
-000cd00a: movs         r0, r0
-000cd00c: movs         r0, r0
-000cd00e: movs         r0, r0
-000cd010: movs         r0, r0
-000cd012: movs         r0, r0
-000cd014: movs         r2, r2
-000cd016: movs         r0, r0
-000cd018: lsls         r3, r7, #0x16
-000cd01a: movs         r0, r0
-000cd01c: movs         r0, r0
-000cd01e: movs         r0, r0
-000cd020: movs         r0, r0
-000cd022: movs         r0, r0
-000cd024: movs         r2, r2
-000cd026: movs         r0, r0
-000cd028: lsls         r3, r0, #0x17
-000cd02a: movs         r0, r0
-000cd02c: movs         r0, r0
-000cd02e: movs         r0, r0
-000cd030: movs         r0, r0
-000cd032: movs         r0, r0
-000cd034: movs         r2, r2
-000cd036: movs         r0, r0
-000cd038: lsls         r3, r1, #0x17
-000cd03a: movs         r0, r0
-000cd03c: movs         r0, r0
-000cd03e: movs         r0, r0
-000cd040: movs         r0, r0
-000cd042: movs         r0, r0
-000cd044: movs         r2, r2
-000cd046: movs         r0, r0
-
-========================================================================
-DYNAMIC
- 0x00000003 (PLTGOT)                     0xc7a44
- 0x00000002 (PLTRELSZ)                   2992 (bytes)
- 0x00000017 (JMPREL)                     0x784c
- 0x00000014 (PLTREL)                     REL
- 0x00000011 (REL)                        0xd698
- 0x00000012 (RELSZ)                      18008 (bytes)
- 0x00000013 (RELENT)                     8 (bytes)
- 0x6ffffffa (RELCOUNT)                   1760
- 0x0000001a (FINI_ARRAY)                 0xc76f0
- 0x0000001c (FINI_ARRAYSZ)               8 (bytes)
- 0x0000000c (INIT)                       0xccb11
-
-========================================================================
-RELOCATIONS
-000c76f0  00000017 R_ARM_RELATIVE        
-000c76f4  00000017 R_ARM_RELATIVE        
-
-========================================================================
-SYMBOLS
-   119: 00043281   124 FUNC    GLOBAL DEFAULT   13 OodleLZ_CheckSeekTableCRCs
-   122: 000930cd    20 FUNC    GLOBAL DEFAULT   13 Oodle_SetUsageWarnings
-   144: 000453a9   200 FUNC    GLOBAL DEFAULT   13 _ZN3oo234OodleLZB_CompressFast_ResetContextEPNS_29OodleLZB_CompressFast_ContextEPvii
-   147: 00042c79   108 FUNC    GLOBAL DEFAULT   13 OodleLZ_MakeSeekChunkLen
-   148: 00044379    92 FUNC    GLOBAL DEFAULT   13 _ZN3oo224Oodle_Core_Malloc_FailedEi
-   155: 0008e221  3532 FUNC    GLOBAL DEFAULT   13 _ZN3oo233newLZ_put_offset_44_or_alt_arraysEPhS0_S0_PjijfPKNS_13OodleSpeedFitEPffNS_16ENewLZ_MinOffsetEiPiPNS_16rrArenaAllocatorENS_24OodleLZ_CompressionLevelES1_S1_
-   160: 000931d9    20 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugins_SetPrintf
-   166: 00067be9 20428 FUNC    GLOBAL DEFAULT   13 _ZN3oo227newLZF_encode_chunk_optimalEPKNS_12newlz_vtableEPNS_21newlz_encoder_scratchEPKhS6_iPhS7_iPiPfPKNS_25OodleKrakenChunkDeadlinesE
-   167: 000c80fc     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo228g_fp_OodleCore_Plugin_PrintfE
-   170: 00043475    32 FUNC    GLOBAL DEFAULT   13 OodleLZ_CompressionLevel_GetName
-   186: 00045221   108 FUNC    GLOBAL DEFAULT   13 _ZN3oo234OodleLZB_CompressFast_AllocContextEiiPh
-   190: 0003e254   176 FUNC    GLOBAL DEFAULT   13 ExtractInit
-   194: 00043217   106 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetSeekEntryPackedPos
-   214: 000c83f0     1 OBJECT  GLOBAL DEFAULT BAD[0x17] _ZN3oo229g_Oodle_UsageWarningsDisabledE
-   218: 00043c3d   212 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetCompressScratchMemBound
-   219: 0004481d    38 FUNC    GLOBAL DEFAULT   13 _ZN3oo236rrLZH_ComputeHuffmanTransmissionCostEPKjiPNS_16rrArenaAllocatorEPKNS_23OodleLZ_CompressOptionsE
-   227: 00093111   108 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_Printf_Default
-   228: 0004096f    44 FUNC    GLOBAL DEFAULT   13 OodleLZ_ThreadPhased_BlockDecoderMemorySizeNeeded
-   229: 00043c15    40 FUNC    GLOBAL DEFAULT   13 _ZN3oo255OodleLZ_CompressOptions_GetDefault_Or_Copy_And_ValidateEPKNS_23OodleLZ_CompressOptionsEPS0_
-   242: 000514bd   148 FUNC    GLOBAL DEFAULT   13 _ZN3oo215Kraken_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
-   247: 0004412d    12 FUNC    GLOBAL DEFAULT   13 OodleLZ_CompressOptions_GetDefault
-   249: 000c83ec     4 OBJECT  GLOBAL DEFAULT BAD[0x17] _ZN3oo224g_Oodle_Debug_TweakValueE
-   250: 0006cd61   932 FUNC    GLOBAL DEFAULT   13 _ZN3oo218Mermaid_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
-   251: 000c83ac    56 OBJECT  GLOBAL DEFAULT BAD[0x17] _ZN3oo221g_OodleLZLegacyVTableE
-   254: 0009b53b    80 FUNC    GLOBAL DEFAULT   13 _ZN3oo216histo_estimate_JERKNS_8Histo256EifPKNS_13OodleSpeedFitE
-   264: 00085ac1   292 FUNC    GLOBAL DEFAULT   13 _ZN3oo228newLZ_put_multiarray_indexedEPhS0_PKPKhPKiijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEi
-   269: 0007cc31   346 FUNC    GLOBAL DEFAULT   13 _ZN3oo222newLZ_put_array_memsetEPhS0_PKhijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorE
-   277: 000931ed    20 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugins_SetAssertion
-   294: 0004424d   300 FUNC    GLOBAL DEFAULT   13 OodleKraken_Decode_Headerless
-   300: 000451ef    50 FUNC    GLOBAL DEFAULT   13 _ZN3oo234OodleLZB_CompressFast_ResetContextEPNS_29OodleLZB_CompressFast_ContextE
-   307: 0009310b     4 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_Free_Default
-   312: 00043209    14 FUNC    GLOBAL DEFAULT   13 OodleLZ_FindSeekEntry
-   316: 000429a9    30 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetDecodeBufferSize
-   321: 00042d55   336 FUNC    GLOBAL DEFAULT   13 OodleLZ_CreateSeekTable
-   327: 00042a81   216 FUNC    GLOBAL DEFAULT   13 _ZN3oo233OodleLZ_CompressMemcpy_DecodeTypeEiPKhiPhS1_PKNS_23OodleLZ_CompressOptionsE
-   335: 00042ce5    94 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetNumSeekChunks
-   353: 00090c49   280 FUNC    WEAK   DEFAULT   13 _ZN3oo211OodleDeleteINS_10LRMCascadeEEEvPT_
-   356: 00042505  1188 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetCompressedStepForRawStep
-   360: 000423ed   140 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetFirstChunkCompressor
-   361: 00040af1   268 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_Create
-   364: 00042ea5   852 FUNC    GLOBAL DEFAULT   13 OodleLZ_FillSeekTable
-   384: 00040c01   236 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_Reset
-   385: 00044139   276 FUNC    GLOBAL DEFAULT   13 OodleLZ_CompressOptions_Validate
-   405: 000931bd    28 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugins_SetAllocators
-   407: 000432fd    46 FUNC    GLOBAL DEFAULT   13 _ZN3oo221OodleLZ_InitSeekTableEPNS_17OodleLZ_SeekTableENS_22OodleLZSeekTable_FlagsEi
-   408: 000c80f4     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo235g_fp_OodleCore_Plugin_MallocAlignedE
-   411: 00042479   140 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetChunkCompressor
-   412: 000837bd   412 FUNC    GLOBAL DEFAULT   13 _ZN3oo229newLZ_put_array_split2_hintedEPhS0_PKhijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEiPji
-   415: 000c8104     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo228g_fp_OodleCore_Plugin_RunJobE
-   417: 0007f251  3888 FUNC    GLOBAL DEFAULT   13 _ZN3oo220newLZ_put_array_tansEPhS0_PKhiPKjfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorE
-   422: 000431f9    16 FUNC    GLOBAL DEFAULT   13 OodleLZ_FreeSeekTable
-   436: 000c80e4     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo227g_OodleLZ_LW_LRM_hashLengthE
-   438: 00066fa1  2744 FUNC    GLOBAL DEFAULT   13 _ZN3oo224Mermaid_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
-   446: 00040ced    24 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_Destroy
-   449: 0004c5bd   756 FUNC    GLOBAL DEFAULT   13 _ZN3oo223Kraken_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
-   461: 000421f1   508 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetAllChunksCompressor
-   466: 00042b61   280 FUNC    GLOBAL DEFAULT   13 _ZN3oo233OodleLZ_CompressMemcpy_CompressorENS_18OodleLZ_CompressorEPKhiPhS2_PKNS_23OodleLZ_CompressOptionsE
-   467: 0007d585  2104 FUNC    GLOBAL DEFAULT   13 _ZN3oo220newLZ_put_array_huffEPhS0_PKhiPKjfPKNS_13OodleSpeedFitEPffPjjPNS_16rrArenaAllocatorEi
-   472: 00043495    28 FUNC    GLOBAL DEFAULT   13 OodleLZ_Jobify_GetName
-   477: 00080d95  1632 FUNC    GLOBAL DEFAULT   13 _ZN3oo219newLZ_put_array_rleEPhS0_PKhifPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEji
-   480: 0003e304   120 FUNC    GLOBAL DEFAULT   13 ExtractUnInit
-   526: 00092ff9    12 FUNC    GLOBAL DEFAULT   13 _ZN3oo218Oodle_PlatformDescEv
-   534: 00093065   104 FUNC    GLOBAL DEFAULT   13 Oodle_SetConfigValues
-   549: 000931a9    16 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_RunJob_Default
-   550: 0004332d   328 FUNC    GLOBAL DEFAULT   13 _ZN3oo217OodleLZ_LogBlocksEPKvii
-   554: 00041ac9    28 FUNC    GLOBAL DEFAULT   13 OodleLZ_Compressor_GetName
-   559: 000c80f0     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo242g_OodleLZ_BackwardsCompatible_MajorVersionE
-   571: 0007c801  1072 FUNC    GLOBAL DEFAULT   13 _ZN3oo221newLZ_put_array_histoEPhS0_PKhiPKjjfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEi
-   579: 00043f75   276 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_MakeValidCircularWindowSize
-   582: 00078009   148 FUNC    GLOBAL DEFAULT   13 _ZN3oo216Mermaid_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
-   584: 000931b9     2 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_WaitJob_Default
-   591: 00041af1  1792 FUNC    GLOBAL DEFAULT   13 OodleLZ_Decompress
-   598: 000c8100     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo238g_fp_OodleCore_Plugin_DisplayAssertionE
-   601: 00040d05  3268 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_DecodeSome
-   613: 00093101    10 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_MallocAligned_Default
-   633: 00045471   860 FUNC    GLOBAL DEFAULT   13 _ZN3oo233OodleLZB_CompressFast_WithContextEPNS_29OodleLZB_CompressFast_ContextEPKviPvNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsENS_22OodleLZ_EncoderHeadersE
-   637: 0004099d   108 FUNC    GLOBAL DEFAULT   13 OodleLZDecoder_MemorySizeNeeded
-   639: 000c80ec     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo232g_OodleLZ_Decoder_Max_Stack_SizeE
-   640: 0004528d   224 FUNC    WEAK   DEFAULT   13 _ZN3oo229OodleLZB_CompressFast_ContextC2EPhbi
-   642: 00042d43    18 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetSeekTableMemorySizeNeeded
-   645: 00040945    42 FUNC    GLOBAL DEFAULT   13 _ZN3oo233OodleLZ_Compressor_ScratchMemSizeENS_18OodleLZ_CompressorEi
-   647: 000932d5   104 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_Printf_Verbose
-   649: 0004536d    60 FUNC    GLOBAL DEFAULT   13 _ZN3oo233OodleLZB_CompressFast_FreeContextEPNS_29OodleLZB_CompressFast_ContextE
-   652: 0007ce09   248 FUNC    GLOBAL DEFAULT   13 _ZN3oo215newLZ_put_arrayEPhS0_PKhijfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEiPj
-   653: 00093005    96 FUNC    GLOBAL DEFAULT   13 Oodle_GetConfigValues
-   658: 00046c79   164 FUNC    GLOBAL DEFAULT   13 _ZN3oo212LZB_CompressEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES1_PKNS_10LRMCascadeE
-   681: 00055af9   348 FUNC    GLOBAL DEFAULT   13 _ZN3oo220Leviathan_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
-   685: 0009324d    88 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugins_SetJobSystemAndCount
-   689: 000930e1    32 FUNC    GLOBAL DEFAULT   13 _ZN3oo215OodleCore_EnterEv
-   695: 000429c7   134 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetInPlaceDecodeBufferSize
-   696: 000c80e8     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo225g_OodleLZ_LW_LRM_jumpbitsE
-   703: 000599bd   148 FUNC    GLOBAL DEFAULT   13 _ZN3oo218Leviathan_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
-   704: 00093201    76 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugins_SetJobSystem
-   706: 0004c131    68 FUNC    GLOBAL DEFAULT   13 OodleLZLegacyVTable_InstallToCore
-   712: 000c80e0     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo221g_OodleLZ_LW_LRM_stepE
-   727: 000932a5    48 FUNC    GLOBAL DEFAULT   13 _ZN3oo240OodleCore_Plugin_GetJobTargetParallelismEv
-   741: 0009317d    44 FUNC    GLOBAL DEFAULT   13 OodleCore_Plugin_DisplayAssertion_Default
-   746: 000c80f8     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo226g_fp_OodleCore_Plugin_FreeE
-   750: 0005509d  2252 FUNC    GLOBAL DEFAULT   13 _ZN3oo226Leviathan_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
-   752: 0007c529   308 FUNC    GLOBAL DEFAULT   13 _ZN3oo227newlz_array_estimate_huff_JEPKjiifPKNS_13OodleSpeedFitE
-   756: 0007d20d   420 FUNC    GLOBAL DEFAULT   13 _ZN3oo229newLZ_put_array_small_allowedEPhS0_PKhijfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEiPj
-   757: 00051551   276 FUNC    GLOBAL DEFAULT   13 _ZN3oo214Hydra_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
-   763: 00044089   164 FUNC    GLOBAL DEFAULT   13 _ZN3oo219GetLZMatchTableBitsEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEiiii
-   767: 0004d0a9   564 FUNC    GLOBAL DEFAULT   13 _ZN3oo217Kraken_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
-   783: 000c80dc     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo231g_OodleLZ_LW_MinSizeLZHFallbackE
-   798: 000c8108     4 OBJECT  GLOBAL DEFAULT   22 _ZN3oo229g_fp_OodleCore_Plugin_WaitJobE
-   805: 00042a4d    46 FUNC    GLOBAL DEFAULT   13 OodleLZ_GetCompressedBufferSizeNeeded
-   807: 000434b1  1892 FUNC    GLOBAL DEFAULT   13 OodleLZ_Compress
-   809: 00092ea1    84 FUNC    GLOBAL DEFAULT   13 _ZN3oo236merge_entropysets_for_entropy_arraysERNS_8vector_aINS_10entropysetEEEfPKNS_13OodleSpeedFitEiPNS_16rrArenaAllocatorE
-   811: 00085be5  4348 FUNC    GLOBAL DEFAULT   13 _ZN3oo225newLZ_put_array_sub_splitEPhS0_PKhiPKjPNS_16rrArenaAllocatorEijfPKNS_13OodleSpeedFitEfPf
-   817: 00083961  8544 FUNC    GLOBAL DEFAULT   13 _ZN3oo232newLZ_put_multiarray_indexed_subEPhS0_PKPKhPKiijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEi
-
-========================================================================
-SECTIONS
-There are 23 section headers, starting at offset 0xcff68:
-
-Section Headers:
-  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
-  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
-  [ 1] .note.android.ident NOTE            00011cf0 011cf0 000098 00   A  0   0  4
-  [ 2] .note.gnu.build-id NOTE            000001cc 0001cc 000024 00   A  0   0  4
-  [ 3] .dynsym           DYNSYM          000d2a58 0cca58 0034e0 10   A  4   1  4
-  [ 4] .dynstr           STRTAB          000001f0 0001f0 00765a 00   A  0   0  1
-  [ 5] .gnu.hash         GNU_HASH        0000a4fc 00a4fc 001578 04   A  3   0  4
-  [ 6] .hash             HASH            0000ba74 00ba74 001528 04   A  3   0  4
-  [ 7] .gnu.version      VERSYM          0000cf9c 00cf9c 00067e 02   A  3   0  2
-  [ 8] .gnu.version_d    VERDEF          0000d61c 00d61c 00001c 00   A  4   1  4
-  [ 9] .gnu.version_r    VERNEED         0000d638 00d638 000060 00   A  4   3  4
-  [10] .rel.dyn          REL             0000d698 00d698 004658 08   A  3   0  4
-  [11] .rel.plt          REL             0000784c 00784c 000bb0 08  AI  3  21  4
-  [12] .plt              PROGBITS        00012700 012700 001124 00  AX  0   0  4
-  [13] .text             PROGBITS        00013830 013830 095c84 00  AX  0   0 16
-  [14] .ARM.exidx        ARM_EXIDX       000a94b4 0a94b4 003730 08  AL 13   0  4
-  [15] .ARM.extab        PROGBITS        000acbe4 0acbe4 005f24 00   A  0   0  4
-  [16] .rodata           PROGBITS        000b2b10 0b2b10 010c00 00   A  0   0 16
-  [17] .data.rel.ro      PROGBITS        000c5198 0c4198 002558 00  WA  0   0  8
-  [18] .fini_array       FINI_ARRAY      000c76f0 0c66f0 000008 04  WA  0   0  4
-  [19] .dynamic          DYNAMIC         000c7728 0c6728 000118 08  WA  4   0  4
-  [20] .got              PROGBITS        000c784c 0c684c 0007b4 00  WA  0   0  4
-  [21] .data             PROGBITS        000c8000 0c7000 00011c 00  WA  0   0  4
-  [22] .shstrtab         STRTAB          00000000 0c711c 00011b 00      0   0  1
-Key to Flags:
-  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
-  L (link order), O (extra OS processing required), G (group), T (TLS),
-  C (compressed), x (unknown), o (OS specific), E (exclude),
-  D (mbind), y (purecode), p (processor specific)
-
-SAVED: /content/drive/MyDrive/LQ_ANALYSIS/OUTPUT/libextractor_init_callgraph.txt
-
+========== CUSTOM TRAMPOLINE ==========
+0x000cda70: 0x00003bec
+0x000cda74: 0x00003b0e
+0x000cda78: 0x0000345c
+0x000cda7c: 0x000023ce
+0x000cda80: 0x00003f6c
+0x000cda84: 0x00003f58
+0x000cda88: 0x00003a12
+0x000cda8c: 0x000039fc
