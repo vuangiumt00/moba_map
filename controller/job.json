@@ -1,8 +1,10 @@
 {
   "id": "xref-cec98-001",
-  "status": "pending",
+  "status": "done",
   "task": "inspect_reloc_xrefs",
   "file_path": "/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so",
   "va": "0xCEC98",
-  "description": "Inspect ELF relocations affecting VA 0xCEC98 and scan raw 32-bit literal references to this address."
+  "description": "Inspect ELF relocations affecting VA 0xCEC98 and scan raw 32-bit literal references to this address.",
+  "result_path": "results/xref-cec98-001.json",
+  "completed_utc": "2026-12-15T13:38:12Z"
 }
