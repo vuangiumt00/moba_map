@@ -1,632 +1,2796 @@
 
-===== extract_arm | exit=0 =====
-
-/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so:     file format elf32-littlearm
-
-
-Disassembly of section .text:
-
-0003e240 <operator delete[](void*)+0x5ea4>:
-   3e240:	594de0f3 	stmdbpl	sp, {r0, r1, r4, r5, r6, r7, sp, lr, pc}^
-   3e244:	572fa2b6 			@ <UNDEFINED> instruction: 0x572fa2b6
-   3e248:	52f2b2b3 	rscspl	r11, r2, #805306379	@ 0x3000000b
-   3e24c:	50f962ba 	ldrhtpl	r6, [r9], #42	@ 0x2a
-   3e250:	5a0f3a82 	bpl	40cc60 <_end+0x342638>
-
-0003e254 <ExtractInit>:
-   3e254:	5b9fff42 	blpl	fe83df64 <_end+0xfe77393c>
-   3e258:	503f02aa 	eorspl	r0, pc, r10, lsr #5
-   3e25c:	50ff62ba 	ldrhtpl	r6, [pc], #42
-   3e260:	5312d2b2 	tstpl	r2, #536870923	@ 0x2000000b
-   3e264:	572db236 			@ <UNDEFINED> instruction: 0x572db236
-   3e268:	552db2b2 	strpl	r11, [sp, #-690]!	@ 0xfffffd4e
-   3e26c:	51e2b2b2 	strhpl	r11, [r2, #34]!	@ 0x22
-   3e270:	a8b2b2aa 	ldmge	r2!, {r1, r3, r5, r7, r9, r12, sp, pc}
-   3e274:	5112b2aa 	tstpl	r2, r10, lsr #5
-   3e278:	5312c2b1 	tstpl	r2, #268435467	@ 0x1000000b
-   3e27c:	5312f2b0 	tstpl	r2, #176, 4	@ <UNPREDICTABLE>
-   3e280:	5312e2b3 	tstpl	r2, #805306379	@ 0x3000000b
-   3e284:	572932ba 			@ <UNDEFINED> instruction: 0x572932ba
-   3e288:	594de3ef 	stmdbpl	sp, {r0, r1, r2, r3, r5, r6, r7, r8, r9, sp, lr, pc}^
-   3e28c:	572da2d2 			@ <UNDEFINED> instruction: 0x572da2d2
-   3e290:	4072b2e2 	rsbsmi	r11, r2, r2, ror #5
-   3e294:	572d92ee 	strpl	r9, [sp, -lr, ror #5]!
-   3e298:	531282b6 	tstpl	r2, #1610612747	@ 0x6000000b
-   3e29c:	523da2b3 	eorspl	r10, sp, #805306379	@ 0x3000000b
-   3e2a0:	552d92b0 	strpl	r9, [sp, #-688]!	@ 0xfffffd50
-   3e2a4:	5733b2b2 			@ <UNDEFINED> instruction: 0x5733b2b2
-   3e2a8:	5312a2b4 	tstpl	r2, #180, 4	@ 0x4000000b
-   3e2ac:	503092ba 	ldrhtpl	r9, [r0], -r10
-   3e2b0:	573292b2 			@ <UNDEFINED> instruction: 0x573292b2
-   3e2b4:	511292b2 			@ <UNDEFINED> instruction: 0x511292b2
-   3e2b8:	5a3fb332 	bpl	102af88 <_end+0xf60960>
-   3e2bc:	573292a6 	ldrpl	r9, [r2, -r6, lsr #5]!
-   3e2c0:	503292b6 	ldrhtpl	r9, [r2], -r6
-   3e2c4:	46f0b83d 			@ <UNDEFINED> instruction: 0x46f0b83d
-   3e2c8:	531292b7 	tstpl	r2, #1879048203	@ 0x7000000b
-   3e2cc:	59b2bafc 	ldmibpl	r2!, {r2, r3, r4, r5, r6, r7, r9, r11, r12, sp, pc}
-   3e2d0:	572db296 			@ <UNDEFINED> instruction: 0x572db296
-   3e2d4:	552db2b2 	strpl	r11, [sp, #-690]!	@ 0xfffffd4e
-   3e2d8:	572da292 			@ <UNDEFINED> instruction: 0x572da292
-   3e2dc:	5032b2b3 	ldrhtpl	r11, [r2], -r3
-   3e2e0:	523da2b3 	eorspl	r10, sp, #805306379	@ 0x3000000b
-   3e2e4:	5733b2b2 			@ <UNDEFINED> instruction: 0x5733b2b2
-   3e2e8:	50f962aa 	rscspl	r6, r9, r10, lsr #5
-   3e2ec:	5a0f3f42 	bpl	40dffc <_end+0x3439d4>
-   3e2f0:	b2ba13be 	adcslt	r1, r10, #-134217726	@ 0xf8000002
-   3e2f4:	b2ba126e 	adcslt	r1, r10, #-536870906	@ 0xe0000006
-   3e2f8:	b2ba24ca 	adcslt	r2, r10, #-905969664	@ 0xca000000
-   3e2fc:	b2ba1212 	adcslt	r1, r10, #536870913	@ 0x20000001
-   3e300:	b2ba1226 	adcslt	r1, r10, #1610612738	@ 0x60000002
-
-0003e304 <ExtractUnInit>:
-   3e304:	5b9ffea2 	blpl	fe83dd94 <_end+0xfe77376c>
-   3e308:	503f02ba 	ldrhtpl	r0, [pc], -r10
-   3e30c:	572df2e6 	strpl	pc, [sp, -r6, ror #5]!
-   3e310:	572db2e6 	strpl	r11, [sp, -r6, ror #5]!
-   3e314:	523df2b6 	eorspl	pc, sp, #1610612747	@ 0x6000000b
-   3e318:	552db2b2 	strpl	r11, [sp, #-690]!	@ 0xfffffd4e
-   3e31c:	50e2b2b3 	strhtpl	r11, [r2], #35	@ 0x23
-   3e320:	5736b2b2 			@ <UNDEFINED> instruction: 0x5736b2b2
-   3e324:	7a0f3ea2 	bvc	40ddb4 <_end+0x34378c>
-   3e328:	572db2f2 			@ <UNDEFINED> instruction: 0x572db2f2
-   3e32c:	552db2b2 	strpl	r11, [sp, #-690]!	@ 0xfffffd4e
-   3e330:	59b2ba8e 	ldmibpl	r2!, {r1, r2, r3, r7, r9, r11, r12, sp, pc}
-   3e334:	572db28a 	strpl	r11, [sp, -r10, lsl #5]!
-   3e338:	552db2b2 	strpl	r11, [sp, #-690]!	@ 0xfffffd4e
-   3e33c:	51e2b2b2 	strhpl	r11, [r2, #34]!	@ 0x22
-   3e340:	b8b2b2b0 	ldmlt	r2!, {r4, r5, r7, r9, r12, sp, pc}
-   3e344:	5722a2b2 			@ <UNDEFINED> instruction: 0x5722a2b2
-   3e348:	5723a2aa 	strpl	r10, [r3, -r10, lsr #5]!
-   3e34c:	539d4d83 	orrspl	r4, sp, #8384	@ 0x20c0
-   3e350:	572db292 			@ <UNDEFINED> instruction: 0x572db292
-   3e354:	5112a2b2 			@ <UNDEFINED> instruction: 0x5112a2b2
-   3e358:	5736a2b2 			@ <UNDEFINED> instruction: 0x5736a2b2
-   3e35c:	523db2b2 	eorspl	r11, sp, #536870923	@ 0x2000000b
-   3e360:	5732a2b2 			@ <UNDEFINED> instruction: 0x5732a2b2
-   3e364:	5a0f3ea2 	bpl	40ddf4 <_end+0x3437cc>
-   3e368:	b2ba12d2 	adcslt	r1, r10, #536870925	@ 0x2000000d
-   3e36c:	b2ba12ee 	adcslt	r1, r10, #-536870898	@ 0xe000000e
-   3e370:	b2ba12fe 	adcslt	r1, r10, #-536870897	@ 0xe000000f
-   3e374:	b2ba12f2 	adcslt	r1, r10, #536870927	@ 0x2000000f
-   3e378:	b2ba12ae 	adcslt	r1, r10, #-536870902	@ 0xe000000a
-
-0003e37c <ExtractFile>:
-   3e37c:	572d92b6 			@ <UNDEFINED> instruction: 0x572d92b6
-   3e380:	552d92b0 	strpl	r9, [sp, #-688]!	@ 0xfffffd50
-   3e384:	58b2b10d 	ldmpl	r2!, {r0, r2, r3, r8, r12, sp, pc}
-   3e388:	b2ba2d4a 	adcslt	r2, r10, #4736	@ 0x1280
-
-0003e38c <ExtractFile2>:
-   3e38c:	572d82b6 			@ <UNDEFINED> instruction: 0x572d82b6
-   3e390:	552d82b1 	strpl	r8, [sp, #-689]!	@ 0xfffffd4f
-   3e394:	58b2b0e0 	ldmpl	r2!, {r5, r6, r7, r12, sp, pc}
-   3e398:	b2ba2d5a 	adcslt	r2, r10, #5760	@ 0x1680
-   3e39c:	572db2b6 			@ <UNDEFINED> instruction: 0x572db2b6
-/usr/bin/arm-linux-gnueabihf-objdump: /content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so: version count (831) does not match symbol count (846)
+===== elf_header | exit=0 =====
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          851816 (bytes into file)
+  Flags:                             0x5000200, Version5 EABI, soft-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         12
+  Size of section headers:           40 (bytes)
+  Number of section headers:         23
+  Section header string table index: 22
 
 
-===== extract_thumb | exit=0 =====
+===== segments | exit=0 =====
 
-/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so:     file format elf32-littlearm
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 12 program headers, starting at offset 52
 
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  PHDR           0x000034 0x00000034 0x00000034 0x00100 0x00100 R   0x4
+  LOAD           0x000000 0x00000000 0x00000000 0xc3710 0xc3710 R E 0x1000
+  LOAD           0x0c4198 0x000c5198 0x000c5198 0x02f84 0x05490 RW  0x1000
+  DYNAMIC        0x0c6728 0x000c7728 0x000c7728 0x00118 0x00118 RW  0x4
+  NOTE           0x0001cc 0x000001cc 0x000001cc 0x00024 0x00024 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  EXIDX          0x0a94b4 0x000a94b4 0x000a94b4 0x03730 0x03730 R   0x4
+  GNU_RELRO      0x0c4198 0x000c5198 0x000c5198 0x02e68 0x02e68 RW  0x8
+  LOAD           0x0c8000 0x000cb000 0x000cb000 0x02b30 0x02b30 R E 0x1000
+  LOAD           0x0ca000 0x000ce000 0x000ce000 0x00cc4 0x01000 RW  0x1000
+  LOAD           0x0ca000 0x000cf000 0x000cf000 0x02a58 0x02a65 RW  0x1000
+  LOAD           0x0cc000 0x000d2000 0x000d2000 0x03f64 0x03f64 RW  0x1000
 
-Disassembly of section .text:
-
-0003e240 <operator delete[](void*)+0x5ea4>:
-   3e240:	e0f3      	b.n	3e42a <ExtractFile2+0x9e>
-   3e242:	594d      	ldr	r5, [r1, r5]
-   3e244:	a2b6      	add	r2, pc, #728	@ (adr r2, 3e520 <ExtractFile2+0x194>)
-   3e246:	572f      	ldrsb	r7, [r5, r4]
-   3e248:	b2b3      	uxth	r3, r6
-   3e24a:	52f2      	strh	r2, [r6, r3]
-   3e24c:	62ba      	str	r2, [r7, #40]	@ 0x28
-   3e24e:	50f9      	str	r1, [r7, r3]
-   3e250:	3a82      	subs	r2, #130	@ 0x82
-   3e252:	5a0f      	ldrh	r7, [r1, r0]
-
-0003e254 <ExtractInit>:
-   3e254:	ff42 5b9f 	vqrdmlah.s<illegal width 8>	d21, d18, d15
-   3e258:	02aa      	lsls	r2, r5, #10
-   3e25a:	503f      	str	r7, [r7, r0]
-   3e25c:	62ba      	str	r2, [r7, #40]	@ 0x28
-   3e25e:	50ff      	str	r7, [r7, r3]
-   3e260:	d2b2      	bcs.n	3e1c8 <operator delete[](void*)+0x5e2c>
-   3e262:	5312      	strh	r2, [r2, r4]
-   3e264:	b236      	sxth	r6, r6
-   3e266:	572d      	ldrsb	r5, [r5, r4]
-   3e268:	b2b2      	uxth	r2, r6
-   3e26a:	552d      	strb	r5, [r5, r4]
-   3e26c:	b2b2      	uxth	r2, r6
-   3e26e:	51e2      	str	r2, [r4, r7]
-   3e270:	b2aa      	uxth	r2, r5
-   3e272:	a8b2      	add	r0, sp, #712	@ 0x2c8
-   3e274:	b2aa      	uxth	r2, r5
-   3e276:	5112      	str	r2, [r2, r4]
-   3e278:	c2b1      	stmia	r2!, {r0, r4, r5, r7}
-   3e27a:	5312      	strh	r2, [r2, r4]
-   3e27c:	f2b0 5312 			@ <UNDEFINED> instruction: 0xf2b05312
-   3e280:	e2b3      	b.n	3e7ea <JNI_OnLoad+0x4a>
-   3e282:	5312      	strh	r2, [r2, r4]
-   3e284:	32ba      	adds	r2, #186	@ 0xba
-   3e286:	5729      	ldrsb	r1, [r5, r4]
-   3e288:	e3ef      	b.n	3ea6a <JNI_OnLoad+0x2ca>
-   3e28a:	594d      	ldr	r5, [r1, r5]
-   3e28c:	a2d2      	add	r2, pc, #840	@ (adr r2, 3e5d8 <ExtractFile2+0x24c>)
-   3e28e:	572d      	ldrsb	r5, [r5, r4]
-   3e290:	b2e2      	uxtb	r2, r4
-   3e292:	4072      	eors	r2, r6
-   3e294:	92ee      	str	r2, [sp, #952]	@ 0x3b8
-   3e296:	572d      	ldrsb	r5, [r5, r4]
-   3e298:	82b6      	strh	r6, [r6, #20]
-   3e29a:	5312      	strh	r2, [r2, r4]
-   3e29c:	a2b3      	add	r2, pc, #716	@ (adr r2, 3e56c <ExtractFile2+0x1e0>)
-   3e29e:	523d      	strh	r5, [r7, r0]
-   3e2a0:	92b0      	str	r2, [sp, #704]	@ 0x2c0
-   3e2a2:	552d      	strb	r5, [r5, r4]
-   3e2a4:	b2b2      	uxth	r2, r6
-   3e2a6:	5733      	ldrsb	r3, [r6, r4]
-   3e2a8:	a2b4      	add	r2, pc, #720	@ (adr r2, 3e57c <ExtractFile2+0x1f0>)
-   3e2aa:	5312      	strh	r2, [r2, r4]
-   3e2ac:	92ba      	str	r2, [sp, #744]	@ 0x2e8
-   3e2ae:	5030      	str	r0, [r6, r0]
-   3e2b0:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   3e2b2:	5732      	ldrsb	r2, [r6, r4]
-   3e2b4:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   3e2b6:	5112      	str	r2, [r2, r4]
-   3e2b8:	b332      	cbz	r2, 3e308 <ExtractUnInit+0x4>
-   3e2ba:	5a3f      	ldrh	r7, [r7, r0]
-   3e2bc:	92a6      	str	r2, [sp, #664]	@ 0x298
-   3e2be:	5732      	ldrsb	r2, [r6, r4]
-   3e2c0:	92b6      	str	r2, [sp, #728]	@ 0x2d8
-   3e2c2:	5032      	str	r2, [r6, r0]
-   3e2c4:	b83d      			@ <UNDEFINED> instruction: 0xb83d
-   3e2c6:	46f0      	mov	r8, lr
-   3e2c8:	92b7      	str	r2, [sp, #732]	@ 0x2dc
-   3e2ca:	5312      	strh	r2, [r2, r4]
-   3e2cc:	bafc      	revsh	r4, r7
-   3e2ce:	59b2      	ldr	r2, [r6, r6]
-   3e2d0:	b296      	uxth	r6, r2
-   3e2d2:	572d      	ldrsb	r5, [r5, r4]
-   3e2d4:	b2b2      	uxth	r2, r6
-   3e2d6:	552d      	strb	r5, [r5, r4]
-   3e2d8:	a292      	add	r2, pc, #584	@ (adr r2, 3e524 <ExtractFile2+0x198>)
-   3e2da:	572d      	ldrsb	r5, [r5, r4]
-   3e2dc:	b2b3      	uxth	r3, r6
-   3e2de:	5032      	str	r2, [r6, r0]
-   3e2e0:	a2b3      	add	r2, pc, #716	@ (adr r2, 3e5b0 <ExtractFile2+0x224>)
-   3e2e2:	523d      	strh	r5, [r7, r0]
-   3e2e4:	b2b2      	uxth	r2, r6
-   3e2e6:	5733      	ldrsb	r3, [r6, r4]
-   3e2e8:	62aa      	str	r2, [r5, #40]	@ 0x28
-   3e2ea:	50f9      	str	r1, [r7, r3]
-   3e2ec:	3f42      	subs	r7, #66	@ 0x42
-   3e2ee:	5a0f      	ldrh	r7, [r1, r0]
-   3e2f0:	13be      	asrs	r6, r7, #14
-   3e2f2:	b2ba      	uxth	r2, r7
-   3e2f4:	126e      	asrs	r6, r5, #9
-   3e2f6:	b2ba      	uxth	r2, r7
-   3e2f8:	24ca      	movs	r4, #202	@ 0xca
-   3e2fa:	b2ba      	uxth	r2, r7
-   3e2fc:	1212      	asrs	r2, r2, #8
-   3e2fe:	b2ba      	uxth	r2, r7
-   3e300:	1226      	asrs	r6, r4, #8
-   3e302:	b2ba      	uxth	r2, r7
-
-0003e304 <ExtractUnInit>:
-   3e304:	fea2 5b9f 	mcr2	11, 5, r5, cr2, cr15, {4}	@ <UNPREDICTABLE>
-   3e308:	02ba      	lsls	r2, r7, #10
-   3e30a:	503f      	str	r7, [r7, r0]
-   3e30c:	f2e6 572d 			@ <UNDEFINED> instruction: 0xf2e6572d
-   3e310:	b2e6      	uxtb	r6, r4
-   3e312:	572d      	ldrsb	r5, [r5, r4]
-   3e314:	f2b6 523d 			@ <UNDEFINED> instruction: 0xf2b6523d
-   3e318:	b2b2      	uxth	r2, r6
-   3e31a:	552d      	strb	r5, [r5, r4]
-   3e31c:	b2b3      	uxth	r3, r6
-   3e31e:	50e2      	str	r2, [r4, r3]
-   3e320:	b2b2      	uxth	r2, r6
-   3e322:	5736      	ldrsb	r6, [r6, r4]
-   3e324:	3ea2      	subs	r6, #162	@ 0xa2
-   3e326:	7a0f      	ldrb	r7, [r1, #8]
-   3e328:	b2f2      	uxtb	r2, r6
-   3e32a:	572d      	ldrsb	r5, [r5, r4]
-   3e32c:	b2b2      	uxth	r2, r6
-   3e32e:	552d      	strb	r5, [r5, r4]
-   3e330:	ba8e      	hlt	0x000e
-   3e332:	59b2      	ldr	r2, [r6, r6]
-   3e334:	b28a      	uxth	r2, r1
-   3e336:	572d      	ldrsb	r5, [r5, r4]
-   3e338:	b2b2      	uxth	r2, r6
-   3e33a:	552d      	strb	r5, [r5, r4]
-   3e33c:	b2b2      	uxth	r2, r6
-   3e33e:	51e2      	str	r2, [r4, r7]
-   3e340:	b2b0      	uxth	r0, r6
-   3e342:	b8b2      			@ <UNDEFINED> instruction: 0xb8b2
-   3e344:	a2b2      	add	r2, pc, #712	@ (adr r2, 3e610 <ExtractFile2+0x284>)
-   3e346:	5722      	ldrsb	r2, [r4, r4]
-   3e348:	a2aa      	add	r2, pc, #680	@ (adr r2, 3e5f4 <ExtractFile2+0x268>)
-   3e34a:	5723      	ldrsb	r3, [r4, r4]
-   3e34c:	4d83      	ldr	r5, [pc, #524]	@ (3e55c <ExtractFile2+0x1d0>)
-   3e34e:	539d      	strh	r5, [r3, r6]
-   3e350:	b292      	uxth	r2, r2
-   3e352:	572d      	ldrsb	r5, [r5, r4]
-   3e354:	a2b2      	add	r2, pc, #712	@ (adr r2, 3e620 <ExtractFile2+0x294>)
-   3e356:	5112      	str	r2, [r2, r4]
-   3e358:	a2b2      	add	r2, pc, #712	@ (adr r2, 3e624 <ExtractFile2+0x298>)
-   3e35a:	5736      	ldrsb	r6, [r6, r4]
-   3e35c:	b2b2      	uxth	r2, r6
-   3e35e:	523d      	strh	r5, [r7, r0]
-   3e360:	a2b2      	add	r2, pc, #712	@ (adr r2, 3e62c <ExtractFile2+0x2a0>)
-   3e362:	5732      	ldrsb	r2, [r6, r4]
-   3e364:	3ea2      	subs	r6, #162	@ 0xa2
-   3e366:	5a0f      	ldrh	r7, [r1, r0]
-   3e368:	12d2      	asrs	r2, r2, #11
-   3e36a:	b2ba      	uxth	r2, r7
-   3e36c:	12ee      	asrs	r6, r5, #11
-   3e36e:	b2ba      	uxth	r2, r7
-   3e370:	12fe      	asrs	r6, r7, #11
-   3e372:	b2ba      	uxth	r2, r7
-   3e374:	12f2      	asrs	r2, r6, #11
-   3e376:	b2ba      	uxth	r2, r7
-   3e378:	12ae      	asrs	r6, r5, #10
-   3e37a:	b2ba      	uxth	r2, r7
-
-0003e37c <ExtractFile>:
-   3e37c:	92b6      	str	r2, [sp, #728]	@ 0x2d8
-   3e37e:	572d      	ldrsb	r5, [r5, r4]
-   3e380:	92b0      	str	r2, [sp, #704]	@ 0x2c0
-   3e382:	552d      	strb	r5, [r5, r4]
-   3e384:	b10d      	cbz	r5, 3e38a <ExtractFile+0xe>
-   3e386:	58b2      	ldr	r2, [r6, r2]
-   3e388:	2d4a      	cmp	r5, #74	@ 0x4a
-   3e38a:	b2ba      	uxth	r2, r7
-
-0003e38c <ExtractFile2>:
-   3e38c:	82b6      	strh	r6, [r6, #20]
-   3e38e:	572d      	ldrsb	r5, [r5, r4]
-   3e390:	82b1      	strh	r1, [r6, #20]
-   3e392:	552d      	strb	r5, [r5, r4]
-   3e394:	b0e0      	sub	sp, #384	@ 0x180
-   3e396:	58b2      	ldr	r2, [r6, r2]
-   3e398:	2d5a      	cmp	r5, #90	@ 0x5a
-   3e39a:	b2ba      	uxth	r2, r7
-   3e39c:	b2b6      	uxth	r6, r6
-   3e39e:	572d      	ldrsb	r5, [r5, r4]
-/usr/bin/arm-linux-gnueabihf-objdump: /content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so: version count (831) does not match symbol count (846)
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .note.gnu.build-id .dynstr .gnu.hash .hash .gnu.version .gnu.version_d .gnu.version_r .rel.dyn .rel.plt .plt .text .ARM.exidx .ARM.extab .rodata 
+   02     .data.rel.ro .fini_array .dynamic .got .data 
+   03     .dynamic 
+   04     .note.gnu.build-id 
+   05     
+   06     .ARM.exidx 
+   07     .data.rel.ro .fini_array .dynamic .got 
+   08     
+   09     
+   10     
+   11     .dynsym 
 
 
-===== oodle_arm | exit=0 =====
+===== sections | exit=0 =====
+There are 23 section headers, starting at offset 0xcff68:
 
-/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so:     file format elf32-littlearm
-
-
-Disassembly of section .text:
-
-00041af0 <OodleLZ_Decompress>:
-   41af0:	0742      	lsls	r2, r0, #29
-   41af2:	1db1      	adds	r1, r6, #6
-   41af4:	5b9f      	ldrh	r7, [r3, r6]
-   41af6:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   41af8:	0223      	lsls	r3, r4, #8
-   41afa:	f4be 4a6d 			@ <UNDEFINED> instruction: 0xf4be4a6d
-   41afe:	a486      	add	r4, pc, #536	@ (adr r4, 41d18 <OodleLZ_Decompress+0x228>)
-   41b00:	f433 4a6d 	bics.w	sl, r3, #60672	@ 0xed00
-   41b04:	b49e      	push	{r1, r2, r3, r4, r7}
-   41b06:	f6cb f428 	bl	ffb0d35a <_end+0xffa42d32>
-   41b0a:	f6ca f421 	bl	ffb0c350 <_end+0xffa41d28>
-   41b0e:	dabb      	bge.n	41a88 <OodleLZDecoder_DecodeSome+0xd84>
-   41b10:	dab2      	bge.n	41a78 <OodleLZDecoder_DecodeSome+0xd74>
-   41b12:	dab2      	bge.n	41a7a <OodleLZDecoder_DecodeSome+0xd76>
-   41b14:	dabb      	bge.n	41a8e <OodleLZDecoder_DecodeSome+0xd8a>
-   41b16:	4af5      	ldr	r2, [pc, #980]	@ (41eec <OodleLZ_Decompress+0x3fc>)
-   41b18:	be96      	bkpt	0x0096
-   41b1a:	01db      	lsls	r3, r3, #7
-   41b1c:	4a6d      	ldr	r2, [pc, #436]	@ (41cd4 <OodleLZ_Decompress+0x1e4>)
-   41b1e:	b4aa      	push	{r1, r3, r5, r7}
-   41b20:	90b2      	str	r0, [sp, #712]	@ 0x2c8
-   41b22:	91b2      	str	r1, [sp, #712]	@ 0x2c8
-   41b24:	f6ca f53a 	bl	ffb0c59c <_end+0xffa41f74>
-   41b28:	f4b7 4309 			@ <UNDEFINED> instruction: 0xf4b74309
-   41b2c:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   41b2e:	629a      	str	r2, [r3, #40]	@ 0x28
-   41b30:	430b      	orrs	r3, r1
-   41b32:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   41b34:	42b2      	cmp	r2, r6
-   41b36:	306e      	adds	r0, #110	@ 0x6e
-   41b38:	4308      	orrs	r0, r1
-   41b3a:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   41b3c:	6281      	str	r1, [r0, #40]	@ 0x28
-   41b3e:	dbc8      	blt.n	41ad2 <OodleLZ_Compressor_GetName+0xa>
-   41b40:	98b2      	ldr	r0, [sp, #712]	@ 0x2c8
-   41b42:	62f4      	str	r4, [r6, #44]	@ 0x2c
-   41b44:	44fd      	add	sp, pc
-   41b46:	c24d      	stmia	r2!, {r0, r2, r3, r6}
-   41b48:	5919      	ldr	r1, [r3, r4]
-   41b4a:	b3b0      	cbz	r0, 41bba <OodleLZ_Decompress+0xca>
-   41b4c:	4072      	eors	r2, r6
-   41b4e:	b2b1      	uxth	r1, r6
-   41b50:	f0b3 62f6 			@ <UNDEFINED> instruction: 0xf0b362f6
-   41b54:	4563      	cmp	r3, ip
-   41b56:	5a96      	ldrh	r6, [r2, r2]
-   41b58:	4a6d      	ldr	r2, [pc, #436]	@ (41d10 <OodleLZ_Decompress+0x220>)
-   41b5a:	b752      			@ <UNDEFINED> instruction: 0xb752
-   41b5c:	f6ca dab2 	bl	ff70c0c4 <_end+0xff641a9c>
-   41b60:	dab4      	bge.n	41acc <OodleLZ_Compressor_GetName+0x4>
-   41b62:	0124      	lsls	r4, r4, #4
-   41b64:	4a6d      	ldr	r2, [pc, #436]	@ (41d1c <OodleLZ_Decompress+0x22c>)
-   41b66:	a76a      	add	r7, pc, #424	@ (adr r7, 41d10 <OodleLZ_Decompress+0x220>)
-   41b68:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   41b6a:	4a6d      	ldr	r2, [pc, #436]	@ (41d20 <OodleLZ_Decompress+0x230>)
-   41b6c:	876a      	strh	r2, [r5, #58]	@ 0x3a
-   41b6e:	40f2      	lsrs	r2, r6
-   41b70:	e076      	b.n	41c60 <OodleLZ_Decompress+0x170>
-   41b72:	f6cb f6c9 	bl	ffb0d908 <_end+0xffa432e0>
-   41b76:	5295      	strh	r5, [r2, r2]
-   41b78:	42fd      	cmn	r5, r7
-   41b7a:	874d      	strh	r5, [r1, #58]	@ 0x3a
-   41b7c:	4309      	orrs	r1, r1
-   41b7e:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   41b80:	6364      	str	r4, [r4, #52]	@ 0x34
-   41b82:	4563      	cmp	r3, ip
-   41b84:	5abc      	ldrh	r4, [r7, r2]
-   41b86:	4a6d      	ldr	r2, [pc, #436]	@ (41d3c <OodleLZ_Decompress+0x24c>)
-   41b88:	b4fe      	push	{r1, r2, r3, r4, r5, r6, r7}
-   41b8a:	f6ca dab2 	bl	ff70c0f2 <_end+0xff641aca>
-   41b8e:	dab4      	bge.n	41afa <OodleLZ_Decompress+0xa>
-   41b90:	036c      	lsls	r4, r5, #13
-   41b92:	4a6d      	ldr	r2, [pc, #436]	@ (41d48 <OodleLZ_Decompress+0x258>)
-   41b94:	a4f6      	add	r4, pc, #984	@ (adr r4, 41f70 <OodleLZ_Decompress+0x480>)
-   41b96:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   41b98:	4a6d      	ldr	r2, [pc, #436]	@ (41d50 <OodleLZ_Decompress+0x260>)
-   41b9a:	84f2      	strh	r2, [r6, #38]	@ 0x26
-   41b9c:	40f2      	lsrs	r2, r6
-   41b9e:	e014      	b.n	41bca <OodleLZ_Decompress+0xda>
-   41ba0:	f6cb f6c9 	bl	ffb0d936 <_end+0xffa4330e>
-   41ba4:	52a2      	strh	r2, [r4, r2]
-   41ba6:	4562      	cmp	r2, ip
-   41ba8:	5d4e      	ldrb	r6, [r1, r5]
-   41baa:	4a6d      	ldr	r2, [pc, #436]	@ (41d60 <OodleLZ_Decompress+0x270>)
-   41bac:	b4a2      	push	{r1, r5, r7}
-   41bae:	f6ca dab2 	bl	ff70c116 <_end+0xff641aee>
-   41bb2:	dab4      	bge.n	41b1e <OodleLZ_Decompress+0x2e>
-   41bb4:	03fc      	lsls	r4, r7, #15
-   41bb6:	4a6d      	ldr	r2, [pc, #436]	@ (41d6c <OodleLZ_Decompress+0x27c>)
-   41bb8:	a4ba      	add	r4, pc, #744	@ (adr r4, 41ea4 <OodleLZ_Decompress+0x3b4>)
-   41bba:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   41bbc:	4a6d      	ldr	r2, [pc, #436]	@ (41d74 <OodleLZ_Decompress+0x284>)
-   41bbe:	84b6      	strh	r6, [r6, #36]	@ 0x24
-   41bc0:	40f2      	lsrs	r2, r6
-   41bc2:	e019      	b.n	41bf8 <OodleLZ_Decompress+0x108>
-   41bc4:	f6cb f6c9 	bl	ffb0d95a <_end+0xffa43332>
-   41bc8:	f502 4562 	add.w	r5, r2, #57856	@ 0xe200
-   41bcc:	5d42      	ldrb	r2, [r0, r5]
-   41bce:	96b2      	str	r6, [sp, #712]	@ 0x2c8
-   41bd0:	5208      	strh	r0, [r1, r0]
-   41bd2:	94b2      	str	r4, [sp, #712]	@ 0x2c8
-   41bd4:	4af5      	ldr	r2, [pc, #980]	@ (41fac <OodleLZ_Decompress+0x4bc>)
-   41bd6:	eef2 4af5 			@ <UNDEFINED> instruction: 0xeef24af5
-   41bda:	0efa      	lsrs	r2, r7, #27
-   41bdc:	52b6      	strh	r6, [r6, r2]
-   41bde:	4af5      	ldr	r2, [pc, #980]	@ (41fb4 <OodleLZ_Decompress+0x4c4>)
-   41be0:	9efa      	ldr	r6, [sp, #1000]	@ 0x3e8
-   41be2:	f4bc 4af5 			@ <UNDEFINED> instruction: 0xf4bc4af5
-   41be6:	eef2 f4fa 	mrc	4, 7, APSR_nzcv, cr2, cr10, {7}
-   41bea:	f493 f4e0 	bl	ff8d55ae <_end+0xff80af86>
-   41bee:	db0f      	blt.n	41c10 <OodleLZ_Decompress+0x120>
-   41bf0:	4af5      	ldr	r2, [pc, #980]	@ (41fc8 <OodleLZ_Decompress+0x4d8>)
-   41bf2:	fe8e 4563 	cdp2	5, 8, cr4, cr14, cr3, {3}
-   41bf6:	5a9c      	ldrh	r4, [r3, r2]
-   41bf8:	59b4      	ldr	r4, [r6, r6]
-   41bfa:	b6b8      			@ <UNDEFINED> instruction: 0xb6b8
-   41bfc:	f432 43ba 	bics.w	r3, r2, #23808	@ 0x5d00
-/usr/bin/arm-linux-gnueabihf-objdump: /content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so: version count (831) does not match symbol count (846)
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .note.android.ident NOTE            00011cf0 011cf0 000098 00   A  0   0  4
+  [ 2] .note.gnu.build-id NOTE            000001cc 0001cc 000024 00   A  0   0  4
+  [ 3] .dynsym           DYNSYM          000d2a58 0cca58 0034e0 10   A  4   1  4
+  [ 4] .dynstr           STRTAB          000001f0 0001f0 00765a 00   A  0   0  1
+  [ 5] .gnu.hash         GNU_HASH        0000a4fc 00a4fc 001578 04   A  3   0  4
+  [ 6] .hash             HASH            0000ba74 00ba74 001528 04   A  3   0  4
+  [ 7] .gnu.version      VERSYM          0000cf9c 00cf9c 00067e 02   A  3   0  2
+  [ 8] .gnu.version_d    VERDEF          0000d61c 00d61c 00001c 00   A  4   1  4
+  [ 9] .gnu.version_r    VERNEED         0000d638 00d638 000060 00   A  4   3  4
+  [10] .rel.dyn          REL             0000d698 00d698 004658 08   A  3   0  4
+  [11] .rel.plt          REL             0000784c 00784c 000bb0 08  AI  3  21  4
+  [12] .plt              PROGBITS        00012700 012700 001124 00  AX  0   0  4
+  [13] .text             PROGBITS        00013830 013830 095c84 00  AX  0   0 16
+  [14] .ARM.exidx        ARM_EXIDX       000a94b4 0a94b4 003730 08  AL 13   0  4
+  [15] .ARM.extab        PROGBITS        000acbe4 0acbe4 005f24 00   A  0   0  4
+  [16] .rodata           PROGBITS        000b2b10 0b2b10 010c00 00   A  0   0 16
+  [17] .data.rel.ro      PROGBITS        000c5198 0c4198 002558 00  WA  0   0  8
+  [18] .fini_array       FINI_ARRAY      000c76f0 0c66f0 000008 04  WA  0   0  4
+  [19] .dynamic          DYNAMIC         000c7728 0c6728 000118 08  WA  4   0  4
+  [20] .got              PROGBITS        000c784c 0c684c 0007b4 00  WA  0   0  4
+  [21] .data             PROGBITS        000c8000 0c7000 00011c 00  WA  0   0  4
+  [22] .shstrtab         STRTAB          00000000 0c711c 00011b 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
 
 
-===== kraken_arm | exit=0 =====
+===== relocations | exit=0 =====
 
-/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so:     file format elf32-littlearm
+Relocation section '.rel.dyn' at offset 0xd698 contains 2251 entries:
+ Offset     Info    Type                Sym. Value  Symbol's Name
+000c5198  00000017 R_ARM_RELATIVE        
+000c51a4  00000017 R_ARM_RELATIVE        
+000c51a8  00000017 R_ARM_RELATIVE        
+000c51ac  00000017 R_ARM_RELATIVE        
+000c51b0  00000017 R_ARM_RELATIVE        
+000c51b4  00000017 R_ARM_RELATIVE        
+000c51b8  00000017 R_ARM_RELATIVE        
+000c51c4  00000017 R_ARM_RELATIVE        
+000c51c8  00000017 R_ARM_RELATIVE        
+000c51cc  00000017 R_ARM_RELATIVE        
+000c51d0  00000017 R_ARM_RELATIVE        
+000c51d4  00000017 R_ARM_RELATIVE        
+000c51d8  00000017 R_ARM_RELATIVE        
+000c51e4  00000017 R_ARM_RELATIVE        
+000c51e8  00000017 R_ARM_RELATIVE        
+000c51ec  00000017 R_ARM_RELATIVE        
+000c51f0  00000017 R_ARM_RELATIVE        
+000c51f4  00000017 R_ARM_RELATIVE        
+000c5200  00000017 R_ARM_RELATIVE        
+000c5204  00000017 R_ARM_RELATIVE        
+000c5208  00000017 R_ARM_RELATIVE        
+000c520c  00000017 R_ARM_RELATIVE        
+000c5210  00000017 R_ARM_RELATIVE        
+000c5214  00000017 R_ARM_RELATIVE        
+000c5220  00000017 R_ARM_RELATIVE        
+000c5224  00000017 R_ARM_RELATIVE        
+000c5228  00000017 R_ARM_RELATIVE        
+000c522c  00000017 R_ARM_RELATIVE        
+000c5230  00000017 R_ARM_RELATIVE        
+000c5234  00000017 R_ARM_RELATIVE        
+000c5238  00000017 R_ARM_RELATIVE        
+000c523c  00000017 R_ARM_RELATIVE        
+000c5240  00000017 R_ARM_RELATIVE        
+000c5244  00000017 R_ARM_RELATIVE        
+000c5248  00000017 R_ARM_RELATIVE        
+000c524c  00000017 R_ARM_RELATIVE        
+000c5250  00000017 R_ARM_RELATIVE        
+000c5254  00000017 R_ARM_RELATIVE        
+000c5258  00000017 R_ARM_RELATIVE        
+000c525c  00000017 R_ARM_RELATIVE        
+000c5260  00000017 R_ARM_RELATIVE        
+000c5264  00000017 R_ARM_RELATIVE        
+000c5268  00000017 R_ARM_RELATIVE        
+000c5274  00000017 R_ARM_RELATIVE        
+000c5278  00000017 R_ARM_RELATIVE        
+000c527c  00000017 R_ARM_RELATIVE        
+000c5280  00000017 R_ARM_RELATIVE        
+000c5284  00000017 R_ARM_RELATIVE        
+000c5288  00000017 R_ARM_RELATIVE        
+000c528c  00000017 R_ARM_RELATIVE        
+000c5290  00000017 R_ARM_RELATIVE        
+000c5294  00000017 R_ARM_RELATIVE        
+000c529c  00000017 R_ARM_RELATIVE        
+000c52a4  00000017 R_ARM_RELATIVE        
+000c52a8  00000017 R_ARM_RELATIVE        
+000c52b4  00000017 R_ARM_RELATIVE        
+000c52b8  00000017 R_ARM_RELATIVE        
+000c52bc  00000017 R_ARM_RELATIVE        
+000c52c4  00000017 R_ARM_RELATIVE        
+000c52d8  00000017 R_ARM_RELATIVE        
+000c52dc  00000017 R_ARM_RELATIVE        
+000c52e0  00000017 R_ARM_RELATIVE        
+000c52e8  00000017 R_ARM_RELATIVE        
+000c52f0  00000017 R_ARM_RELATIVE        
+000c52f8  00000017 R_ARM_RELATIVE        
+000c5300  00000017 R_ARM_RELATIVE        
+000c5304  00000017 R_ARM_RELATIVE        
+000c530c  00000017 R_ARM_RELATIVE        
+000c5318  00000017 R_ARM_RELATIVE        
+000c531c  00000017 R_ARM_RELATIVE        
+000c5320  00000017 R_ARM_RELATIVE        
+000c5324  00000017 R_ARM_RELATIVE        
+000c5328  00000017 R_ARM_RELATIVE        
+000c532c  00000017 R_ARM_RELATIVE        
+000c5338  00000017 R_ARM_RELATIVE        
+000c533c  00000017 R_ARM_RELATIVE        
+000c5340  00000017 R_ARM_RELATIVE        
+000c5344  00000017 R_ARM_RELATIVE        
+000c5348  00000017 R_ARM_RELATIVE        
+000c534c  00000017 R_ARM_RELATIVE        
+000c5350  00000017 R_ARM_RELATIVE        
+000c5354  00000017 R_ARM_RELATIVE        
+000c5358  00000017 R_ARM_RELATIVE        
+000c535c  00000017 R_ARM_RELATIVE        
+000c5360  00000017 R_ARM_RELATIVE        
+000c5364  00000017 R_ARM_RELATIVE        
+000c5368  00000017 R_ARM_RELATIVE        
+000c536c  00000017 R_ARM_RELATIVE        
+000c5370  00000017 R_ARM_RELATIVE        
+000c5374  00000017 R_ARM_RELATIVE        
+000c5378  00000017 R_ARM_RELATIVE        
+000c537c  00000017 R_ARM_RELATIVE        
+000c5380  00000017 R_ARM_RELATIVE        
+000c5384  00000017 R_ARM_RELATIVE        
+000c5388  00000017 R_ARM_RELATIVE        
+000c538c  00000017 R_ARM_RELATIVE        
+000c5390  00000017 R_ARM_RELATIVE        
+000c5394  00000017 R_ARM_RELATIVE        
+000c5398  00000017 R_ARM_RELATIVE        
+000c539c  00000017 R_ARM_RELATIVE        
+000c53a4  00000017 R_ARM_RELATIVE        
+000c53ac  00000017 R_ARM_RELATIVE        
+000c53b4  00000017 R_ARM_RELATIVE        
+000c53bc  00000017 R_ARM_RELATIVE        
+000c53c4  00000017 R_ARM_RELATIVE        
+000c53cc  00000017 R_ARM_RELATIVE        
+000c53d0  00000017 R_ARM_RELATIVE        
+000c53d4  00000017 R_ARM_RELATIVE        
+000c53d8  00000017 R_ARM_RELATIVE        
+000c53dc  00000017 R_ARM_RELATIVE        
+000c53e0  00000017 R_ARM_RELATIVE        
+000c53e4  00000017 R_ARM_RELATIVE        
+000c53e8  00000017 R_ARM_RELATIVE        
+000c53ec  00000017 R_ARM_RELATIVE        
+000c53f0  00000017 R_ARM_RELATIVE        
+000c53f4  00000017 R_ARM_RELATIVE        
+000c53f8  00000017 R_ARM_RELATIVE        
+000c53fc  00000017 R_ARM_RELATIVE        
+000c5400  00000017 R_ARM_RELATIVE        
+000c5404  00000017 R_ARM_RELATIVE        
+000c5408  00000017 R_ARM_RELATIVE        
+000c540c  00000017 R_ARM_RELATIVE        
+000c5410  00000017 R_ARM_RELATIVE        
+000c5414  00000017 R_ARM_RELATIVE        
+000c5418  00000017 R_ARM_RELATIVE        
+000c541c  00000017 R_ARM_RELATIVE        
+000c5428  00000017 R_ARM_RELATIVE        
+000c542c  00000017 R_ARM_RELATIVE        
+000c5430  00000017 R_ARM_RELATIVE        
+000c5434  00000017 R_ARM_RELATIVE        
+000c5438  00000017 R_ARM_RELATIVE        
+000c543c  00000017 R_ARM_RELATIVE        
+000c5440  00000017 R_ARM_RELATIVE        
+000c5444  00000017 R_ARM_RELATIVE        
+000c5448  00000017 R_ARM_RELATIVE        
+000c544c  00000017 R_ARM_RELATIVE        
+000c5450  00000017 R_ARM_RELATIVE        
+000c5454  00000017 R_ARM_RELATIVE        
+000c5460  00000017 R_ARM_RELATIVE        
+000c5464  00000017 R_ARM_RELATIVE        
+000c5468  00000017 R_ARM_RELATIVE        
+000c546c  00000017 R_ARM_RELATIVE        
+000c5470  00000017 R_ARM_RELATIVE        
+000c5474  00000017 R_ARM_RELATIVE        
+000c5478  00000017 R_ARM_RELATIVE        
+000c547c  00000017 R_ARM_RELATIVE        
+000c5488  00000017 R_ARM_RELATIVE        
+000c548c  00000017 R_ARM_RELATIVE        
+000c5490  00000017 R_ARM_RELATIVE        
+000c5494  00000017 R_ARM_RELATIVE        
+000c5498  00000017 R_ARM_RELATIVE        
+000c549c  00000017 R_ARM_RELATIVE        
+000c54a8  00000017 R_ARM_RELATIVE        
+000c54ac  00000017 R_ARM_RELATIVE        
+000c54b0  00000017 R_ARM_RELATIVE        
+000c54b4  00000017 R_ARM_RELATIVE        
+000c54b8  00000017 R_ARM_RELATIVE        
+000c54bc  00000017 R_ARM_RELATIVE        
+000c54c0  00000017 R_ARM_RELATIVE        
+000c54cc  00000017 R_ARM_RELATIVE        
+000c54d0  00000017 R_ARM_RELATIVE        
+000c54d4  00000017 R_ARM_RELATIVE        
+000c54d8  00000017 R_ARM_RELATIVE        
+000c54dc  00000017 R_ARM_RELATIVE        
+000c54e0  00000017 R_ARM_RELATIVE        
+000c54ec  00000017 R_ARM_RELATIVE        
+000c5514  00000017 R_ARM_RELATIVE        
+000c5518  00000017 R_ARM_RELATIVE        
+000c551c  00000017 R_ARM_RELATIVE        
+000c5520  00000017 R_ARM_RELATIVE        
+000c5524  00000017 R_ARM_RELATIVE        
+000c5528  00000017 R_ARM_RELATIVE        
+000c5534  00000017 R_ARM_RELATIVE        
+000c5538  00000017 R_ARM_RELATIVE        
+000c553c  00000017 R_ARM_RELATIVE        
+000c5540  00000017 R_ARM_RELATIVE        
+000c5544  00000017 R_ARM_RELATIVE        
+000c5548  00000017 R_ARM_RELATIVE        
+000c554c  00000017 R_ARM_RELATIVE        
+000c5550  00000017 R_ARM_RELATIVE        
+000c555c  00000017 R_ARM_RELATIVE        
+000c5560  00000017 R_ARM_RELATIVE        
+000c5564  00000017 R_ARM_RELATIVE        
+000c5568  00000017 R_ARM_RELATIVE        
+000c556c  00000017 R_ARM_RELATIVE        
+000c5570  00000017 R_ARM_RELATIVE        
+000c557c  00000017 R_ARM_RELATIVE        
+000c5580  00000017 R_ARM_RELATIVE        
+000c5584  00000017 R_ARM_RELATIVE        
+000c5588  00000017 R_ARM_RELATIVE        
+000c558c  00000017 R_ARM_RELATIVE        
+000c5590  00000017 R_ARM_RELATIVE        
+000c5594  00000017 R_ARM_RELATIVE        
+000c5598  00000017 R_ARM_RELATIVE        
+000c55a4  00000017 R_ARM_RELATIVE        
+000c55a8  00000017 R_ARM_RELATIVE        
+000c55ac  00000017 R_ARM_RELATIVE        
+000c55b0  00000017 R_ARM_RELATIVE        
+000c55b4  00000017 R_ARM_RELATIVE        
+000c55b8  00000017 R_ARM_RELATIVE        
+000c55c4  00000017 R_ARM_RELATIVE        
+000c55c8  00000017 R_ARM_RELATIVE        
+000c55cc  00000017 R_ARM_RELATIVE        
+000c55d0  00000017 R_ARM_RELATIVE        
+000c55d4  00000017 R_ARM_RELATIVE        
+000c55d8  00000017 R_ARM_RELATIVE        
+000c55e4  00000017 R_ARM_RELATIVE        
+000c55e8  00000017 R_ARM_RELATIVE        
+000c55ec  00000017 R_ARM_RELATIVE        
+000c55f0  00000017 R_ARM_RELATIVE        
+000c55f4  00000017 R_ARM_RELATIVE        
+000c55f8  00000017 R_ARM_RELATIVE        
+000c55fc  00000017 R_ARM_RELATIVE        
+000c5600  00000017 R_ARM_RELATIVE        
+000c560c  00000017 R_ARM_RELATIVE        
+000c5610  00000017 R_ARM_RELATIVE        
+000c5614  00000017 R_ARM_RELATIVE        
+000c5618  00000017 R_ARM_RELATIVE        
+000c561c  00000017 R_ARM_RELATIVE        
+000c5620  00000017 R_ARM_RELATIVE        
+000c562c  00000017 R_ARM_RELATIVE        
+000c5630  00000017 R_ARM_RELATIVE        
+000c5634  00000017 R_ARM_RELATIVE        
+000c5640  00000017 R_ARM_RELATIVE        
+000c5644  00000017 R_ARM_RELATIVE        
+000c5648  00000017 R_ARM_RELATIVE        
+000c564c  00000017 R_ARM_RELATIVE        
+000c5650  00000017 R_ARM_RELATIVE        
+000c5654  00000017 R_ARM_RELATIVE        
+000c5658  00000017 R_ARM_RELATIVE        
+000c565c  00000017 R_ARM_RELATIVE        
+000c5660  00000017 R_ARM_RELATIVE        
+000c5664  00000017 R_ARM_RELATIVE        
+000c5668  00000017 R_ARM_RELATIVE        
+000c566c  00000017 R_ARM_RELATIVE        
+000c5670  00000017 R_ARM_RELATIVE        
+000c5674  00000017 R_ARM_RELATIVE        
+000c5678  00000017 R_ARM_RELATIVE        
+000c567c  00000017 R_ARM_RELATIVE        
+000c5680  00000017 R_ARM_RELATIVE        
+000c5684  00000017 R_ARM_RELATIVE        
+000c5690  00000017 R_ARM_RELATIVE        
+000c5694  00000017 R_ARM_RELATIVE        
+000c5698  00000017 R_ARM_RELATIVE        
+000c569c  00000017 R_ARM_RELATIVE        
+000c56a0  00000017 R_ARM_RELATIVE        
+000c56a4  00000017 R_ARM_RELATIVE        
+000c56b0  00000017 R_ARM_RELATIVE        
+000c56b4  00000017 R_ARM_RELATIVE        
+000c56b8  00000017 R_ARM_RELATIVE        
+000c56bc  00000017 R_ARM_RELATIVE        
+000c56c0  00000017 R_ARM_RELATIVE        
+000c56c4  00000017 R_ARM_RELATIVE        
+000c56d0  00000017 R_ARM_RELATIVE        
+000c56d4  00000017 R_ARM_RELATIVE        
+000c56d8  00000017 R_ARM_RELATIVE        
+000c56dc  00000017 R_ARM_RELATIVE        
+000c56e0  00000017 R_ARM_RELATIVE        
+000c56e4  00000017 R_ARM_RELATIVE        
+000c56e8  00000017 R_ARM_RELATIVE        
+000c56f4  00000017 R_ARM_RELATIVE        
+000c56f8  00000017 R_ARM_RELATIVE        
+000c56fc  00000017 R_ARM_RELATIVE        
+000c5700  00000017 R_ARM_RELATIVE        
+000c5704  00000017 R_ARM_RELATIVE        
+000c5708  00000017 R_ARM_RELATIVE        
+000c5714  00000017 R_ARM_RELATIVE        
+000c5718  00000017 R_ARM_RELATIVE        
+000c571c  00000017 R_ARM_RELATIVE        
+000c5720  00000017 R_ARM_RELATIVE        
+000c5724  00000017 R_ARM_RELATIVE        
+000c5728  00000017 R_ARM_RELATIVE        
+000c572c  00000017 R_ARM_RELATIVE        
+000c5738  00000017 R_ARM_RELATIVE        
+000c573c  00000017 R_ARM_RELATIVE        
+000c5740  00000017 R_ARM_RELATIVE        
+000c5744  00000017 R_ARM_RELATIVE        
+000c5748  00000017 R_ARM_RELATIVE        
+000c574c  00000017 R_ARM_RELATIVE        
+000c5758  00000017 R_ARM_RELATIVE        
+000c575c  00000017 R_ARM_RELATIVE        
+000c5760  00000017 R_ARM_RELATIVE        
+000c5764  00000017 R_ARM_RELATIVE        
+000c5768  00000017 R_ARM_RELATIVE        
+000c576c  00000017 R_ARM_RELATIVE        
+000c5778  00000017 R_ARM_RELATIVE        
+000c577c  00000017 R_ARM_RELATIVE        
+000c5780  00000017 R_ARM_RELATIVE        
+000c5784  00000017 R_ARM_RELATIVE        
+000c5788  00000017 R_ARM_RELATIVE        
+000c578c  00000017 R_ARM_RELATIVE        
+000c5790  00000017 R_ARM_RELATIVE        
+000c579c  00000017 R_ARM_RELATIVE        
+000c57a0  00000017 R_ARM_RELATIVE        
+000c57a4  00000017 R_ARM_RELATIVE        
+000c57a8  00000017 R_ARM_RELATIVE        
+000c57ac  00000017 R_ARM_RELATIVE        
+000c57b0  00000017 R_ARM_RELATIVE        
+000c57bc  00000017 R_ARM_RELATIVE        
+000c57c0  00000017 R_ARM_RELATIVE        
+000c57c4  00000017 R_ARM_RELATIVE        
+000c57d0  00000017 R_ARM_RELATIVE        
+000c57d4  00000017 R_ARM_RELATIVE        
+000c57d8  00000017 R_ARM_RELATIVE        
+000c57dc  00000017 R_ARM_RELATIVE        
+000c57e0  00000017 R_ARM_RELATIVE        
+000c57e4  00000017 R_ARM_RELATIVE        
+000c57f0  00000017 R_ARM_RELATIVE        
+000c57f4  00000017 R_ARM_RELATIVE        
+000c57f8  00000017 R_ARM_RELATIVE        
+000c57fc  00000017 R_ARM_RELATIVE        
+000c5800  00000017 R_ARM_RELATIVE        
+000c5804  00000017 R_ARM_RELATIVE        
+000c5808  00000017 R_ARM_RELATIVE        
+000c5814  00000017 R_ARM_RELATIVE        
+000c5818  00000017 R_ARM_RELATIVE        
+000c581c  00000017 R_ARM_RELATIVE        
+000c5820  00000017 R_ARM_RELATIVE        
+000c5824  00000017 R_ARM_RELATIVE        
+000c5828  00000017 R_ARM_RELATIVE        
+000c582c  00000017 R_ARM_RELATIVE        
+000c5838  00000017 R_ARM_RELATIVE        
+000c583c  00000017 R_ARM_RELATIVE        
+000c5840  00000017 R_ARM_RELATIVE        
+000c5844  00000017 R_ARM_RELATIVE        
+000c5848  00000017 R_ARM_RELATIVE        
+000c584c  00000017 R_ARM_RELATIVE        
+000c5850  00000017 R_ARM_RELATIVE        
+000c585c  00000017 R_ARM_RELATIVE        
+000c5860  00000017 R_ARM_RELATIVE        
+000c5864  00000017 R_ARM_RELATIVE        
+000c5868  00000017 R_ARM_RELATIVE        
+000c586c  00000017 R_ARM_RELATIVE        
+000c5870  00000017 R_ARM_RELATIVE        
+000c587c  00000017 R_ARM_RELATIVE        
+000c5880  00000017 R_ARM_RELATIVE        
+000c5884  00000017 R_ARM_RELATIVE        
+000c5888  00000017 R_ARM_RELATIVE        
+000c588c  00000017 R_ARM_RELATIVE        
+000c5890  00000017 R_ARM_RELATIVE        
+000c5894  00000017 R_ARM_RELATIVE        
+000c58a0  00000017 R_ARM_RELATIVE        
+000c58a4  00000017 R_ARM_RELATIVE        
+000c58a8  00000017 R_ARM_RELATIVE        
+000c58ac  00000017 R_ARM_RELATIVE        
+000c58b0  00000017 R_ARM_RELATIVE        
+000c58b4  00000017 R_ARM_RELATIVE        
+000c58b8  00000017 R_ARM_RELATIVE        
+000c58c4  00000017 R_ARM_RELATIVE        
+000c58c8  00000017 R_ARM_RELATIVE        
+000c58cc  00000017 R_ARM_RELATIVE        
+000c58d0  00000017 R_ARM_RELATIVE        
+000c58d4  00000017 R_ARM_RELATIVE        
+000c58d8  00000017 R_ARM_RELATIVE        
+000c58dc  00000017 R_ARM_RELATIVE        
+000c58e0  00000017 R_ARM_RELATIVE        
+000c58ec  00000017 R_ARM_RELATIVE        
+000c58f0  00000017 R_ARM_RELATIVE        
+000c58f4  00000017 R_ARM_RELATIVE        
+000c58f8  00000017 R_ARM_RELATIVE        
+000c58fc  00000017 R_ARM_RELATIVE        
+000c5900  00000017 R_ARM_RELATIVE        
+000c590c  00000017 R_ARM_RELATIVE        
+000c5910  00000017 R_ARM_RELATIVE        
+000c5914  00000017 R_ARM_RELATIVE        
+000c5918  00000017 R_ARM_RELATIVE        
+000c591c  00000017 R_ARM_RELATIVE        
+000c5920  00000017 R_ARM_RELATIVE        
+000c5924  00000017 R_ARM_RELATIVE        
+000c5930  00000017 R_ARM_RELATIVE        
+000c5934  00000017 R_ARM_RELATIVE        
+000c5938  00000017 R_ARM_RELATIVE        
+000c593c  00000017 R_ARM_RELATIVE        
+000c5940  00000017 R_ARM_RELATIVE        
+000c5944  00000017 R_ARM_RELATIVE        
+000c5948  00000017 R_ARM_RELATIVE        
+000c5954  00000017 R_ARM_RELATIVE        
+000c5958  00000017 R_ARM_RELATIVE        
+000c595c  00000017 R_ARM_RELATIVE        
+000c5960  00000017 R_ARM_RELATIVE        
+000c5964  00000017 R_ARM_RELATIVE        
+000c5968  00000017 R_ARM_RELATIVE        
+000c5974  00000017 R_ARM_RELATIVE        
+000c5978  00000017 R_ARM_RELATIVE        
+000c597c  00000017 R_ARM_RELATIVE        
+000c5980  00000017 R_ARM_RELATIVE        
+000c5984  00000017 R_ARM_RELATIVE        
+000c5988  00000017 R_ARM_RELATIVE        
+000c5994  00000017 R_ARM_RELATIVE        
+000c5998  00000017 R_ARM_RELATIVE        
+000c599c  00000017 R_ARM_RELATIVE        
+000c59a0  00000017 R_ARM_RELATIVE        
+000c59a4  00000017 R_ARM_RELATIVE        
+000c59a8  00000017 R_ARM_RELATIVE        
+000c59b4  00000017 R_ARM_RELATIVE        
+000c59b8  00000017 R_ARM_RELATIVE        
+000c59bc  00000017 R_ARM_RELATIVE        
+000c59c0  00000017 R_ARM_RELATIVE        
+000c59c4  00000017 R_ARM_RELATIVE        
+000c59c8  00000017 R_ARM_RELATIVE        
+000c59cc  00000017 R_ARM_RELATIVE        
+000c59dc  00000017 R_ARM_RELATIVE        
+000c59e0  00000017 R_ARM_RELATIVE        
+000c59e4  00000017 R_ARM_RELATIVE        
+000c59e8  00000017 R_ARM_RELATIVE        
+000c59ec  00000017 R_ARM_RELATIVE        
+000c59f0  00000017 R_ARM_RELATIVE        
+000c59f4  00000017 R_ARM_RELATIVE        
+000c59f8  00000017 R_ARM_RELATIVE        
+000c59fc  00000017 R_ARM_RELATIVE        
+000c5a00  00000017 R_ARM_RELATIVE        
+000c5a04  00000017 R_ARM_RELATIVE        
+000c5a10  00000017 R_ARM_RELATIVE        
+000c5a14  00000017 R_ARM_RELATIVE        
+000c5a18  00000017 R_ARM_RELATIVE        
+000c5a1c  00000017 R_ARM_RELATIVE        
+000c5a20  00000017 R_ARM_RELATIVE        
+000c5a24  00000017 R_ARM_RELATIVE        
+000c5a28  00000017 R_ARM_RELATIVE        
+000c5a34  00000017 R_ARM_RELATIVE        
+000c5a38  00000017 R_ARM_RELATIVE        
+000c5a3c  00000017 R_ARM_RELATIVE        
+000c5a40  00000017 R_ARM_RELATIVE        
+000c5a44  00000017 R_ARM_RELATIVE        
+000c5a48  00000017 R_ARM_RELATIVE        
+000c5a54  00000017 R_ARM_RELATIVE        
+000c5a58  00000017 R_ARM_RELATIVE        
+000c5a5c  00000017 R_ARM_RELATIVE        
+000c5a60  00000017 R_ARM_RELATIVE        
+000c5a64  00000017 R_ARM_RELATIVE        
+000c5a68  00000017 R_ARM_RELATIVE        
+000c5a74  00000017 R_ARM_RELATIVE        
+000c5a78  00000017 R_ARM_RELATIVE        
+000c5a7c  00000017 R_ARM_RELATIVE        
+000c5a80  00000017 R_ARM_RELATIVE        
+000c5a84  00000017 R_ARM_RELATIVE        
+000c5a88  00000017 R_ARM_RELATIVE        
+000c5a90  00000017 R_ARM_RELATIVE        
+000c5a94  00000017 R_ARM_RELATIVE        
+000c5aa0  00000017 R_ARM_RELATIVE        
+000c5ab8  00000017 R_ARM_RELATIVE        
+000c5abc  00000017 R_ARM_RELATIVE        
+000c5ac0  00000017 R_ARM_RELATIVE        
+000c5ac4  00000017 R_ARM_RELATIVE        
+000c5ac8  00000017 R_ARM_RELATIVE        
+000c5acc  00000017 R_ARM_RELATIVE        
+000c5ad0  00000017 R_ARM_RELATIVE        
+000c5ad4  00000017 R_ARM_RELATIVE        
+000c5ad8  00000017 R_ARM_RELATIVE        
+000c5adc  00000017 R_ARM_RELATIVE        
+000c5ae0  00000017 R_ARM_RELATIVE        
+000c5ae4  00000017 R_ARM_RELATIVE        
+000c5ae8  00000017 R_ARM_RELATIVE        
+000c5aec  00000017 R_ARM_RELATIVE        
+000c5af0  00000017 R_ARM_RELATIVE        
+000c5afc  00000017 R_ARM_RELATIVE        
+000c5b00  00000017 R_ARM_RELATIVE        
+000c5b04  00000017 R_ARM_RELATIVE        
+000c5b08  00000017 R_ARM_RELATIVE        
+000c5b0c  00000017 R_ARM_RELATIVE        
+000c5b10  00000017 R_ARM_RELATIVE        
+000c5b1c  00000017 R_ARM_RELATIVE        
+000c5b20  00000017 R_ARM_RELATIVE        
+000c5b24  00000017 R_ARM_RELATIVE        
+000c5b28  00000017 R_ARM_RELATIVE        
+000c5b2c  00000017 R_ARM_RELATIVE        
+000c5b30  00000017 R_ARM_RELATIVE        
+000c5b3c  00000017 R_ARM_RELATIVE        
+000c5b40  00000017 R_ARM_RELATIVE        
+000c5b44  00000017 R_ARM_RELATIVE        
+000c5b48  00000017 R_ARM_RELATIVE        
+000c5b4c  00000017 R_ARM_RELATIVE        
+000c5b50  00000017 R_ARM_RELATIVE        
+000c5b5c  00000017 R_ARM_RELATIVE        
+000c5b60  00000017 R_ARM_RELATIVE        
+000c5b64  00000017 R_ARM_RELATIVE        
+000c5b68  00000017 R_ARM_RELATIVE        
+000c5b6c  00000017 R_ARM_RELATIVE        
+000c5b70  00000017 R_ARM_RELATIVE        
+000c5b74  00000017 R_ARM_RELATIVE        
+000c5b80  00000017 R_ARM_RELATIVE        
+000c5b84  00000017 R_ARM_RELATIVE        
+000c5b88  00000017 R_ARM_RELATIVE        
+000c5b8c  00000017 R_ARM_RELATIVE        
+000c5b90  00000017 R_ARM_RELATIVE        
+000c5b94  00000017 R_ARM_RELATIVE        
+000c5b98  00000017 R_ARM_RELATIVE        
+000c5ba4  00000017 R_ARM_RELATIVE        
+000c5ba8  00000017 R_ARM_RELATIVE        
+000c5bac  00000017 R_ARM_RELATIVE        
+000c5bb0  00000017 R_ARM_RELATIVE        
+000c5bb4  00000017 R_ARM_RELATIVE        
+000c5bb8  00000017 R_ARM_RELATIVE        
+000c5bc4  00000017 R_ARM_RELATIVE        
+000c5bc8  00000017 R_ARM_RELATIVE        
+000c5bcc  00000017 R_ARM_RELATIVE        
+000c5bd0  00000017 R_ARM_RELATIVE        
+000c5bd4  00000017 R_ARM_RELATIVE        
+000c5bd8  00000017 R_ARM_RELATIVE        
+000c5be0  00000017 R_ARM_RELATIVE        
+000c5bf0  00000017 R_ARM_RELATIVE        
+000c5c08  00000017 R_ARM_RELATIVE        
+000c5c0c  00000017 R_ARM_RELATIVE        
+000c5c10  00000017 R_ARM_RELATIVE        
+000c5c14  00000017 R_ARM_RELATIVE        
+000c5c18  00000017 R_ARM_RELATIVE        
+000c5c1c  00000017 R_ARM_RELATIVE        
+000c5c20  00000017 R_ARM_RELATIVE        
+000c5c24  00000017 R_ARM_RELATIVE        
+000c5c28  00000017 R_ARM_RELATIVE        
+000c5c2c  00000017 R_ARM_RELATIVE        
+000c5c30  00000017 R_ARM_RELATIVE        
+000c5c34  00000017 R_ARM_RELATIVE        
+000c5c38  00000017 R_ARM_RELATIVE        
+000c5c3c  00000017 R_ARM_RELATIVE        
+000c5c40  00000017 R_ARM_RELATIVE        
+000c5c4c  00000017 R_ARM_RELATIVE        
+000c5c50  00000017 R_ARM_RELATIVE        
+000c5c54  00000017 R_ARM_RELATIVE        
+000c5c58  00000017 R_ARM_RELATIVE        
+000c5c5c  00000017 R_ARM_RELATIVE        
+000c5c60  00000017 R_ARM_RELATIVE        
+000c5c6c  00000017 R_ARM_RELATIVE        
+000c5c70  00000017 R_ARM_RELATIVE        
+000c5c74  00000017 R_ARM_RELATIVE        
+000c5c78  00000017 R_ARM_RELATIVE        
+000c5c7c  00000017 R_ARM_RELATIVE        
+000c5c80  00000017 R_ARM_RELATIVE        
+000c5c8c  00000017 R_ARM_RELATIVE        
+000c5c90  00000017 R_ARM_RELATIVE        
+000c5c94  00000017 R_ARM_RELATIVE        
+000c5c98  00000017 R_ARM_RELATIVE        
+000c5c9c  00000017 R_ARM_RELATIVE        
+000c5ca0  00000017 R_ARM_RELATIVE        
+000c5cac  00000017 R_ARM_RELATIVE        
+000c5cb0  00000017 R_ARM_RELATIVE        
+000c5cb4  00000017 R_ARM_RELATIVE        
+000c5cb8  00000017 R_ARM_RELATIVE        
+000c5cbc  00000017 R_ARM_RELATIVE        
+000c5cc0  00000017 R_ARM_RELATIVE        
+000c5cc4  00000017 R_ARM_RELATIVE        
+000c5cd0  00000017 R_ARM_RELATIVE        
+000c5cd4  00000017 R_ARM_RELATIVE        
+000c5cd8  00000017 R_ARM_RELATIVE        
+000c5cdc  00000017 R_ARM_RELATIVE        
+000c5ce0  00000017 R_ARM_RELATIVE        
+000c5ce4  00000017 R_ARM_RELATIVE        
+000c5ce8  00000017 R_ARM_RELATIVE        
+000c5cf4  00000017 R_ARM_RELATIVE        
+000c5cf8  00000017 R_ARM_RELATIVE        
+000c5cfc  00000017 R_ARM_RELATIVE        
+000c5d00  00000017 R_ARM_RELATIVE        
+000c5d04  00000017 R_ARM_RELATIVE        
+000c5d08  00000017 R_ARM_RELATIVE        
+000c5d14  00000017 R_ARM_RELATIVE        
+000c5d18  00000017 R_ARM_RELATIVE        
+000c5d1c  00000017 R_ARM_RELATIVE        
+000c5d20  00000017 R_ARM_RELATIVE        
+000c5d24  00000017 R_ARM_RELATIVE        
+000c5d28  00000017 R_ARM_RELATIVE        
+000c5d30  00000017 R_ARM_RELATIVE        
+000c5d40  00000017 R_ARM_RELATIVE        
+000c5d58  00000017 R_ARM_RELATIVE        
+000c5d5c  00000017 R_ARM_RELATIVE        
+000c5d60  00000017 R_ARM_RELATIVE        
+000c5d64  00000017 R_ARM_RELATIVE        
+000c5d68  00000017 R_ARM_RELATIVE        
+000c5d6c  00000017 R_ARM_RELATIVE        
+000c5d70  00000017 R_ARM_RELATIVE        
+000c5d74  00000017 R_ARM_RELATIVE        
+000c5d78  00000017 R_ARM_RELATIVE        
+000c5d7c  00000017 R_ARM_RELATIVE        
+000c5d80  00000017 R_ARM_RELATIVE        
+000c5d8c  00000017 R_ARM_RELATIVE        
+000c5d90  00000017 R_ARM_RELATIVE        
+000c5d94  00000017 R_ARM_RELATIVE        
+000c5d98  00000017 R_ARM_RELATIVE        
+000c5d9c  00000017 R_ARM_RELATIVE        
+000c5da0  00000017 R_ARM_RELATIVE        
+000c5dac  00000017 R_ARM_RELATIVE        
+000c5db0  00000017 R_ARM_RELATIVE        
+000c5db4  00000017 R_ARM_RELATIVE        
+000c5db8  00000017 R_ARM_RELATIVE        
+000c5dbc  00000017 R_ARM_RELATIVE        
+000c5dc0  00000017 R_ARM_RELATIVE        
+000c5dc8  00000017 R_ARM_RELATIVE        
+000c5dd8  00000017 R_ARM_RELATIVE        
+000c5df0  00000017 R_ARM_RELATIVE        
+000c5df4  00000017 R_ARM_RELATIVE        
+000c5df8  00000017 R_ARM_RELATIVE        
+000c5dfc  00000017 R_ARM_RELATIVE        
+000c5e00  00000017 R_ARM_RELATIVE        
+000c5e04  00000017 R_ARM_RELATIVE        
+000c5e08  00000017 R_ARM_RELATIVE        
+000c5e0c  00000017 R_ARM_RELATIVE        
+000c5e10  00000017 R_ARM_RELATIVE        
+000c5e14  00000017 R_ARM_RELATIVE        
+000c5e20  00000017 R_ARM_RELATIVE        
+000c5e24  00000017 R_ARM_RELATIVE        
+000c5e28  00000017 R_ARM_RELATIVE        
+000c5e2c  00000017 R_ARM_RELATIVE        
+000c5e30  00000017 R_ARM_RELATIVE        
+000c5e34  00000017 R_ARM_RELATIVE        
+000c5e38  00000017 R_ARM_RELATIVE        
+000c5e48  00000017 R_ARM_RELATIVE        
+000c5e58  00000017 R_ARM_RELATIVE        
+000c5e5c  00000017 R_ARM_RELATIVE        
+000c5e60  00000017 R_ARM_RELATIVE        
+000c5e64  00000017 R_ARM_RELATIVE        
+000c5e68  00000017 R_ARM_RELATIVE        
+000c5e6c  00000017 R_ARM_RELATIVE        
+000c5e70  00000017 R_ARM_RELATIVE        
+000c5e74  00000017 R_ARM_RELATIVE        
+000c5e78  00000017 R_ARM_RELATIVE        
+000c5e80  00000017 R_ARM_RELATIVE        
+000c5e90  00000017 R_ARM_RELATIVE        
+000c5e9c  00000017 R_ARM_RELATIVE        
+000c5ea8  00000017 R_ARM_RELATIVE        
+000c5eac  00000017 R_ARM_RELATIVE        
+000c5eb0  00000017 R_ARM_RELATIVE        
+000c5ebc  00000017 R_ARM_RELATIVE        
+000c5ec0  00000017 R_ARM_RELATIVE        
+000c5ec4  00000017 R_ARM_RELATIVE        
+000c5ec8  00000017 R_ARM_RELATIVE        
+000c5ecc  00000017 R_ARM_RELATIVE        
+000c5ed0  00000017 R_ARM_RELATIVE        
+000c5ed4  00000017 R_ARM_RELATIVE        
+000c5ed8  00000017 R_ARM_RELATIVE        
+000c5ee4  00000017 R_ARM_RELATIVE        
+000c5ee8  00000017 R_ARM_RELATIVE        
+000c5eec  00000017 R_ARM_RELATIVE        
+000c5ef0  00000017 R_ARM_RELATIVE        
+000c5ef4  00000017 R_ARM_RELATIVE        
+000c5ef8  00000017 R_ARM_RELATIVE        
+000c5f04  00000017 R_ARM_RELATIVE        
+000c5f08  00000017 R_ARM_RELATIVE        
+000c5f0c  00000017 R_ARM_RELATIVE        
+000c5f10  00000017 R_ARM_RELATIVE        
+000c5f14  00000017 R_ARM_RELATIVE        
+000c5f18  00000017 R_ARM_RELATIVE        
+000c5f1c  00000017 R_ARM_RELATIVE        
+000c5f20  00000017 R_ARM_RELATIVE        
+000c5f24  00000017 R_ARM_RELATIVE        
+000c5f28  00000017 R_ARM_RELATIVE        
+000c5f2c  00000017 R_ARM_RELATIVE        
+000c5f30  00000017 R_ARM_RELATIVE        
+000c5f3c  00000017 R_ARM_RELATIVE        
+000c5f40  00000017 R_ARM_RELATIVE        
+000c5f44  00000017 R_ARM_RELATIVE        
+000c5f48  00000017 R_ARM_RELATIVE        
+000c5f4c  00000017 R_ARM_RELATIVE        
+000c5f50  00000017 R_ARM_RELATIVE        
+000c5f54  00000017 R_ARM_RELATIVE        
+000c5f58  00000017 R_ARM_RELATIVE        
+000c5f5c  00000017 R_ARM_RELATIVE        
+000c5f60  00000017 R_ARM_RELATIVE        
+000c5f64  00000017 R_ARM_RELATIVE        
+000c5f68  00000017 R_ARM_RELATIVE        
+000c5f6c  00000017 R_ARM_RELATIVE        
+000c5f70  00000017 R_ARM_RELATIVE        
+000c5f7c  00000017 R_ARM_RELATIVE        
+000c5f80  00000017 R_ARM_RELATIVE        
+000c5f84  00000017 R_ARM_RELATIVE        
+000c5f88  00000017 R_ARM_RELATIVE        
+000c5f8c  00000017 R_ARM_RELATIVE        
+000c5f90  00000017 R_ARM_RELATIVE        
+000c5f94  00000017 R_ARM_RELATIVE        
+000c5fa0  00000017 R_ARM_RELATIVE        
+000c5fa4  00000017 R_ARM_RELATIVE        
+000c5fa8  00000017 R_ARM_RELATIVE        
+000c5fac  00000017 R_ARM_RELATIVE        
+000c5fb0  00000017 R_ARM_RELATIVE        
+000c5fb4  00000017 R_ARM_RELATIVE        
+000c5fb8  00000017 R_ARM_RELATIVE        
+000c5fbc  00000017 R_ARM_RELATIVE        
+000c5fc0  00000017 R_ARM_RELATIVE        
+000c5fc4  00000017 R_ARM_RELATIVE        
+000c5fc8  00000017 R_ARM_RELATIVE        
+000c5fcc  00000017 R_ARM_RELATIVE        
+000c5fd0  00000017 R_ARM_RELATIVE        
+000c5fd4  00000017 R_ARM_RELATIVE        
+000c5fd8  00000017 R_ARM_RELATIVE        
+000c5fdc  00000017 R_ARM_RELATIVE        
+000c5fe0  00000017 R_ARM_RELATIVE        
+000c5fe4  00000017 R_ARM_RELATIVE        
+000c5fe8  00000017 R_ARM_RELATIVE        
+000c5fec  00000017 R_ARM_RELATIVE        
+000c5ff0  00000017 R_ARM_RELATIVE        
+000c5ff4  00000017 R_ARM_RELATIVE        
+000c5ff8  00000017 R_ARM_RELATIVE        
+000c5ffc  00000017 R_ARM_RELATIVE        
+000c6000  00000017 R_ARM_RELATIVE        
+000c6004  00000017 R_ARM_RELATIVE        
+000c6008  00000017 R_ARM_RELATIVE        
+000c600c  00000017 R_ARM_RELATIVE        
+000c6010  00000017 R_ARM_RELATIVE        
+000c6014  00000017 R_ARM_RELATIVE        
+000c6018  00000017 R_ARM_RELATIVE        
+000c601c  00000017 R_ARM_RELATIVE        
+000c6020  00000017 R_ARM_RELATIVE        
+000c6024  00000017 R_ARM_RELATIVE        
+000c6028  00000017 R_ARM_RELATIVE        
+000c602c  00000017 R_ARM_RELATIVE        
+000c6030  00000017 R_ARM_RELATIVE        
+000c6034  00000017 R_ARM_RELATIVE        
+000c6038  00000017 R_ARM_RELATIVE        
+000c603c  00000017 R_ARM_RELATIVE        
+000c6044  00000017 R_ARM_RELATIVE        
+000c6048  00000017 R_ARM_RELATIVE        
+000c604c  00000017 R_ARM_RELATIVE        
+000c6050  00000017 R_ARM_RELATIVE        
+000c6054  00000017 R_ARM_RELATIVE        
+000c6058  00000017 R_ARM_RELATIVE        
+000c605c  00000017 R_ARM_RELATIVE        
+000c6060  00000017 R_ARM_RELATIVE        
+000c6064  00000017 R_ARM_RELATIVE        
+000c6068  00000017 R_ARM_RELATIVE        
+000c606c  00000017 R_ARM_RELATIVE        
+000c6070  00000017 R_ARM_RELATIVE        
+000c6074  00000017 R_ARM_RELATIVE        
+000c6078  00000017 R_ARM_RELATIVE        
+000c607c  00000017 R_ARM_RELATIVE        
+000c6080  00000017 R_ARM_RELATIVE        
+000c6084  00000017 R_ARM_RELATIVE        
+000c6088  00000017 R_ARM_RELATIVE        
+000c608c  00000017 R_ARM_RELATIVE        
+000c6090  00000017 R_ARM_RELATIVE        
+000c6094  00000017 R_ARM_RELATIVE        
+000c6098  00000017 R_ARM_RELATIVE        
+000c60a0  00000017 R_ARM_RELATIVE        
+000c60a4  00000017 R_ARM_RELATIVE        
+000c60a8  00000017 R_ARM_RELATIVE        
+000c60ac  00000017 R_ARM_RELATIVE        
+000c60b0  00000017 R_ARM_RELATIVE        
+000c60b4  00000017 R_ARM_RELATIVE        
+000c60b8  00000017 R_ARM_RELATIVE        
+000c60bc  00000017 R_ARM_RELATIVE        
+000c60c0  00000017 R_ARM_RELATIVE        
+000c60c4  00000017 R_ARM_RELATIVE        
+000c60c8  00000017 R_ARM_RELATIVE        
+000c60cc  00000017 R_ARM_RELATIVE        
+000c60d0  00000017 R_ARM_RELATIVE        
+000c60d4  00000017 R_ARM_RELATIVE        
+000c60d8  00000017 R_ARM_RELATIVE        
+000c60dc  00000017 R_ARM_RELATIVE        
+000c60e0  00000017 R_ARM_RELATIVE        
+000c60e4  00000017 R_ARM_RELATIVE        
+000c60e8  00000017 R_ARM_RELATIVE        
+000c60ec  00000017 R_ARM_RELATIVE        
+000c60f0  00000017 R_ARM_RELATIVE        
+000c6148  00000017 R_ARM_RELATIVE        
+000c614c  00000017 R_ARM_RELATIVE        
+000c6150  00000017 R_ARM_RELATIVE        
+000c6154  00000017 R_ARM_RELATIVE        
+000c6164  00000017 R_ARM_RELATIVE        
+000c6168  00000017 R_ARM_RELATIVE        
+000c616c  00000017 R_ARM_RELATIVE        
+000c6170  00000017 R_ARM_RELATIVE        
+000c6174  00000017 R_ARM_RELATIVE        
+000c6574  00000017 R_ARM_RELATIVE        
+000c6578  00000017 R_ARM_RELATIVE        
+000c657c  00000017 R_ARM_RELATIVE        
+000c6580  00000017 R_ARM_RELATIVE        
+000c6584  00000017 R_ARM_RELATIVE        
+000c659c  00000017 R_ARM_RELATIVE        
+000c65a0  00000017 R_ARM_RELATIVE        
+000c65a4  00000017 R_ARM_RELATIVE        
+000c65a8  00000017 R_ARM_RELATIVE        
+000c65ac  00000017 R_ARM_RELATIVE        
+000c65b8  00000017 R_ARM_RELATIVE        
+000c65bc  00000017 R_ARM_RELATIVE        
+000c65c0  00000017 R_ARM_RELATIVE        
+000c65c4  00000017 R_ARM_RELATIVE        
+000c65c8  00000017 R_ARM_RELATIVE        
+000c65e0  00000017 R_ARM_RELATIVE        
+000c65e4  00000017 R_ARM_RELATIVE        
+000c65e8  00000017 R_ARM_RELATIVE        
+000c65ec  00000017 R_ARM_RELATIVE        
+000c65f0  00000017 R_ARM_RELATIVE        
+000c65f4  00000017 R_ARM_RELATIVE        
+000c65f8  00000017 R_ARM_RELATIVE        
+000c65fc  00000017 R_ARM_RELATIVE        
+000c6608  00000017 R_ARM_RELATIVE        
+000c660c  00000017 R_ARM_RELATIVE        
+000c6610  00000017 R_ARM_RELATIVE        
+000c6614  00000017 R_ARM_RELATIVE        
+000c6618  00000017 R_ARM_RELATIVE        
+000c661c  00000017 R_ARM_RELATIVE        
+000c6620  00000017 R_ARM_RELATIVE        
+000c6624  00000017 R_ARM_RELATIVE        
+000c663c  00000017 R_ARM_RELATIVE        
+000c6640  00000017 R_ARM_RELATIVE        
+000c6644  00000017 R_ARM_RELATIVE        
+000c6648  00000017 R_ARM_RELATIVE        
+000c664c  00000017 R_ARM_RELATIVE        
+000c6650  00000017 R_ARM_RELATIVE        
+000c6654  00000017 R_ARM_RELATIVE        
+000c6658  00000017 R_ARM_RELATIVE        
+000c6670  00000017 R_ARM_RELATIVE        
+000c6674  00000017 R_ARM_RELATIVE        
+000c6678  00000017 R_ARM_RELATIVE        
+000c667c  00000017 R_ARM_RELATIVE        
+000c6680  00000017 R_ARM_RELATIVE        
+000c668c  00000017 R_ARM_RELATIVE        
+000c6690  00000017 R_ARM_RELATIVE        
+000c6694  00000017 R_ARM_RELATIVE        
+000c6698  00000017 R_ARM_RELATIVE        
+000c669c  00000017 R_ARM_RELATIVE        
+000c66a8  00000017 R_ARM_RELATIVE        
+000c66ac  00000017 R_ARM_RELATIVE        
+000c66b0  00000017 R_ARM_RELATIVE        
+000c66b4  00000017 R_ARM_RELATIVE        
+000c66b8  00000017 R_ARM_RELATIVE        
+000c6794  00000017 R_ARM_RELATIVE        
+000c6798  00000017 R_ARM_RELATIVE        
+000c679c  00000017 R_ARM_RELATIVE        
+000c67a0  00000017 R_ARM_RELATIVE        
+000c67a4  00000017 R_ARM_RELATIVE        
+000c67a8  00000017 R_ARM_RELATIVE        
+000c67ac  00000017 R_ARM_RELATIVE        
+000c67b0  00000017 R_ARM_RELATIVE        
+000c67b4  00000017 R_ARM_RELATIVE        
+000c67b8  00000017 R_ARM_RELATIVE        
+000c67c0  00000017 R_ARM_RELATIVE        
+000c67c8  00000017 R_ARM_RELATIVE        
+000c67cc  00000017 R_ARM_RELATIVE        
+000c67d4  00000017 R_ARM_RELATIVE        
+000c67d8  00000017 R_ARM_RELATIVE        
+000c67dc  00000017 R_ARM_RELATIVE        
+000c67e0  00000017 R_ARM_RELATIVE        
+000c67e4  00000017 R_ARM_RELATIVE        
+000c67e8  00000017 R_ARM_RELATIVE        
+000c67ec  00000017 R_ARM_RELATIVE        
+000c67f0  00000017 R_ARM_RELATIVE        
+000c67f4  00000017 R_ARM_RELATIVE        
+000c67f8  00000017 R_ARM_RELATIVE        
+000c6800  00000017 R_ARM_RELATIVE        
+000c6804  00000017 R_ARM_RELATIVE        
+000c680c  00000017 R_ARM_RELATIVE        
+000c6810  00000017 R_ARM_RELATIVE        
+000c6814  00000017 R_ARM_RELATIVE        
+000c6818  00000017 R_ARM_RELATIVE        
+000c681c  00000017 R_ARM_RELATIVE        
+000c6820  00000017 R_ARM_RELATIVE        
+000c6824  00000017 R_ARM_RELATIVE        
+000c6828  00000017 R_ARM_RELATIVE        
+000c682c  00000017 R_ARM_RELATIVE        
+000c6830  00000017 R_ARM_RELATIVE        
+000c6838  00000017 R_ARM_RELATIVE        
+000c683c  00000017 R_ARM_RELATIVE        
+000c6844  00000017 R_ARM_RELATIVE        
+000c6848  00000017 R_ARM_RELATIVE        
+000c684c  00000017 R_ARM_RELATIVE        
+000c6850  00000017 R_ARM_RELATIVE        
+000c6854  00000017 R_ARM_RELATIVE        
+000c6858  00000017 R_ARM_RELATIVE        
+000c685c  00000017 R_ARM_RELATIVE        
+000c6860  00000017 R_ARM_RELATIVE        
+000c6864  00000017 R_ARM_RELATIVE        
+000c6868  00000017 R_ARM_RELATIVE        
+000c6870  00000017 R_ARM_RELATIVE        
+000c6874  00000017 R_ARM_RELATIVE        
+000c687c  00000017 R_ARM_RELATIVE        
+000c6880  00000017 R_ARM_RELATIVE        
+000c6884  00000017 R_ARM_RELATIVE        
+000c6888  00000017 R_ARM_RELATIVE        
+000c688c  00000017 R_ARM_RELATIVE        
+000c6890  00000017 R_ARM_RELATIVE        
+000c6894  00000017 R_ARM_RELATIVE        
+000c6898  00000017 R_ARM_RELATIVE        
+000c689c  00000017 R_ARM_RELATIVE        
+000c68a0  00000017 R_ARM_RELATIVE        
+000c68a8  00000017 R_ARM_RELATIVE        
+000c68ac  00000017 R_ARM_RELATIVE        
+000c68b4  00000017 R_ARM_RELATIVE        
+000c68b8  00000017 R_ARM_RELATIVE        
+000c68bc  00000017 R_ARM_RELATIVE        
+000c68c0  00000017 R_ARM_RELATIVE        
+000c68c4  00000017 R_ARM_RELATIVE        
+000c68c8  00000017 R_ARM_RELATIVE        
+000c68cc  00000017 R_ARM_RELATIVE        
+000c68d0  00000017 R_ARM_RELATIVE        
+000c68d4  00000017 R_ARM_RELATIVE        
+000c68d8  00000017 R_ARM_RELATIVE        
+000c68e0  00000017 R_ARM_RELATIVE        
+000c68e4  00000017 R_ARM_RELATIVE        
+000c68ec  00000017 R_ARM_RELATIVE        
+000c68f0  00000017 R_ARM_RELATIVE        
+000c68f4  00000017 R_ARM_RELATIVE        
+000c68f8  00000017 R_ARM_RELATIVE        
+000c68fc  00000017 R_ARM_RELATIVE        
+000c6900  00000017 R_ARM_RELATIVE        
+000c6904  00000017 R_ARM_RELATIVE        
+000c6908  00000017 R_ARM_RELATIVE        
+000c690c  00000017 R_ARM_RELATIVE        
+000c6910  00000017 R_ARM_RELATIVE        
+000c6918  00000017 R_ARM_RELATIVE        
+000c691c  00000017 R_ARM_RELATIVE        
+000c6924  00000017 R_ARM_RELATIVE        
+000c6928  00000017 R_ARM_RELATIVE        
+000c692c  00000017 R_ARM_RELATIVE        
+000c6930  00000017 R_ARM_RELATIVE        
+000c6934  00000017 R_ARM_RELATIVE        
+000c6938  00000017 R_ARM_RELATIVE        
+000c693c  00000017 R_ARM_RELATIVE        
+000c6940  00000017 R_ARM_RELATIVE        
+000c6944  00000017 R_ARM_RELATIVE        
+000c6948  00000017 R_ARM_RELATIVE        
+000c6950  00000017 R_ARM_RELATIVE        
+000c6954  00000017 R_ARM_RELATIVE        
+000c695c  00000017 R_ARM_RELATIVE        
+000c6960  00000017 R_ARM_RELATIVE        
+000c6964  00000017 R_ARM_RELATIVE        
+000c6968  00000017 R_ARM_RELATIVE        
+000c696c  00000017 R_ARM_RELATIVE        
+000c6970  00000017 R_ARM_RELATIVE        
+000c6974  00000017 R_ARM_RELATIVE        
+000c6978  00000017 R_ARM_RELATIVE        
+000c697c  00000017 R_ARM_RELATIVE        
+000c6980  00000017 R_ARM_RELATIVE        
+000c6988  00000017 R_ARM_RELATIVE        
+000c698c  00000017 R_ARM_RELATIVE        
+000c6994  00000017 R_ARM_RELATIVE        
+000c6998  00000017 R_ARM_RELATIVE        
+000c699c  00000017 R_ARM_RELATIVE        
+000c69a0  00000017 R_ARM_RELATIVE        
+000c69a4  00000017 R_ARM_RELATIVE        
+000c69a8  00000017 R_ARM_RELATIVE        
+000c69ac  00000017 R_ARM_RELATIVE        
+000c69b0  00000017 R_ARM_RELATIVE        
+000c69b4  00000017 R_ARM_RELATIVE        
+000c69b8  00000017 R_ARM_RELATIVE        
+000c69c0  00000017 R_ARM_RELATIVE        
+000c69c4  00000017 R_ARM_RELATIVE        
+000c69cc  00000017 R_ARM_RELATIVE        
+000c69d0  00000017 R_ARM_RELATIVE        
+000c69d4  00000017 R_ARM_RELATIVE        
+000c69d8  00000017 R_ARM_RELATIVE        
+000c69dc  00000017 R_ARM_RELATIVE        
+000c69e0  00000017 R_ARM_RELATIVE        
+000c69e4  00000017 R_ARM_RELATIVE        
+000c69e8  00000017 R_ARM_RELATIVE        
+000c69ec  00000017 R_ARM_RELATIVE        
+000c69f0  00000017 R_ARM_RELATIVE        
+000c69f8  00000017 R_ARM_RELATIVE        
+000c69fc  00000017 R_ARM_RELATIVE        
+000c6a04  00000017 R_ARM_RELATIVE        
+000c6a08  00000017 R_ARM_RELATIVE        
+000c6a0c  00000017 R_ARM_RELATIVE        
+000c6a10  00000017 R_ARM_RELATIVE        
+000c6a14  00000017 R_ARM_RELATIVE        
+000c6a18  00000017 R_ARM_RELATIVE        
+000c6a1c  00000017 R_ARM_RELATIVE        
+000c6a20  00000017 R_ARM_RELATIVE        
+000c6a24  00000017 R_ARM_RELATIVE        
+000c6a28  00000017 R_ARM_RELATIVE        
+000c6a30  00000017 R_ARM_RELATIVE        
+000c6a34  00000017 R_ARM_RELATIVE        
+000c6a3c  00000017 R_ARM_RELATIVE        
+000c6a40  00000017 R_ARM_RELATIVE        
+000c6a44  00000017 R_ARM_RELATIVE        
+000c6a48  00000017 R_ARM_RELATIVE        
+000c6a4c  00000017 R_ARM_RELATIVE        
+000c6a50  00000017 R_ARM_RELATIVE        
+000c6a54  00000017 R_ARM_RELATIVE        
+000c6a58  00000017 R_ARM_RELATIVE        
+000c6a5c  00000017 R_ARM_RELATIVE        
+000c6a60  00000017 R_ARM_RELATIVE        
+000c6a68  00000017 R_ARM_RELATIVE        
+000c6a6c  00000017 R_ARM_RELATIVE        
+000c6a74  00000017 R_ARM_RELATIVE        
+000c6a78  00000017 R_ARM_RELATIVE        
+000c6a7c  00000017 R_ARM_RELATIVE        
+000c6a80  00000017 R_ARM_RELATIVE        
+000c6a84  00000017 R_ARM_RELATIVE        
+000c6a88  00000017 R_ARM_RELATIVE        
+000c6a8c  00000017 R_ARM_RELATIVE        
+000c6a90  00000017 R_ARM_RELATIVE        
+000c6a94  00000017 R_ARM_RELATIVE        
+000c6a98  00000017 R_ARM_RELATIVE        
+000c6aa0  00000017 R_ARM_RELATIVE        
+000c6aa4  00000017 R_ARM_RELATIVE        
+000c6aac  00000017 R_ARM_RELATIVE        
+000c6ab0  00000017 R_ARM_RELATIVE        
+000c6ab4  00000017 R_ARM_RELATIVE        
+000c6ab8  00000017 R_ARM_RELATIVE        
+000c6abc  00000017 R_ARM_RELATIVE        
+000c6ac0  00000017 R_ARM_RELATIVE        
+000c6ac4  00000017 R_ARM_RELATIVE        
+000c6ac8  00000017 R_ARM_RELATIVE        
+000c6acc  00000017 R_ARM_RELATIVE        
+000c6ad0  00000017 R_ARM_RELATIVE        
+000c6ad8  00000017 R_ARM_RELATIVE        
+000c6adc  00000017 R_ARM_RELATIVE        
+000c6ae4  00000017 R_ARM_RELATIVE        
+000c6ae8  00000017 R_ARM_RELATIVE        
+000c6aec  00000017 R_ARM_RELATIVE        
+000c6af0  00000017 R_ARM_RELATIVE        
+000c6af4  00000017 R_ARM_RELATIVE        
+000c6af8  00000017 R_ARM_RELATIVE        
+000c6afc  00000017 R_ARM_RELATIVE        
+000c6b00  00000017 R_ARM_RELATIVE        
+000c6b04  00000017 R_ARM_RELATIVE        
+000c6b08  00000017 R_ARM_RELATIVE        
+000c6b10  00000017 R_ARM_RELATIVE        
+000c6b14  00000017 R_ARM_RELATIVE        
+000c6b1c  00000017 R_ARM_RELATIVE        
+000c6b20  00000017 R_ARM_RELATIVE        
+000c6b24  00000017 R_ARM_RELATIVE        
+000c6b28  00000017 R_ARM_RELATIVE        
+000c6b2c  00000017 R_ARM_RELATIVE        
+000c6b30  00000017 R_ARM_RELATIVE        
+000c6b34  00000017 R_ARM_RELATIVE        
+000c6b38  00000017 R_ARM_RELATIVE        
+000c6b3c  00000017 R_ARM_RELATIVE        
+000c6b40  00000017 R_ARM_RELATIVE        
+000c6b48  00000017 R_ARM_RELATIVE        
+000c6b4c  00000017 R_ARM_RELATIVE        
+000c6b54  00000017 R_ARM_RELATIVE        
+000c6b58  00000017 R_ARM_RELATIVE        
+000c6b5c  00000017 R_ARM_RELATIVE        
+000c6b60  00000017 R_ARM_RELATIVE        
+000c6b64  00000017 R_ARM_RELATIVE        
+000c6b68  00000017 R_ARM_RELATIVE        
+000c6b6c  00000017 R_ARM_RELATIVE        
+000c6b70  00000017 R_ARM_RELATIVE        
+000c6b74  00000017 R_ARM_RELATIVE        
+000c6b78  00000017 R_ARM_RELATIVE        
+000c6b80  00000017 R_ARM_RELATIVE        
+000c6b84  00000017 R_ARM_RELATIVE        
+000c6b8c  00000017 R_ARM_RELATIVE        
+000c6b90  00000017 R_ARM_RELATIVE        
+000c6b94  00000017 R_ARM_RELATIVE        
+000c6b98  00000017 R_ARM_RELATIVE        
+000c6b9c  00000017 R_ARM_RELATIVE        
+000c6ba0  00000017 R_ARM_RELATIVE        
+000c6ba4  00000017 R_ARM_RELATIVE        
+000c6ba8  00000017 R_ARM_RELATIVE        
+000c6bac  00000017 R_ARM_RELATIVE        
+000c6bb0  00000017 R_ARM_RELATIVE        
+000c6bb8  00000017 R_ARM_RELATIVE        
+000c6bbc  00000017 R_ARM_RELATIVE        
+000c6bc4  00000017 R_ARM_RELATIVE        
+000c6bc8  00000017 R_ARM_RELATIVE        
+000c6bcc  00000017 R_ARM_RELATIVE        
+000c6bd0  00000017 R_ARM_RELATIVE        
+000c6bd4  00000017 R_ARM_RELATIVE        
+000c6bd8  00000017 R_ARM_RELATIVE        
+000c6bdc  00000017 R_ARM_RELATIVE        
+000c6be0  00000017 R_ARM_RELATIVE        
+000c6be4  00000017 R_ARM_RELATIVE        
+000c6be8  00000017 R_ARM_RELATIVE        
+000c6bf0  00000017 R_ARM_RELATIVE        
+000c6bf4  00000017 R_ARM_RELATIVE        
+000c6bfc  00000017 R_ARM_RELATIVE        
+000c6c00  00000017 R_ARM_RELATIVE        
+000c6c04  00000017 R_ARM_RELATIVE        
+000c6c08  00000017 R_ARM_RELATIVE        
+000c6c0c  00000017 R_ARM_RELATIVE        
+000c6c10  00000017 R_ARM_RELATIVE        
+000c6c14  00000017 R_ARM_RELATIVE        
+000c6c18  00000017 R_ARM_RELATIVE        
+000c6c1c  00000017 R_ARM_RELATIVE        
+000c6c20  00000017 R_ARM_RELATIVE        
+000c6c28  00000017 R_ARM_RELATIVE        
+000c6c2c  00000017 R_ARM_RELATIVE        
+000c6c34  00000017 R_ARM_RELATIVE        
+000c6c38  00000017 R_ARM_RELATIVE        
+000c6c3c  00000017 R_ARM_RELATIVE        
+000c6c40  00000017 R_ARM_RELATIVE        
+000c6c44  00000017 R_ARM_RELATIVE        
+000c6c48  00000017 R_ARM_RELATIVE        
+000c6c4c  00000017 R_ARM_RELATIVE        
+000c6c50  00000017 R_ARM_RELATIVE        
+000c6c54  00000017 R_ARM_RELATIVE        
+000c6c58  00000017 R_ARM_RELATIVE        
+000c6c60  00000017 R_ARM_RELATIVE        
+000c6c64  00000017 R_ARM_RELATIVE        
+000c6c6c  00000017 R_ARM_RELATIVE        
+000c6c70  00000017 R_ARM_RELATIVE        
+000c6c74  00000017 R_ARM_RELATIVE        
+000c6c78  00000017 R_ARM_RELATIVE        
+000c6c7c  00000017 R_ARM_RELATIVE        
+000c6c80  00000017 R_ARM_RELATIVE        
+000c6c84  00000017 R_ARM_RELATIVE        
+000c6c88  00000017 R_ARM_RELATIVE        
+000c6c8c  00000017 R_ARM_RELATIVE        
+000c6c90  00000017 R_ARM_RELATIVE        
+000c6c98  00000017 R_ARM_RELATIVE        
+000c6c9c  00000017 R_ARM_RELATIVE        
+000c6ca4  00000017 R_ARM_RELATIVE        
+000c6ca8  00000017 R_ARM_RELATIVE        
+000c6cac  00000017 R_ARM_RELATIVE        
+000c6cb0  00000017 R_ARM_RELATIVE        
+000c6cb4  00000017 R_ARM_RELATIVE        
+000c6cb8  00000017 R_ARM_RELATIVE        
+000c6cbc  00000017 R_ARM_RELATIVE        
+000c6cc0  00000017 R_ARM_RELATIVE        
+000c6cc4  00000017 R_ARM_RELATIVE        
+000c6cc8  00000017 R_ARM_RELATIVE        
+000c6cd0  00000017 R_ARM_RELATIVE        
+000c6cd4  00000017 R_ARM_RELATIVE        
+000c6cdc  00000017 R_ARM_RELATIVE        
+000c6ce0  00000017 R_ARM_RELATIVE        
+000c6ce4  00000017 R_ARM_RELATIVE        
+000c6ce8  00000017 R_ARM_RELATIVE        
+000c6cec  00000017 R_ARM_RELATIVE        
+000c6cf0  00000017 R_ARM_RELATIVE        
+000c6cf4  00000017 R_ARM_RELATIVE        
+000c6cf8  00000017 R_ARM_RELATIVE        
+000c6cfc  00000017 R_ARM_RELATIVE        
+000c6d00  00000017 R_ARM_RELATIVE        
+000c6d08  00000017 R_ARM_RELATIVE        
+000c6d0c  00000017 R_ARM_RELATIVE        
+000c6d14  00000017 R_ARM_RELATIVE        
+000c6d18  00000017 R_ARM_RELATIVE        
+000c6d1c  00000017 R_ARM_RELATIVE        
+000c6d20  00000017 R_ARM_RELATIVE        
+000c6d24  00000017 R_ARM_RELATIVE        
+000c6d28  00000017 R_ARM_RELATIVE        
+000c6d2c  00000017 R_ARM_RELATIVE        
+000c6d30  00000017 R_ARM_RELATIVE        
+000c6d34  00000017 R_ARM_RELATIVE        
+000c6d38  00000017 R_ARM_RELATIVE        
+000c6d40  00000017 R_ARM_RELATIVE        
+000c6d44  00000017 R_ARM_RELATIVE        
+000c6d4c  00000017 R_ARM_RELATIVE        
+000c6d50  00000017 R_ARM_RELATIVE        
+000c6d54  00000017 R_ARM_RELATIVE        
+000c6d58  00000017 R_ARM_RELATIVE        
+000c6d5c  00000017 R_ARM_RELATIVE        
+000c6d60  00000017 R_ARM_RELATIVE        
+000c6d64  00000017 R_ARM_RELATIVE        
+000c6d68  00000017 R_ARM_RELATIVE        
+000c6d6c  00000017 R_ARM_RELATIVE        
+000c6d70  00000017 R_ARM_RELATIVE        
+000c6d78  00000017 R_ARM_RELATIVE        
+000c6d7c  00000017 R_ARM_RELATIVE        
+000c6d84  00000017 R_ARM_RELATIVE        
+000c6d88  00000017 R_ARM_RELATIVE        
+000c6d8c  00000017 R_ARM_RELATIVE        
+000c6d90  00000017 R_ARM_RELATIVE        
+000c6d94  00000017 R_ARM_RELATIVE        
+000c6d98  00000017 R_ARM_RELATIVE        
+000c6d9c  00000017 R_ARM_RELATIVE        
+000c6da0  00000017 R_ARM_RELATIVE        
+000c6da4  00000017 R_ARM_RELATIVE        
+000c6da8  00000017 R_ARM_RELATIVE        
+000c6db0  00000017 R_ARM_RELATIVE        
+000c6db4  00000017 R_ARM_RELATIVE        
+000c6dbc  00000017 R_ARM_RELATIVE        
+000c6dc0  00000017 R_ARM_RELATIVE        
+000c6dc4  00000017 R_ARM_RELATIVE        
+000c6dc8  00000017 R_ARM_RELATIVE        
+000c6dcc  00000017 R_ARM_RELATIVE        
+000c6dd0  00000017 R_ARM_RELATIVE        
+000c6dd4  00000017 R_ARM_RELATIVE        
+000c6dd8  00000017 R_ARM_RELATIVE        
+000c6ddc  00000017 R_ARM_RELATIVE        
+000c6de0  00000017 R_ARM_RELATIVE        
+000c6de8  00000017 R_ARM_RELATIVE        
+000c6dec  00000017 R_ARM_RELATIVE        
+000c6df4  00000017 R_ARM_RELATIVE        
+000c6df8  00000017 R_ARM_RELATIVE        
+000c6dfc  00000017 R_ARM_RELATIVE        
+000c6e00  00000017 R_ARM_RELATIVE        
+000c6e04  00000017 R_ARM_RELATIVE        
+000c6e08  00000017 R_ARM_RELATIVE        
+000c6e0c  00000017 R_ARM_RELATIVE        
+000c6e10  00000017 R_ARM_RELATIVE        
+000c6e14  00000017 R_ARM_RELATIVE        
+000c6e18  00000017 R_ARM_RELATIVE        
+000c6e20  00000017 R_ARM_RELATIVE        
+000c6e24  00000017 R_ARM_RELATIVE        
+000c6e2c  00000017 R_ARM_RELATIVE        
+000c6e30  00000017 R_ARM_RELATIVE        
+000c6e34  00000017 R_ARM_RELATIVE        
+000c6e38  00000017 R_ARM_RELATIVE        
+000c6e3c  00000017 R_ARM_RELATIVE        
+000c6e40  00000017 R_ARM_RELATIVE        
+000c6e44  00000017 R_ARM_RELATIVE        
+000c6e48  00000017 R_ARM_RELATIVE        
+000c6e4c  00000017 R_ARM_RELATIVE        
+000c6e50  00000017 R_ARM_RELATIVE        
+000c6e58  00000017 R_ARM_RELATIVE        
+000c6e5c  00000017 R_ARM_RELATIVE        
+000c6e64  00000017 R_ARM_RELATIVE        
+000c6e68  00000017 R_ARM_RELATIVE        
+000c6e6c  00000017 R_ARM_RELATIVE        
+000c6e70  00000017 R_ARM_RELATIVE        
+000c6e74  00000017 R_ARM_RELATIVE        
+000c6e78  00000017 R_ARM_RELATIVE        
+000c6e7c  00000017 R_ARM_RELATIVE        
+000c6e80  00000017 R_ARM_RELATIVE        
+000c6e84  00000017 R_ARM_RELATIVE        
+000c6e88  00000017 R_ARM_RELATIVE        
+000c6e90  00000017 R_ARM_RELATIVE        
+000c6e94  00000017 R_ARM_RELATIVE        
+000c6e9c  00000017 R_ARM_RELATIVE        
+000c6ea0  00000017 R_ARM_RELATIVE        
+000c6ea4  00000017 R_ARM_RELATIVE        
+000c6ea8  00000017 R_ARM_RELATIVE        
+000c6eac  00000017 R_ARM_RELATIVE        
+000c6eb0  00000017 R_ARM_RELATIVE        
+000c6eb4  00000017 R_ARM_RELATIVE        
+000c6eb8  00000017 R_ARM_RELATIVE        
+000c6ebc  00000017 R_ARM_RELATIVE        
+000c6ec0  00000017 R_ARM_RELATIVE        
+000c6ec8  00000017 R_ARM_RELATIVE        
+000c6ecc  00000017 R_ARM_RELATIVE        
+000c6ed4  00000017 R_ARM_RELATIVE        
+000c6ed8  00000017 R_ARM_RELATIVE        
+000c6edc  00000017 R_ARM_RELATIVE        
+000c6ee0  00000017 R_ARM_RELATIVE        
+000c6ee4  00000017 R_ARM_RELATIVE        
+000c6ee8  00000017 R_ARM_RELATIVE        
+000c6eec  00000017 R_ARM_RELATIVE        
+000c6ef0  00000017 R_ARM_RELATIVE        
+000c6ef4  00000017 R_ARM_RELATIVE        
+000c6ef8  00000017 R_ARM_RELATIVE        
+000c6f00  00000017 R_ARM_RELATIVE        
+000c6f04  00000017 R_ARM_RELATIVE        
+000c6f0c  00000017 R_ARM_RELATIVE        
+000c6f10  00000017 R_ARM_RELATIVE        
+000c6f14  00000017 R_ARM_RELATIVE        
+000c6f18  00000017 R_ARM_RELATIVE        
+000c6f1c  00000017 R_ARM_RELATIVE        
+000c6f20  00000017 R_ARM_RELATIVE        
+000c6f24  00000017 R_ARM_RELATIVE        
+000c6f28  00000017 R_ARM_RELATIVE        
+000c6f2c  00000017 R_ARM_RELATIVE        
+000c6f30  00000017 R_ARM_RELATIVE        
+000c6f38  00000017 R_ARM_RELATIVE        
+000c6f3c  00000017 R_ARM_RELATIVE        
+000c6f44  00000017 R_ARM_RELATIVE        
+000c6f48  00000017 R_ARM_RELATIVE        
+000c6f4c  00000017 R_ARM_RELATIVE        
+000c6f50  00000017 R_ARM_RELATIVE        
+000c6f54  00000017 R_ARM_RELATIVE        
+000c6f58  00000017 R_ARM_RELATIVE        
+000c6f5c  00000017 R_ARM_RELATIVE        
+000c6f60  00000017 R_ARM_RELATIVE        
+000c6f64  00000017 R_ARM_RELATIVE        
+000c6f68  00000017 R_ARM_RELATIVE        
+000c6f70  00000017 R_ARM_RELATIVE        
+000c6f74  00000017 R_ARM_RELATIVE        
+000c6f7c  00000017 R_ARM_RELATIVE        
+000c6f80  00000017 R_ARM_RELATIVE        
+000c6f84  00000017 R_ARM_RELATIVE        
+000c6f88  00000017 R_ARM_RELATIVE        
+000c6f8c  00000017 R_ARM_RELATIVE        
+000c6f90  00000017 R_ARM_RELATIVE        
+000c6f94  00000017 R_ARM_RELATIVE        
+000c6f98  00000017 R_ARM_RELATIVE        
+000c6f9c  00000017 R_ARM_RELATIVE        
+000c6fa0  00000017 R_ARM_RELATIVE        
+000c6fa8  00000017 R_ARM_RELATIVE        
+000c6fac  00000017 R_ARM_RELATIVE        
+000c6fb4  00000017 R_ARM_RELATIVE        
+000c6fb8  00000017 R_ARM_RELATIVE        
+000c6fbc  00000017 R_ARM_RELATIVE        
+000c6fc0  00000017 R_ARM_RELATIVE        
+000c6fc4  00000017 R_ARM_RELATIVE        
+000c6fc8  00000017 R_ARM_RELATIVE        
+000c6fcc  00000017 R_ARM_RELATIVE        
+000c6fd0  00000017 R_ARM_RELATIVE        
+000c6fd4  00000017 R_ARM_RELATIVE        
+000c6fd8  00000017 R_ARM_RELATIVE        
+000c6fe0  00000017 R_ARM_RELATIVE        
+000c6fe4  00000017 R_ARM_RELATIVE        
+000c6fec  00000017 R_ARM_RELATIVE        
+000c6ff0  00000017 R_ARM_RELATIVE        
+000c6ff4  00000017 R_ARM_RELATIVE        
+000c6ff8  00000017 R_ARM_RELATIVE        
+000c6ffc  00000017 R_ARM_RELATIVE        
+000c7000  00000017 R_ARM_RELATIVE        
+000c7004  00000017 R_ARM_RELATIVE        
+000c7008  00000017 R_ARM_RELATIVE        
+000c700c  00000017 R_ARM_RELATIVE        
+000c7010  00000017 R_ARM_RELATIVE        
+000c7018  00000017 R_ARM_RELATIVE        
+000c701c  00000017 R_ARM_RELATIVE        
+000c7024  00000017 R_ARM_RELATIVE        
+000c7028  00000017 R_ARM_RELATIVE        
+000c702c  00000017 R_ARM_RELATIVE        
+000c7030  00000017 R_ARM_RELATIVE        
+000c7034  00000017 R_ARM_RELATIVE        
+000c7038  00000017 R_ARM_RELATIVE        
+000c703c  00000017 R_ARM_RELATIVE        
+000c7040  00000017 R_ARM_RELATIVE        
+000c7044  00000017 R_ARM_RELATIVE        
+000c7048  00000017 R_ARM_RELATIVE        
+000c7050  00000017 R_ARM_RELATIVE        
+000c7054  00000017 R_ARM_RELATIVE        
+000c705c  00000017 R_ARM_RELATIVE        
+000c7060  00000017 R_ARM_RELATIVE        
+000c7064  00000017 R_ARM_RELATIVE        
+000c7068  00000017 R_ARM_RELATIVE        
+000c706c  00000017 R_ARM_RELATIVE        
+000c7070  00000017 R_ARM_RELATIVE        
+000c7074  00000017 R_ARM_RELATIVE        
+000c7078  00000017 R_ARM_RELATIVE        
+000c707c  00000017 R_ARM_RELATIVE        
+000c7080  00000017 R_ARM_RELATIVE        
+000c7088  00000017 R_ARM_RELATIVE        
+000c708c  00000017 R_ARM_RELATIVE        
+000c7094  00000017 R_ARM_RELATIVE        
+000c7098  00000017 R_ARM_RELATIVE        
+000c709c  00000017 R_ARM_RELATIVE        
+000c70a0  00000017 R_ARM_RELATIVE        
+000c70a4  00000017 R_ARM_RELATIVE        
+000c70a8  00000017 R_ARM_RELATIVE        
+000c70ac  00000017 R_ARM_RELATIVE        
+000c70b0  00000017 R_ARM_RELATIVE        
+000c70b4  00000017 R_ARM_RELATIVE        
+000c70b8  00000017 R_ARM_RELATIVE        
+000c70c0  00000017 R_ARM_RELATIVE        
+000c70c4  00000017 R_ARM_RELATIVE        
+000c70cc  00000017 R_ARM_RELATIVE        
+000c70d0  00000017 R_ARM_RELATIVE        
+000c70d4  00000017 R_ARM_RELATIVE        
+000c70d8  00000017 R_ARM_RELATIVE        
+000c70dc  00000017 R_ARM_RELATIVE        
+000c70e0  00000017 R_ARM_RELATIVE        
+000c70e4  00000017 R_ARM_RELATIVE        
+000c70e8  00000017 R_ARM_RELATIVE        
+000c70ec  00000017 R_ARM_RELATIVE        
+000c70f0  00000017 R_ARM_RELATIVE        
+000c70f8  00000017 R_ARM_RELATIVE        
+000c70fc  00000017 R_ARM_RELATIVE        
+000c7104  00000017 R_ARM_RELATIVE        
+000c7108  00000017 R_ARM_RELATIVE        
+000c710c  00000017 R_ARM_RELATIVE        
+000c7110  00000017 R_ARM_RELATIVE        
+000c7114  00000017 R_ARM_RELATIVE        
+000c7118  00000017 R_ARM_RELATIVE        
+000c711c  00000017 R_ARM_RELATIVE        
+000c7120  00000017 R_ARM_RELATIVE        
+000c7124  00000017 R_ARM_RELATIVE        
+000c7128  00000017 R_ARM_RELATIVE        
+000c7130  00000017 R_ARM_RELATIVE        
+000c7134  00000017 R_ARM_RELATIVE        
+000c713c  00000017 R_ARM_RELATIVE        
+000c7140  00000017 R_ARM_RELATIVE        
+000c7144  00000017 R_ARM_RELATIVE        
+000c7148  00000017 R_ARM_RELATIVE        
+000c714c  00000017 R_ARM_RELATIVE        
+000c7150  00000017 R_ARM_RELATIVE        
+000c7154  00000017 R_ARM_RELATIVE        
+000c7158  00000017 R_ARM_RELATIVE        
+000c715c  00000017 R_ARM_RELATIVE        
+000c7160  00000017 R_ARM_RELATIVE        
+000c7168  00000017 R_ARM_RELATIVE        
+000c716c  00000017 R_ARM_RELATIVE        
+000c7174  00000017 R_ARM_RELATIVE        
+000c7178  00000017 R_ARM_RELATIVE        
+000c717c  00000017 R_ARM_RELATIVE        
+000c7180  00000017 R_ARM_RELATIVE        
+000c7184  00000017 R_ARM_RELATIVE        
+000c7188  00000017 R_ARM_RELATIVE        
+000c718c  00000017 R_ARM_RELATIVE        
+000c7190  00000017 R_ARM_RELATIVE        
+000c7194  00000017 R_ARM_RELATIVE        
+000c7198  00000017 R_ARM_RELATIVE        
+000c71a0  00000017 R_ARM_RELATIVE        
+000c71a4  00000017 R_ARM_RELATIVE        
+000c71ac  00000017 R_ARM_RELATIVE        
+000c71b0  00000017 R_ARM_RELATIVE        
+000c71b4  00000017 R_ARM_RELATIVE        
+000c71b8  00000017 R_ARM_RELATIVE        
+000c71bc  00000017 R_ARM_RELATIVE        
+000c71c0  00000017 R_ARM_RELATIVE        
+000c71c4  00000017 R_ARM_RELATIVE        
+000c71c8  00000017 R_ARM_RELATIVE        
+000c71cc  00000017 R_ARM_RELATIVE        
+000c71d0  00000017 R_ARM_RELATIVE        
+000c71d8  00000017 R_ARM_RELATIVE        
+000c71dc  00000017 R_ARM_RELATIVE        
+000c71e4  00000017 R_ARM_RELATIVE        
+000c71e8  00000017 R_ARM_RELATIVE        
+000c71ec  00000017 R_ARM_RELATIVE        
+000c71f0  00000017 R_ARM_RELATIVE        
+000c71f4  00000017 R_ARM_RELATIVE        
+000c71f8  00000017 R_ARM_RELATIVE        
+000c71fc  00000017 R_ARM_RELATIVE        
+000c7200  00000017 R_ARM_RELATIVE        
+000c7204  00000017 R_ARM_RELATIVE        
+000c7208  00000017 R_ARM_RELATIVE        
+000c7210  00000017 R_ARM_RELATIVE        
+000c7214  00000017 R_ARM_RELATIVE        
+000c721c  00000017 R_ARM_RELATIVE        
+000c7220  00000017 R_ARM_RELATIVE        
+000c7224  00000017 R_ARM_RELATIVE        
+000c7228  00000017 R_ARM_RELATIVE        
+000c722c  00000017 R_ARM_RELATIVE        
+000c7230  00000017 R_ARM_RELATIVE        
+000c7234  00000017 R_ARM_RELATIVE        
+000c7238  00000017 R_ARM_RELATIVE        
+000c723c  00000017 R_ARM_RELATIVE        
+000c7240  00000017 R_ARM_RELATIVE        
+000c7248  00000017 R_ARM_RELATIVE        
+000c724c  00000017 R_ARM_RELATIVE        
+000c7254  00000017 R_ARM_RELATIVE        
+000c7258  00000017 R_ARM_RELATIVE        
+000c725c  00000017 R_ARM_RELATIVE        
+000c7260  00000017 R_ARM_RELATIVE        
+000c7264  00000017 R_ARM_RELATIVE        
+000c7268  00000017 R_ARM_RELATIVE        
+000c726c  00000017 R_ARM_RELATIVE        
+000c7270  00000017 R_ARM_RELATIVE        
+000c7274  00000017 R_ARM_RELATIVE        
+000c7278  00000017 R_ARM_RELATIVE        
+000c7280  00000017 R_ARM_RELATIVE        
+000c7284  00000017 R_ARM_RELATIVE        
+000c728c  00000017 R_ARM_RELATIVE        
+000c7290  00000017 R_ARM_RELATIVE        
+000c7294  00000017 R_ARM_RELATIVE        
+000c7298  00000017 R_ARM_RELATIVE        
+000c729c  00000017 R_ARM_RELATIVE        
+000c72a0  00000017 R_ARM_RELATIVE        
+000c72a4  00000017 R_ARM_RELATIVE        
+000c72a8  00000017 R_ARM_RELATIVE        
+000c72ac  00000017 R_ARM_RELATIVE        
+000c72b0  00000017 R_ARM_RELATIVE        
+000c72b8  00000017 R_ARM_RELATIVE        
+000c72bc  00000017 R_ARM_RELATIVE        
+000c72c4  00000017 R_ARM_RELATIVE        
+000c72c8  00000017 R_ARM_RELATIVE        
+000c72cc  00000017 R_ARM_RELATIVE        
+000c72d0  00000017 R_ARM_RELATIVE        
+000c72d4  00000017 R_ARM_RELATIVE        
+000c72d8  00000017 R_ARM_RELATIVE        
+000c72dc  00000017 R_ARM_RELATIVE        
+000c72e0  00000017 R_ARM_RELATIVE        
+000c72e4  00000017 R_ARM_RELATIVE        
+000c72e8  00000017 R_ARM_RELATIVE        
+000c72f0  00000017 R_ARM_RELATIVE        
+000c72f4  00000017 R_ARM_RELATIVE        
+000c72fc  00000017 R_ARM_RELATIVE        
+000c7300  00000017 R_ARM_RELATIVE        
+000c7304  00000017 R_ARM_RELATIVE        
+000c7308  00000017 R_ARM_RELATIVE        
+000c730c  00000017 R_ARM_RELATIVE        
+000c7310  00000017 R_ARM_RELATIVE        
+000c7314  00000017 R_ARM_RELATIVE        
+000c7318  00000017 R_ARM_RELATIVE        
+000c731c  00000017 R_ARM_RELATIVE        
+000c7320  00000017 R_ARM_RELATIVE        
+000c7328  00000017 R_ARM_RELATIVE        
+000c732c  00000017 R_ARM_RELATIVE        
+000c7334  00000017 R_ARM_RELATIVE        
+000c7338  00000017 R_ARM_RELATIVE        
+000c733c  00000017 R_ARM_RELATIVE        
+000c7340  00000017 R_ARM_RELATIVE        
+000c7344  00000017 R_ARM_RELATIVE        
+000c7348  00000017 R_ARM_RELATIVE        
+000c734c  00000017 R_ARM_RELATIVE        
+000c7350  00000017 R_ARM_RELATIVE        
+000c7354  00000017 R_ARM_RELATIVE        
+000c7358  00000017 R_ARM_RELATIVE        
+000c7360  00000017 R_ARM_RELATIVE        
+000c7364  00000017 R_ARM_RELATIVE        
+000c736c  00000017 R_ARM_RELATIVE        
+000c7370  00000017 R_ARM_RELATIVE        
+000c7374  00000017 R_ARM_RELATIVE        
+000c7378  00000017 R_ARM_RELATIVE        
+000c737c  00000017 R_ARM_RELATIVE        
+000c7380  00000017 R_ARM_RELATIVE        
+000c7384  00000017 R_ARM_RELATIVE        
+000c7388  00000017 R_ARM_RELATIVE        
+000c738c  00000017 R_ARM_RELATIVE        
+000c7390  00000017 R_ARM_RELATIVE        
+000c7398  00000017 R_ARM_RELATIVE        
+000c739c  00000017 R_ARM_RELATIVE        
+000c73a4  00000017 R_ARM_RELATIVE        
+000c73a8  00000017 R_ARM_RELATIVE        
+000c73ac  00000017 R_ARM_RELATIVE        
+000c73b0  00000017 R_ARM_RELATIVE        
+000c73b4  00000017 R_ARM_RELATIVE        
+000c73b8  00000017 R_ARM_RELATIVE        
+000c73bc  00000017 R_ARM_RELATIVE        
+000c73c0  00000017 R_ARM_RELATIVE        
+000c73c4  00000017 R_ARM_RELATIVE        
+000c73c8  00000017 R_ARM_RELATIVE        
+000c73d0  00000017 R_ARM_RELATIVE        
+000c73d4  00000017 R_ARM_RELATIVE        
+000c73dc  00000017 R_ARM_RELATIVE        
+000c73e0  00000017 R_ARM_RELATIVE        
+000c73e4  00000017 R_ARM_RELATIVE        
+000c73e8  00000017 R_ARM_RELATIVE        
+000c73ec  00000017 R_ARM_RELATIVE        
+000c73f0  00000017 R_ARM_RELATIVE        
+000c73f4  00000017 R_ARM_RELATIVE        
+000c73f8  00000017 R_ARM_RELATIVE        
+000c73fc  00000017 R_ARM_RELATIVE        
+000c7400  00000017 R_ARM_RELATIVE        
+000c7408  00000017 R_ARM_RELATIVE        
+000c740c  00000017 R_ARM_RELATIVE        
+000c7414  00000017 R_ARM_RELATIVE        
+000c7418  00000017 R_ARM_RELATIVE        
+000c741c  00000017 R_ARM_RELATIVE        
+000c7420  00000017 R_ARM_RELATIVE        
+000c7424  00000017 R_ARM_RELATIVE        
+000c7428  00000017 R_ARM_RELATIVE        
+000c742c  00000017 R_ARM_RELATIVE        
+000c7430  00000017 R_ARM_RELATIVE        
+000c7434  00000017 R_ARM_RELATIVE        
+000c7438  00000017 R_ARM_RELATIVE        
+000c7440  00000017 R_ARM_RELATIVE        
+000c7444  00000017 R_ARM_RELATIVE        
+000c744c  00000017 R_ARM_RELATIVE        
+000c7450  00000017 R_ARM_RELATIVE        
+000c7454  00000017 R_ARM_RELATIVE        
+000c7458  00000017 R_ARM_RELATIVE        
+000c745c  00000017 R_ARM_RELATIVE        
+000c7460  00000017 R_ARM_RELATIVE        
+000c7464  00000017 R_ARM_RELATIVE        
+000c7468  00000017 R_ARM_RELATIVE        
+000c746c  00000017 R_ARM_RELATIVE        
+000c7470  00000017 R_ARM_RELATIVE        
+000c7478  00000017 R_ARM_RELATIVE        
+000c747c  00000017 R_ARM_RELATIVE        
+000c7484  00000017 R_ARM_RELATIVE        
+000c7488  00000017 R_ARM_RELATIVE        
+000c748c  00000017 R_ARM_RELATIVE        
+000c7490  00000017 R_ARM_RELATIVE        
+000c7494  00000017 R_ARM_RELATIVE        
+000c7498  00000017 R_ARM_RELATIVE        
+000c749c  00000017 R_ARM_RELATIVE        
+000c74a0  00000017 R_ARM_RELATIVE        
+000c74a4  00000017 R_ARM_RELATIVE        
+000c74a8  00000017 R_ARM_RELATIVE        
+000c74b0  00000017 R_ARM_RELATIVE        
+000c74b4  00000017 R_ARM_RELATIVE        
+000c74bc  00000017 R_ARM_RELATIVE        
+000c74c0  00000017 R_ARM_RELATIVE        
+000c74c4  00000017 R_ARM_RELATIVE        
+000c74c8  00000017 R_ARM_RELATIVE        
+000c74cc  00000017 R_ARM_RELATIVE        
+000c74d0  00000017 R_ARM_RELATIVE        
+000c74d4  00000017 R_ARM_RELATIVE        
+000c74d8  00000017 R_ARM_RELATIVE        
+000c74dc  00000017 R_ARM_RELATIVE        
+000c74e0  00000017 R_ARM_RELATIVE        
+000c74e8  00000017 R_ARM_RELATIVE        
+000c74ec  00000017 R_ARM_RELATIVE        
+000c74f4  00000017 R_ARM_RELATIVE        
+000c74f8  00000017 R_ARM_RELATIVE        
+000c74fc  00000017 R_ARM_RELATIVE        
+000c7500  00000017 R_ARM_RELATIVE        
+000c7504  00000017 R_ARM_RELATIVE        
+000c7508  00000017 R_ARM_RELATIVE        
+000c750c  00000017 R_ARM_RELATIVE        
+000c7510  00000017 R_ARM_RELATIVE        
+000c7514  00000017 R_ARM_RELATIVE        
+000c7518  00000017 R_ARM_RELATIVE        
+000c7520  00000017 R_ARM_RELATIVE        
+000c7524  00000017 R_ARM_RELATIVE        
+000c752c  00000017 R_ARM_RELATIVE        
+000c7530  00000017 R_ARM_RELATIVE        
+000c7534  00000017 R_ARM_RELATIVE        
+000c7538  00000017 R_ARM_RELATIVE        
+000c753c  00000017 R_ARM_RELATIVE        
+000c7540  00000017 R_ARM_RELATIVE        
+000c7544  00000017 R_ARM_RELATIVE        
+000c7548  00000017 R_ARM_RELATIVE        
+000c754c  00000017 R_ARM_RELATIVE        
+000c7550  00000017 R_ARM_RELATIVE        
+000c7558  00000017 R_ARM_RELATIVE        
+000c755c  00000017 R_ARM_RELATIVE        
+000c7564  00000017 R_ARM_RELATIVE        
+000c7568  00000017 R_ARM_RELATIVE        
+000c756c  00000017 R_ARM_RELATIVE        
+000c7570  00000017 R_ARM_RELATIVE        
+000c7574  00000017 R_ARM_RELATIVE        
+000c7578  00000017 R_ARM_RELATIVE        
+000c757c  00000017 R_ARM_RELATIVE        
+000c7580  00000017 R_ARM_RELATIVE        
+000c7584  00000017 R_ARM_RELATIVE        
+000c7588  00000017 R_ARM_RELATIVE        
+000c7590  00000017 R_ARM_RELATIVE        
+000c7594  00000017 R_ARM_RELATIVE        
+000c759c  00000017 R_ARM_RELATIVE        
+000c75a0  00000017 R_ARM_RELATIVE        
+000c75a4  00000017 R_ARM_RELATIVE        
+000c75a8  00000017 R_ARM_RELATIVE        
+000c75ac  00000017 R_ARM_RELATIVE        
+000c75b0  00000017 R_ARM_RELATIVE        
+000c75b4  00000017 R_ARM_RELATIVE        
+000c75b8  00000017 R_ARM_RELATIVE        
+000c75bc  00000017 R_ARM_RELATIVE        
+000c75c0  00000017 R_ARM_RELATIVE        
+000c75c8  00000017 R_ARM_RELATIVE        
+000c75cc  00000017 R_ARM_RELATIVE        
+000c75d4  00000017 R_ARM_RELATIVE        
+000c75d8  00000017 R_ARM_RELATIVE        
+000c75dc  00000017 R_ARM_RELATIVE        
+000c75e0  00000017 R_ARM_RELATIVE        
+000c75e4  00000017 R_ARM_RELATIVE        
+000c75e8  00000017 R_ARM_RELATIVE        
+000c75ec  00000017 R_ARM_RELATIVE        
+000c75f0  00000017 R_ARM_RELATIVE        
+000c75f4  00000017 R_ARM_RELATIVE        
+000c75f8  00000017 R_ARM_RELATIVE        
+000c7600  00000017 R_ARM_RELATIVE        
+000c7604  00000017 R_ARM_RELATIVE        
+000c760c  00000017 R_ARM_RELATIVE        
+000c7610  00000017 R_ARM_RELATIVE        
+000c7614  00000017 R_ARM_RELATIVE        
+000c7618  00000017 R_ARM_RELATIVE        
+000c761c  00000017 R_ARM_RELATIVE        
+000c7620  00000017 R_ARM_RELATIVE        
+000c7624  00000017 R_ARM_RELATIVE        
+000c7628  00000017 R_ARM_RELATIVE        
+000c762c  00000017 R_ARM_RELATIVE        
+000c7630  00000017 R_ARM_RELATIVE        
+000c7638  00000017 R_ARM_RELATIVE        
+000c763c  00000017 R_ARM_RELATIVE        
+000c7644  00000017 R_ARM_RELATIVE        
+000c7648  00000017 R_ARM_RELATIVE        
+000c764c  00000017 R_ARM_RELATIVE        
+000c7650  00000017 R_ARM_RELATIVE        
+000c7654  00000017 R_ARM_RELATIVE        
+000c7658  00000017 R_ARM_RELATIVE        
+000c765c  00000017 R_ARM_RELATIVE        
+000c7660  00000017 R_ARM_RELATIVE        
+000c7664  00000017 R_ARM_RELATIVE        
+000c7668  00000017 R_ARM_RELATIVE        
+000c7670  00000017 R_ARM_RELATIVE        
+000c7674  00000017 R_ARM_RELATIVE        
+000c7678  00000017 R_ARM_RELATIVE        
+000c767c  00000017 R_ARM_RELATIVE        
+000c7680  00000017 R_ARM_RELATIVE        
+000c7684  00000017 R_ARM_RELATIVE        
+000c7688  00000017 R_ARM_RELATIVE        
+000c768c  00000017 R_ARM_RELATIVE        
+000c7690  00000017 R_ARM_RELATIVE        
+000c7694  00000017 R_ARM_RELATIVE        
+000c7698  00000017 R_ARM_RELATIVE        
+000c769c  00000017 R_ARM_RELATIVE        
+000c76a0  00000017 R_ARM_RELATIVE        
+000c76a4  00000017 R_ARM_RELATIVE        
+000c76b0  00000017 R_ARM_RELATIVE        
+000c76b4  00000017 R_ARM_RELATIVE        
+000c76b8  00000017 R_ARM_RELATIVE        
+000c76bc  00000017 R_ARM_RELATIVE        
+000c76c0  00000017 R_ARM_RELATIVE        
+000c76c4  00000017 R_ARM_RELATIVE        
+000c76c8  00000017 R_ARM_RELATIVE        
+000c76cc  00000017 R_ARM_RELATIVE        
+000c76d0  00000017 R_ARM_RELATIVE        
+000c76d4  00000017 R_ARM_RELATIVE        
+000c76d8  00000017 R_ARM_RELATIVE        
+000c76dc  00000017 R_ARM_RELATIVE        
+000c76e0  00000017 R_ARM_RELATIVE        
+000c76e4  00000017 R_ARM_RELATIVE        
+000c76e8  00000017 R_ARM_RELATIVE        
+000c76ec  00000017 R_ARM_RELATIVE        
+000c76f0  00000017 R_ARM_RELATIVE        
+000c76f4  00000017 R_ARM_RELATIVE        
+000d5f38  00000017 R_ARM_RELATIVE        
+000d5f3c  00000017 R_ARM_RELATIVE        
+000d5f40  00000017 R_ARM_RELATIVE        
+000d5f44  00000017 R_ARM_RELATIVE        
+000d5f48  00000017 R_ARM_RELATIVE        
+000d5f4c  00000017 R_ARM_RELATIVE        
+000d5f50  00000017 R_ARM_RELATIVE        
+000d5f54  00000017 R_ARM_RELATIVE        
+000d5f58  00000017 R_ARM_RELATIVE        
+000d5f5c  00000017 R_ARM_RELATIVE        
+000d5f60  00000017 R_ARM_RELATIVE        
+000c784c  00000017 R_ARM_RELATIVE        
+000c7850  00000017 R_ARM_RELATIVE        
+000c7858  00000017 R_ARM_RELATIVE        
+000c785c  00000017 R_ARM_RELATIVE        
+000c7860  00000017 R_ARM_RELATIVE        
+000c7864  00000017 R_ARM_RELATIVE        
+000c7868  00000017 R_ARM_RELATIVE        
+000c786c  00000017 R_ARM_RELATIVE        
+000c7870  00000017 R_ARM_RELATIVE        
+000c7878  00000017 R_ARM_RELATIVE        
+000c787c  00000017 R_ARM_RELATIVE        
+000c7880  00000017 R_ARM_RELATIVE        
+000c7884  00000017 R_ARM_RELATIVE        
+000c788c  00000017 R_ARM_RELATIVE        
+000c7890  00000017 R_ARM_RELATIVE        
+000c7894  00000017 R_ARM_RELATIVE        
+000c7898  00000017 R_ARM_RELATIVE        
+000c789c  00000017 R_ARM_RELATIVE        
+000c78a0  00000017 R_ARM_RELATIVE        
+000c78a4  00000017 R_ARM_RELATIVE        
+000c78a8  00000017 R_ARM_RELATIVE        
+000c78ac  00000017 R_ARM_RELATIVE        
+000c78b0  00000017 R_ARM_RELATIVE        
+000c78b4  00000017 R_ARM_RELATIVE        
+000c78b8  00000017 R_ARM_RELATIVE        
+000c78bc  00000017 R_ARM_RELATIVE        
+000c78c0  00000017 R_ARM_RELATIVE        
+000c78c4  00000017 R_ARM_RELATIVE        
+000c78c8  00000017 R_ARM_RELATIVE        
+000c78cc  00000017 R_ARM_RELATIVE        
+000c78d0  00000017 R_ARM_RELATIVE        
+000c78d4  00000017 R_ARM_RELATIVE        
+000c78d8  00000017 R_ARM_RELATIVE        
+000c78dc  00000017 R_ARM_RELATIVE        
+000c78e0  00000017 R_ARM_RELATIVE        
+000c78e4  00000017 R_ARM_RELATIVE        
+000c78e8  00000017 R_ARM_RELATIVE        
+000c78ec  00000017 R_ARM_RELATIVE        
+000c78f0  00000017 R_ARM_RELATIVE        
+000c78f4  00000017 R_ARM_RELATIVE        
+000c78f8  00000017 R_ARM_RELATIVE        
+000c78fc  00000017 R_ARM_RELATIVE        
+000c7900  00000017 R_ARM_RELATIVE        
+000c7904  00000017 R_ARM_RELATIVE        
+000c7908  00000017 R_ARM_RELATIVE        
+000c790c  00000017 R_ARM_RELATIVE        
+000c7910  00000017 R_ARM_RELATIVE        
+000c7914  00000017 R_ARM_RELATIVE        
+000c7918  00000017 R_ARM_RELATIVE        
+000c791c  00000017 R_ARM_RELATIVE        
+000c7920  00000017 R_ARM_RELATIVE        
+000c7924  00000017 R_ARM_RELATIVE        
+000c7928  00000017 R_ARM_RELATIVE        
+000c792c  00000017 R_ARM_RELATIVE        
+000c7a38  00000017 R_ARM_RELATIVE        
+000c7a3c  00000017 R_ARM_RELATIVE        
+000c7a40  00000017 R_ARM_RELATIVE        
+000c8000  00000017 R_ARM_RELATIVE        
+000c8004  00000017 R_ARM_RELATIVE        
+000c8020  00000017 R_ARM_RELATIVE        
+000c8024  00000017 R_ARM_RELATIVE        
+000c8028  00000017 R_ARM_RELATIVE        
+000c802c  00000017 R_ARM_RELATIVE        
+000c8030  00000017 R_ARM_RELATIVE        
+000c8034  00000017 R_ARM_RELATIVE        
+000c8038  00000017 R_ARM_RELATIVE        
+000c803c  00000017 R_ARM_RELATIVE        
+000c8040  00000017 R_ARM_RELATIVE        
+000c8044  00000017 R_ARM_RELATIVE        
+000c8048  00000017 R_ARM_RELATIVE        
+000c804c  00000017 R_ARM_RELATIVE        
+000c8050  00000017 R_ARM_RELATIVE        
+000c8054  00000017 R_ARM_RELATIVE        
+000c8058  00000017 R_ARM_RELATIVE        
+000c805c  00000017 R_ARM_RELATIVE        
+000c8060  00000017 R_ARM_RELATIVE        
+000c8064  00000017 R_ARM_RELATIVE        
+000c8068  00000017 R_ARM_RELATIVE        
+000c806c  00000017 R_ARM_RELATIVE        
+000c8070  00000017 R_ARM_RELATIVE        
+000c80c4  00000017 R_ARM_RELATIVE        
+000c80c8  00000017 R_ARM_RELATIVE        
+000c80cc  00000017 R_ARM_RELATIVE        
+000c80d0  00000017 R_ARM_RELATIVE        
+000c80d4  00000017 R_ARM_RELATIVE        
+000c80d8  00000017 R_ARM_RELATIVE        
+000c8110  00000017 R_ARM_RELATIVE        
+000c8114  00000017 R_ARM_RELATIVE        
+000c8118  00000017 R_ARM_RELATIVE        
+000c7854  00000515 R_ARM_GLOB_DAT         00000000   __stack_chk_guard
+000c79e4  00002f15 R_ARM_GLOB_DAT         00000000   __sF
+000c6468  00006e02 R_ARM_ABS32            000c6454   _ZTIf
+000c6478  00006e02 R_ARM_ABS32            000c6454   _ZTIf
+000c64e0  00007202 R_ARM_ABS32            000c64cc   _ZTIg
+000c64f0  00007202 R_ARM_ABS32            000c64cc   _ZTIg
+000c6260  00007502 R_ARM_ABS32            000c624c   _ZTIh
+000c6270  00007502 R_ARM_ABS32            000c624c   _ZTIh
+000c6300  00007602 R_ARM_ABS32            000c62ec   _ZTIi
+000c6310  00007602 R_ARM_ABS32            000c62ec   _ZTIi
+000c7888  00007615 R_ARM_GLOB_DAT         000c62ec   _ZTIi
+000c6328  00007902 R_ARM_ABS32            000c6314   _ZTIj
+000c6338  00007902 R_ARM_ABS32            000c6314   _ZTIj
+000c6350  00007c02 R_ARM_ABS32            000c633c   _ZTIl
+000c6360  00007c02 R_ARM_ABS32            000c633c   _ZTIl
+000c6378  00007e02 R_ARM_ABS32            000c6364   _ZTIm
+000c6388  00007e02 R_ARM_ABS32            000c6364   _ZTIm
+000c63f0  00008102 R_ARM_ABS32            000c63dc   _ZTIn
+000c6400  00008102 R_ARM_ABS32            000c63dc   _ZTIn
+000c6418  00008502 R_ARM_ABS32            000c6404   _ZTIo
+000c6428  00008502 R_ARM_ABS32            000c6404   _ZTIo
+000c62b0  00008602 R_ARM_ABS32            000c629c   _ZTIs
+000c62c0  00008602 R_ARM_ABS32            000c629c   _ZTIs
+000c62d8  00008802 R_ARM_ABS32            000c62c4   _ZTIt
+000c62e8  00008802 R_ARM_ABS32            000c62c4   _ZTIt
+000c7984  00008a15 R_ARM_GLOB_DAT         00052f95   _ZN3oo212void_deletorINS_4CTMFIjLi1ELi0ELi4EEEEEvPv
+000c6198  00008c02 R_ARM_ABS32            000c6184   _ZTIv
+000c61a8  00008c02 R_ARM_ABS32            000c6184   _ZTIv
+000c6210  00008e02 R_ARM_ABS32            000c61fc   _ZTIw
+000c6220  00008e02 R_ARM_ABS32            000c61fc   _ZTIw
+000c63a0  00008f02 R_ARM_ABS32            000c638c   _ZTIx
+000c63b0  00008f02 R_ARM_ABS32            000c638c   _ZTIx
+000c63c8  00009102 R_ARM_ABS32            000c63b4   _ZTIy
+000c63d8  00009102 R_ARM_ABS32            000c63b4   _ZTIy
+000c677c  00009902 R_ARM_ABS32            000c2948   _ZTSSt8bad_cast
+000c670c  0000a102 R_ARM_ABS32            0009f969   _ZNSt13bad_exceptionD0Ev
+000c7934  0000a715 R_ARM_GLOB_DAT         000c80fc   _ZN3oo228g_fp_OodleCore_Plugin_PrintfE
+000c7978  0000ad15 R_ARM_GLOB_DAT         00052c5d   _ZN3oo215void_destructorINS_8FastCTMFItEEEEvPv
+000c6718  0000b202 R_ARM_ABS32            000c2903   _ZTSSt13bad_exception
+000c7970  0000b915 R_ARM_GLOB_DAT         000521ed   _ZN3oo215void_destructorINS_8FastCTMFIjEEEEvPv
+000c7940  0000bf15 R_ARM_GLOB_DAT         000c83a0   _ZN3oo222fp_ThreadProfiler_PushE
+000c66e0  0000c702 R_ARM_ABS32            0009f9ad   _ZNKSt20bad_array_new_length4whatEv
+000c7974  0000c815 R_ARM_GLOB_DAT         00052211   _ZN3oo212void_deletorINS_8FastCTMFIjEEEEvPv
+000c79f4  0000ca15 R_ARM_GLOB_DAT         000c8404   __cxa_new_handler
+000c6184  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c61ac  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c61d4  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c61fc  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6224  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c624c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6274  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c629c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c62c4  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c62ec  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6314  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c633c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6364  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c638c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c63b4  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c63dc  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6404  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c642c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6454  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c647c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c64a4  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c64cc  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c64f4  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c651c  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6544  0000d102 R_ARM_ABS32            000c615c   _ZTVN10__cxxabiv123__fundamental_type_infoE
+000c6758  0000d402 R_ARM_ABS32            0009fa05   _ZNSt10bad_typeidD0Ev
+000c6438  0000d502 R_ARM_ABS32            000c2817   _ZTSPDh
+000c794c  0000d615 R_ARM_GLOB_DAT         000c83f0   _ZN3oo229g_Oodle_UsageWarningsDisabledE
+000c6550  0000d902 R_ARM_ABS32            000c285f   _ZTSPDi
+000c79f8  0000dc15 R_ARM_GLOB_DAT         000c6700   _ZTVSt13bad_exception
+000c7a00  0000dd15 R_ARM_GLOB_DAT         0009f957   _ZNSt13bad_exceptionD1Ev
+000c61b8  0000df02 R_ARM_ABS32            000c2784   _ZTSPDn
+000c6448  0000e002 R_ARM_ABS32            000c281b   _ZTSPKDh
+000c6560  0000e202 R_ARM_ABS32            000c2863   _ZTSPKDi
+000c80fc  0000e302 R_ARM_ABS32            00093111   OodleCore_Plugin_Printf_Default
+000c6528  0000e702 R_ARM_ABS32            000c2853   _ZTSPDs
+000c6500  0000e902 R_ARM_ABS32            000c2847   _ZTSPDu
+000c61c8  0000ea02 R_ARM_ABS32            000c2788   _ZTSPKDn
+000c79a0  0000ec15 R_ARM_GLOB_DAT         0007993d   _ZN3oo215void_destructorINS_4CTMFItLi0ELi0ELi4EEEEEvPv
+000c6160  0000ed02 R_ARM_ABS32            000c6178   _ZTIN10__cxxabiv123__fundamental_type_infoE
+000c5298  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c52f4  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c5308  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c5e98  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c66f8  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c6770  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c67bc  0000ee02 R_ARM_ABS32            000c65d8   _ZTVN10__cxxabiv117__class_type_infoE
+000c79cc  0000f015 R_ARM_GLOB_DAT         0009b531   _ZN3oo227histo_estimate_complen_bitsERKNS_8Histo256Ei
+000c6538  0000f102 R_ARM_ABS32            000c2857   _ZTSPKDs
+000c6510  0000f302 R_ARM_ABS32            000c284b   _ZTSPKDu
+000c7930  0000fb15 R_ARM_GLOB_DAT         000c83ac   _ZN3oo221g_OodleLZLegacyVTableE
+000c6688  0000fd02 R_ARM_ABS32            000c611c   _ZTIN10__cxxabiv119__pointer_type_infoE
+000c7a14  0000fd15 R_ARM_GLOB_DAT         000c611c   _ZTIN10__cxxabiv119__pointer_type_infoE
+000c52a0  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c52fc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c60f8  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6104  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6110  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c611c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6128  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6134  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6178  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6588  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c65cc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6628  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c665c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6714  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6720  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c672c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6778  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6784  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c67c4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c67fc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6834  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c686c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c68a4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c68dc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6914  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c694c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6984  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c69bc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c69f4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6a2c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6a64  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6a9c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6ad4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6b0c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6b44  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6b7c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6bb4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6bec  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6c24  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6c5c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6c94  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6ccc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6d04  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6d3c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6d74  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6dac  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6de4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6e1c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6e54  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6e8c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6ec4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6efc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6f34  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6f6c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6fa4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c6fdc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7014  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c704c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7084  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c70bc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c70f4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c712c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7164  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c719c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c71d4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c720c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7244  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c727c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c72b4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c72ec  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7324  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c735c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7394  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c73cc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7404  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c743c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7474  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c74ac  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c74e4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c751c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7554  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c758c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c75c4  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c75fc  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c7634  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c766c  00010002 R_ARM_ABS32            000c6600   _ZTVN10__cxxabiv120__si_class_type_infoE
+000c66a4  00010402 R_ARM_ABS32            000c6134   _ZTIN10__cxxabiv129__pointer_to_member_type_infoE
+000c7a20  00010415 R_ARM_GLOB_DAT         000c6134   _ZTIN10__cxxabiv129__pointer_to_member_type_infoE
+000c79b4  00010c15 R_ARM_GLOB_DAT         0007a1bd   _ZN3oo212void_deletorINS_5CTMF2ItLi4ELi0ELi4EEEEEvPv
+000c7998  00010f15 R_ARM_GLOB_DAT         0006011d   _ZN3oo215void_destructorINS_4CTMFIjLi0ELi0ELi4EEEEEvPv
+000c795c  00011315 R_ARM_GLOB_DAT         000b94f4   _ZN3oo225c_overlap_offset_step1addE
+000c79a4  00011f15 R_ARM_GLOB_DAT         00079961   _ZN3oo212void_deletorINS_4CTMFItLi0ELi0ELi4EEEEEvPv
+000c66e8  00012402 R_ARM_ABS32            000c66f8   _ZTISt9exception
+000c671c  00012402 R_ARM_ABS32            000c66f8   _ZTISt9exception
+000c6728  00012402 R_ARM_ABS32            000c66f8   _ZTISt9exception
+000c6780  00012402 R_ARM_ABS32            000c66f8   _ZTISt9exception
+000c678c  00012402 R_ARM_ABS32            000c66f8   _ZTISt9exception
+000c7a34  00012415 R_ARM_GLOB_DAT         000c66f8   _ZTISt9exception
+000c65b4  00012702 R_ARM_ABS32            000c65cc   _ZTIN10__cxxabiv116__enum_type_infoE
+000c66fc  00012f02 R_ARM_ABS32            000c28f6   _ZTSSt9exception
+000c66cc  00013102 R_ARM_ABS32            0009f98d   _ZNKSt9bad_alloc4whatEv
+000c80f8  00013302 R_ARM_ABS32            0009310b   OodleCore_Plugin_Free_Default
+000c799c  00013915 R_ARM_GLOB_DAT         00060141   _ZN3oo212void_deletorINS_4CTMFIjLi0ELi0ELi4EEEEEvPv
+000c79b8  00013b15 R_ARM_GLOB_DAT         0007a3cd   _ZN3oo215void_destructorINS_5CTMF2IjLi4ELi8ELi8EEEEEvPv
+000c7a30  00013d15 R_ARM_GLOB_DAT         000c674c   _ZTVSt10bad_typeid
+000c6754  00014502 R_ARM_ABS32            0009fa01   _ZNSt10bad_typeidD2Ev
+000c7964  00015315 R_ARM_GLOB_DAT         000b9f90   _ZN3oo214c_log2table_bkE
+000c6788  00015702 R_ARM_ABS32            000c2954   _ZTSSt10bad_typeid
+000c79c0  00017a15 R_ARM_GLOB_DAT         000ba094   _ZN3oo215c_rr_log2_tableE
+000c610c  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6118  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6130  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6144  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6180  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6590  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c65d4  00018902 R_ARM_ABS32            000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c7a04  00018915 R_ARM_GLOB_DAT         000c60f8   _ZTIN10__cxxabiv116__shim_type_infoE
+000c6598  00019302 R_ARM_ABS32            000c6128   _ZTIN10__cxxabiv120__function_type_infoE
+000c7a1c  00019315 R_ARM_GLOB_DAT         000c6128   _ZTIN10__cxxabiv120__function_type_infoE
+000c7938  00019815 R_ARM_GLOB_DAT         000c80f4   _ZN3oo235g_fp_OodleCore_Plugin_MallocAlignedE
+000c7958  00019915 R_ARM_GLOB_DAT         000b9514   _ZN3oo225c_overlap_offset_step2subE
+000c6280  00019a02 R_ARM_ABS32            000c27b3   _ZTSPa
+000c61e0  00019e02 R_ARM_ABS32            000c278f   _ZTSPb
+000c7950  00019f15 R_ARM_GLOB_DAT         000c8104   _ZN3oo228g_fp_OodleCore_Plugin_RunJobE
+000c6230  0001a202 R_ARM_ABS32            000c27a1   _ZTSPc
+000c6488  0001a402 R_ARM_ABS32            000c282b   _ZTSPd
+000c64b0  0001a902 R_ARM_ABS32            000c2834   _ZTSPe
+000c6460  0001ab02 R_ARM_ABS32            000c2822   _ZTSPf
+000c64d8  0001ac02 R_ARM_ABS32            000c283d   _ZTSPg
+000c6258  0001af02 R_ARM_ABS32            000c27aa   _ZTSPh
+000c62f8  0001b002 R_ARM_ABS32            000c27ce   _ZTSPi
+000c6320  0001b202 R_ARM_ABS32            000c27d7   _ZTSPj
+000c79dc  0001b415 R_ARM_GLOB_DAT         000c80e4   _ZN3oo227g_OodleLZ_LW_LRM_hashLengthE
+000c6348  0001b702 R_ARM_ABS32            000c27e0   _ZTSPl
+000c6370  0001b902 R_ARM_ABS32            000c27e9   _ZTSPm
+000c63e8  0001bb02 R_ARM_ABS32            000c2804   _ZTSPn
+000c6410  0001bc02 R_ARM_ABS32            000c280d   _ZTSPo
+000c62a8  0001c302 R_ARM_ABS32            000c27bc   _ZTSPs
+000c66c8  0001c402 R_ARM_ABS32            0009f989   _ZNSt9bad_allocD0Ev
+000c62d0  0001c602 R_ARM_ABS32            000c27c5   _ZTSPt
+000c6190  0001c902 R_ARM_ABS32            000c277a   _ZTSPv
+000c7948  0001ca15 R_ARM_GLOB_DAT         000c83a4   _ZN3oo221fp_ThreadProfiler_PopE
+000c6208  0001cc02 R_ARM_ABS32            000c2798   _ZTSPw
+000c6398  0001ce02 R_ARM_ABS32            000c27f2   _ZTSPx
+000c63c0  0001cf02 R_ARM_ABS32            000c27fb   _ZTSPy
+000c65d0  0001d602 R_ARM_ABS32            000c288a   _ZTSN10__cxxabiv116__enum_type_infoE
+000c6108  0001d702 R_ARM_ABS32            000c2689   _ZTSN10__cxxabiv117__class_type_infoE
+000c79d0  0001d915 R_ARM_GLOB_DAT         000c83e4   _ZN3oo216fp_ooLogErrorPreE
+000c612c  0001da02 R_ARM_ABS32            000c26f1   _ZTSN10__cxxabiv120__function_type_infoE
+000c79b0  0001e615 R_ARM_GLOB_DAT         0007a145   _ZN3oo215void_destructorINS_5CTMF2ItLi4ELi0ELi4EEEEEvPv
+000c6290  0001ea02 R_ARM_ABS32            000c27b6   _ZTSPKa
+000c61f0  0001ed02 R_ARM_ABS32            000c2792   _ZTSPKb
+000c6240  0001f002 R_ARM_ABS32            000c27a4   _ZTSPKc
+000c6498  0001f202 R_ARM_ABS32            000c282e   _ZTSPKd
+000c64c0  0001f602 R_ARM_ABS32            000c2837   _ZTSPKe
+000c6120  0001f802 R_ARM_ABS32            000c26cd   _ZTSN10__cxxabiv119__pointer_type_infoE
+000c6470  0001f902 R_ARM_ABS32            000c2825   _ZTSPKf
+000c64e8  0001fc02 R_ARM_ABS32            000c2840   _ZTSPKg
+000c7990  0001fe15 R_ARM_GLOB_DAT         0005406d   _ZN3oo215void_destructorINS_4CTMFIjLi2ELi8ELi4EEEEEvPv
+000c6268  0001ff02 R_ARM_ABS32            000c27ad   _ZTSPKh
+000c6308  00020302 R_ARM_ABS32            000c27d1   _ZTSPKi
+000c6330  00020502 R_ARM_ABS32            000c27da   _ZTSPKj
+000c6358  00020902 R_ARM_ABS32            000c27e3   _ZTSPKl
+000c7a2c  00020b15 R_ARM_GLOB_DAT         000c6738   _ZTVSt8bad_cast
+000c6380  00020c02 R_ARM_ABS32            000c27ec   _ZTSPKm
+000c63f8  00020f02 R_ARM_ABS32            000c2807   _ZTSPKn
+000c6420  00021102 R_ARM_ABS32            000c2810   _ZTSPKo
+000c62b8  00021902 R_ARM_ABS32            000c27bf   _ZTSPKs
+000c62e0  00021b02 R_ARM_ABS32            000c27c8   _ZTSPKt
+000c6138  00021e02 R_ARM_ABS32            000c2716   _ZTSN10__cxxabiv129__pointer_to_member_type_infoE
+000c61a0  00022002 R_ARM_ABS32            000c277d   _ZTSPKv
+000c66f4  00022102 R_ARM_ABS32            0009f95d   _ZNKSt9exception4whatEv
+000c6218  00022202 R_ARM_ABS32            000c279b   _ZTSPKw
+000c63a8  00022302 R_ARM_ABS32            000c27f5   _ZTSPKx
+000c7954  00022515 R_ARM_GLOB_DAT         000931a9   OodleCore_Plugin_RunJob_Default
+000c8104  00022502 R_ARM_ABS32            000931a9   OodleCore_Plugin_RunJob_Default
+000c63d0  00022702 R_ARM_ABS32            000c27fe   _ZTSPKy
+000c6278  00022802 R_ARM_ABS32            000c27b1   _ZTSa
+000c66f0  00022902 R_ARM_ABS32            0009f959   _ZNSt9exceptionD0Ev
+000c6704  00022b02 R_ARM_ABS32            000c6714   _ZTISt13bad_exception
+000c79fc  00022b15 R_ARM_GLOB_DAT         000c6714   _ZTISt13bad_exception
+000c61d8  00022c02 R_ARM_ABS32            000c278d   _ZTSb
+000c6228  00022d02 R_ARM_ABS32            000c279f   _ZTSc
+000c796c  00022f15 R_ARM_GLOB_DAT         000c80f0   _ZN3oo242g_OodleLZ_BackwardsCompatible_MajorVersionE
+000c6480  00023002 R_ARM_ABS32            000c2829   _ZTSd
+000c64a8  00023102 R_ARM_ABS32            000c2832   _ZTSe
+000c7968  00023215 R_ARM_GLOB_DAT         000ba014   _ZN3oo218c_log2tabled_bk_32E
+000c6458  00023402 R_ARM_ABS32            000c2820   _ZTSf
+000c64d0  00023702 R_ARM_ABS32            000c283b   _ZTSg
+000c6250  00023802 R_ARM_ABS32            000c27a8   _ZTSh
+000c62f0  00023902 R_ARM_ABS32            000c27cc   _ZTSi
+000c6318  00023a02 R_ARM_ABS32            000c27d5   _ZTSj
+000c6340  00023e02 R_ARM_ABS32            000c27de   _ZTSl
+000c6124  00024002 R_ARM_ABS32            000c6110   _ZTIN10__cxxabiv117__pbase_type_infoE
+000c613c  00024002 R_ARM_ABS32            000c6110   _ZTIN10__cxxabiv117__pbase_type_infoE
+000c666c  00024002 R_ARM_ABS32            000c6110   _ZTIN10__cxxabiv117__pbase_type_infoE
+000c7a0c  00024015 R_ARM_GLOB_DAT         000c6110   _ZTIN10__cxxabiv117__pbase_type_infoE
+000c6368  00024102 R_ARM_ABS32            000c27e7   _ZTSm
+000c63e0  00024202 R_ARM_ABS32            000c2802   _ZTSn
+000c6408  00024402 R_ARM_ABS32            000c280b   _ZTSo
+000c7a24  00024515 R_ARM_GLOB_DAT         000c66bc   _ZTVSt9bad_alloc
+000c6750  00024702 R_ARM_ABS32            000c6784   _ZTISt10bad_typeid
+000c79e8  00024815 R_ARM_GLOB_DAT         000931b9   OodleCore_Plugin_WaitJob_Default
+000c8108  00024802 R_ARM_ABS32            000931b9   OodleCore_Plugin_WaitJob_Default
+000c62a0  00024a02 R_ARM_ABS32            000c27ba   _ZTSs
+000c62c8  00024b02 R_ARM_ABS32            000c27c3   _ZTSt
+000c7994  00024d15 R_ARM_GLOB_DAT         00054091   _ZN3oo212void_deletorINS_4CTMFIjLi2ELi8ELi4EEEEEvPv
+000c6188  00024e02 R_ARM_ABS32            000c2778   _ZTSv
+000c7a18  00024e15 R_ARM_GLOB_DAT         000c2778   _ZTSv
+000c6100  00025102 R_ARM_ABS32            000c6770   _ZTISt9type_info
+000c6764  00025102 R_ARM_ABS32            000c6770   _ZTISt9type_info
+000c6200  00025202 R_ARM_ABS32            000c2796   _ZTSw
+000c6114  00025402 R_ARM_ABS32            000c26ab   _ZTSN10__cxxabiv117__pbase_type_infoE
+000c6390  00025502 R_ARM_ABS32            000c27f0   _ZTSx
+000c7960  00025615 R_ARM_GLOB_DAT         000c8100   _ZN3oo238g_fp_OodleCore_Plugin_DisplayAssertionE
+000c63b8  00025802 R_ARM_ABS32            000c27f9   _ZTSy
+000c673c  00025d02 R_ARM_ABS32            000c6778   _ZTISt8bad_cast
+000c6570  00026002 R_ARM_ABS32            000c6588   _ZTIN10__cxxabiv117__array_type_infoE
+000c6710  00026102 R_ARM_ABS32            0009f96d   _ZNKSt13bad_exception4whatEv
+000c80f4  00026502 R_ARM_ABS32            00093101   OodleCore_Plugin_MallocAligned_Default
+000c60fc  00026802 R_ARM_ABS32            000c2668   _ZTSN10__cxxabiv116__shim_type_infoE
+000c6774  00026902 R_ARM_ABS32            000c293b   _ZTSSt9type_info
+000c658c  00026c02 R_ARM_ABS32            000c2868   _ZTSN10__cxxabiv117__array_type_infoE
+000c618c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c619c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c61b4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c61c4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c61dc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c61ec  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6204  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6214  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c622c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c623c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6254  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6264  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c627c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c628c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c62a4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c62b4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c62cc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c62dc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c62f4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6304  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c631c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c632c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6344  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6354  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c636c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c637c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6394  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c63a4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c63bc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c63cc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c63e4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c63f4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c640c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c641c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6434  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6444  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c645c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c646c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6484  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6494  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c64ac  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c64bc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c64d4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c64e4  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c64fc  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c650c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6524  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6534  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c654c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c655c  00026e02 R_ARM_ABS32            000c6684   _ZTVN10__cxxabiv119__pointer_type_infoE
+000c6638  00027002 R_ARM_ABS32            000c665c   _ZTIN10__cxxabiv121__vmi_class_type_infoE
+000c7a28  00027815 R_ARM_GLOB_DAT         000c66d0   _ZTVSt20bad_array_new_length
+000c6430  00027a02 R_ARM_ABS32            000c2814   _ZTSDh
+000c6548  00027c02 R_ARM_ABS32            000c285c   _ZTSDi
+000c7944  00027f15 R_ARM_GLOB_DAT         000c80ec   _ZN3oo232g_OodleLZ_Decoder_Max_Stack_SizeE
+000c61b0  00028102 R_ARM_ABS32            000c2781   _ZTSDn
+000c7a10  00028115 R_ARM_GLOB_DAT         000c2781   _ZTSDn
+000c65dc  00028402 R_ARM_ABS32            000c6104   _ZTIN10__cxxabiv117__class_type_infoE
+000c6630  00028402 R_ARM_ABS32            000c6104   _ZTIN10__cxxabiv117__class_type_infoE
+000c6664  00028402 R_ARM_ABS32            000c6104   _ZTIN10__cxxabiv117__class_type_infoE
+000c7a08  00028415 R_ARM_GLOB_DAT         000c6104   _ZTIN10__cxxabiv117__class_type_infoE
+000c6520  00028802 R_ARM_ABS32            000c2850   _ZTSDs
+000c64f8  00028b02 R_ARM_ABS32            000c2844   _ZTSDu
+000c675c  00029102 R_ARM_ABS32            0009fa15   _ZNKSt10bad_typeid4whatEv
+000c54f0  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c54f4  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c54f8  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c54fc  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c5500  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c5504  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c5508  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c59d0  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c6158  00029502 R_ARM_ABS32            0009ea69   __cxa_pure_virtual
+000c6604  00029702 R_ARM_ABS32            000c6628   _ZTIN10__cxxabiv120__si_class_type_infoE
+000c6730  00029a02 R_ARM_ABS32            000c2922   _ZTSSt20bad_array_new_length
+000c676c  0002a702 R_ARM_ABS32            0009f9bb   _ZNSt9type_infoD0Ev
+000c6744  0002b002 R_ARM_ABS32            0009f9d5   _ZNSt8bad_castD0Ev
+000c66c4  0002b402 R_ARM_ABS32            0009f957   _ZNSt9exceptionD2Ev
+000c66d8  0002b402 R_ARM_ABS32            0009f957   _ZNSt9exceptionD2Ev
+000c66ec  0002b402 R_ARM_ABS32            0009f957   _ZNSt9exceptionD2Ev
+000c6708  0002b402 R_ARM_ABS32            0009f957   _ZNSt9exceptionD2Ev
+000c7874  0002b615 R_ARM_GLOB_DAT         000c623c   _ZTIPKc
+000c79e0  0002b815 R_ARM_GLOB_DAT         000c80e8   _ZN3oo225g_OodleLZ_LW_LRM_jumpbitsE
+000c66dc  0002ba02 R_ARM_ABS32            0009f9a9   _ZNSt20bad_array_new_lengthD0Ev
+000c79d8  0002c815 R_ARM_GLOB_DAT         000c80e0   _ZN3oo221g_OodleLZ_LW_LRM_stepE
+000c6440  0002ca02 R_ARM_ABS32            000c642c   _ZTIDh
+000c6450  0002ca02 R_ARM_ABS32            000c642c   _ZTIDh
+000c6558  0002cc02 R_ARM_ABS32            000c6544   _ZTIDi
+000c6568  0002cc02 R_ARM_ABS32            000c6544   _ZTIDi
+000c61c0  0002d402 R_ARM_ABS32            000c61ac   _ZTIDn
+000c61d0  0002d402 R_ARM_ABS32            000c61ac   _ZTIDn
+000c617c  0002d502 R_ARM_ABS32            000c2750   _ZTSN10__cxxabiv123__fundamental_type_infoE
+000c6530  0002da02 R_ARM_ABS32            000c651c   _ZTIDs
+000c6540  0002da02 R_ARM_ABS32            000c651c   _ZTIDs
+000c66c0  0002db02 R_ARM_ABS32            000c6720   _ZTISt9bad_alloc
+000c6734  0002db02 R_ARM_ABS32            000c6720   _ZTISt9bad_alloc
+000c6508  0002df02 R_ARM_ABS32            000c64f4   _ZTIDu
+000c6518  0002df02 R_ARM_ABS32            000c64f4   _ZTIDu
+000c8100  0002e502 R_ARM_ABS32            0009317d   OodleCore_Plugin_DisplayAssertion_Default
+000c79c8  0002e715 R_ARM_GLOB_DAT         00092465   _ZN3oo231entropysets_order0_codelen_bitsERKNS_8Histo256Ei
+000c793c  0002ea15 R_ARM_GLOB_DAT         000c80f8   _ZN3oo226g_fp_OodleCore_Plugin_FreeE
+000c662c  0002ec02 R_ARM_ABS32            000c28ab   _ZTSN10__cxxabiv120__si_class_type_infoE
+000c6724  0002f102 R_ARM_ABS32            000c2915   _ZTSSt9bad_alloc
+000c797c  0002f615 R_ARM_GLOB_DAT         00052c81   _ZN3oo212void_deletorINS_8FastCTMFItEEEEvPv
+000c79f0  00030a15 R_ARM_GLOB_DAT         000c8110   __cxa_terminate_handler
+000c79a8  00030c15 R_ARM_GLOB_DAT         00079d35   _ZN3oo215void_destructorINS_4CTMFItLi1ELi0ELi4EEEEEvPv
+000c7988  00030e15 R_ARM_GLOB_DAT         00053391   _ZN3oo215void_destructorINS_4CTMFIjLi2ELi0ELi4EEEEEvPv
+000c79ec  00031015 R_ARM_GLOB_DAT         000c8114   __cxa_unexpected_handler
+000c79d4  00031415 R_ARM_GLOB_DAT         000c83e8   _ZN3oo217fp_ooLogErrorPostE
+000c6748  00031a02 R_ARM_ABS32            0009f9e5   _ZNKSt8bad_cast4whatEv
+000c79c4  00031e15 R_ARM_GLOB_DAT         000c8108   _ZN3oo229g_fp_OodleCore_Plugin_WaitJobE
+000c7980  00032115 R_ARM_GLOB_DAT         00052f71   _ZN3oo215void_destructorINS_4CTMFIjLi1ELi0ELi4EEEEEvPv
+000c6768  00032302 R_ARM_ABS32            0009f9b9   _ZNSt9type_infoD2Ev
+000c79bc  00032615 R_ARM_GLOB_DAT         0007a445   _ZN3oo212void_deletorINS_5CTMF2IjLi4ELi8ELi8EEEEEvPv
+000c79ac  00032d15 R_ARM_GLOB_DAT         00079d59   _ZN3oo212void_deletorINS_4CTMFItLi1ELi0ELi4EEEEEvPv
+000c6740  00032e02 R_ARM_ABS32            0009f9d1   _ZNSt8bad_castD2Ev
+000c798c  00032f15 R_ARM_GLOB_DAT         000533b5   _ZN3oo212void_deletorINS_4CTMFIjLi2ELi0ELi4EEEEEvPv
+000c6288  00033702 R_ARM_ABS32            000c6274   _ZTIa
+000c6298  00033702 R_ARM_ABS32            000c6274   _ZTIa
+000c6660  00033802 R_ARM_ABS32            000c28d0   _ZTSN10__cxxabiv121__vmi_class_type_infoE
+000c61e8  00033a02 R_ARM_ABS32            000c61d4   _ZTIb
+000c61f8  00033a02 R_ARM_ABS32            000c61d4   _ZTIb
+000c6238  00033b02 R_ARM_ABS32            000c6224   _ZTIc
+000c6248  00033b02 R_ARM_ABS32            000c6224   _ZTIc
+000c6490  00033c02 R_ARM_ABS32            000c647c   _ZTId
+000c64a0  00033c02 R_ARM_ABS32            000c647c   _ZTId
+000c66d4  00033d02 R_ARM_ABS32            000c672c   _ZTISt20bad_array_new_length
+000c64b8  00033e02 R_ARM_ABS32            000c64a4   _ZTIe
+000c64c8  00033e02 R_ARM_ABS32            000c64a4   _ZTIe
+000c7b60  00000017 R_ARM_RELATIVE        
+000ceb30  00000017 R_ARM_RELATIVE        
+000ceb34  00000017 R_ARM_RELATIVE        
+000ceb38  00000017 R_ARM_RELATIVE        
+000ceb3c  00000017 R_ARM_RELATIVE        
+000ceb40  00000017 R_ARM_RELATIVE        
+000ceb44  00000017 R_ARM_RELATIVE        
+000ceb48  00000017 R_ARM_RELATIVE        
+000ceb4c  00000017 R_ARM_RELATIVE        
+000ceb50  00000017 R_ARM_RELATIVE        
+000ceb54  00000017 R_ARM_RELATIVE        
+000ceb58  00000017 R_ARM_RELATIVE        
+000ceb5c  00000017 R_ARM_RELATIVE        
+000ceb60  00000017 R_ARM_RELATIVE        
+000ceb64  00000017 R_ARM_RELATIVE        
+000ceb68  00000017 R_ARM_RELATIVE        
+000cec74  00000017 R_ARM_RELATIVE        
+000cec78  00000017 R_ARM_RELATIVE        
+000cec80  00000017 R_ARM_RELATIVE        
+000cec84  00000017 R_ARM_RELATIVE        
+000cec88  00000017 R_ARM_RELATIVE        
+000d1a14  00000017 R_ARM_RELATIVE        
+000d1a18  00000017 R_ARM_RELATIVE        
+000d1a1c  00000017 R_ARM_RELATIVE        
+000d1a20  00000017 R_ARM_RELATIVE        
+000d1a24  00000017 R_ARM_RELATIVE        
+000d1a28  00000017 R_ARM_RELATIVE        
+000d1a2c  00000017 R_ARM_RELATIVE        
+000d1a30  00000017 R_ARM_RELATIVE        
+000d1a34  00000017 R_ARM_RELATIVE        
+000d1a38  00000017 R_ARM_RELATIVE        
+000d1a3c  00000017 R_ARM_RELATIVE        
+000d1a40  00000017 R_ARM_RELATIVE        
+000d1a44  00000017 R_ARM_RELATIVE        
+000d1a48  00000017 R_ARM_RELATIVE        
+000d1a4c  00000017 R_ARM_RELATIVE        
+000d1a50  00000017 R_ARM_RELATIVE        
+000d1a54  00000017 R_ARM_RELATIVE        
+000cec6c  00034415 R_ARM_GLOB_DAT         00000000   __stack_chk_guard
+000cec70  00034515 R_ARM_GLOB_DAT         00000000   xxxxXXXXxxxx
+000cec7c  00034615 R_ARM_GLOB_DAT         00000000   g_acf_array
+000cec8c  00034915 R_ARM_GLOB_DAT         00000000   g_aco_array
+
+Relocation section '.rel.plt' at offset 0x784c contains 374 entries:
+ Offset     Info    Type                Sym. Value  Symbol's Name
+000c7a50  00004116 R_ARM_JUMP_SLOT        00000000   raise
+000c7a54  00000216 R_ARM_JUMP_SLOT        00000000   __cxa_finalize
+000c7a58  00000116 R_ARM_JUMP_SLOT        00000000   __cxa_atexit
+000c7a5c  00000716 R_ARM_JUMP_SLOT        00000000   malloc
+000c7a60  00000616 R_ARM_JUMP_SLOT        00000000   free
+000c7a64  00000416 R_ARM_JUMP_SLOT        00000000   __stack_chk_fail
+000c7a68  00000316 R_ARM_JUMP_SLOT        00000000   __aeabi_memcpy
+000c7a6c  00001216 R_ARM_JUMP_SLOT        00000000   pthread_attr_init
+000c7a70  00001316 R_ARM_JUMP_SLOT        00000000   pthread_attr_setdetachstate
+000c7a74  00001816 R_ARM_JUMP_SLOT        00000000   pthread_create
+000c7a78  00001116 R_ARM_JUMP_SLOT        00000000   pthread_attr_destroy
+000c7a7c  00001a16 R_ARM_JUMP_SLOT        00000000   pthread_join
+000c7a80  00001916 R_ARM_JUMP_SLOT        00000000   pthread_detach
+000c7a84  00001b16 R_ARM_JUMP_SLOT        00000000   pthread_mutex_init
+000c7a88  00001616 R_ARM_JUMP_SLOT        00000000   pthread_cond_init
+000c7a8c  00000b16 R_ARM_JUMP_SLOT        00000000   pthread_mutex_lock
+000c7a90  00001416 R_ARM_JUMP_SLOT        00000000   pthread_cond_broadcast
+000c7a94  00000c16 R_ARM_JUMP_SLOT        00000000   pthread_mutex_unlock
+000c7a98  00001716 R_ARM_JUMP_SLOT        00000000   pthread_cond_wait
+000c7a9c  00000a16 R_ARM_JUMP_SLOT        00000000   pthread_mutex_destroy
+000c7aa0  00012516 R_ARM_JUMP_SLOT        00038380   _Znwj
+000c7aa4  00017b16 R_ARM_JUMP_SLOT        0003839c   _ZdaPv
+000c7aa8  0002f816 R_ARM_JUMP_SLOT        00038384   _Znaj
+000c7aac  0000a516 R_ARM_JUMP_SLOT        0009e759   __cxa_call_unexpected
+000c7ab0  00017816 R_ARM_JUMP_SLOT        00038388   _ZdlPv
+000c7ab4  00018216 R_ARM_JUMP_SLOT        0009e2c5   __gxx_personality_v0
+000c7ab8  0001b816 R_ARM_JUMP_SLOT        0009ddfd   __cxa_begin_catch
+000c7abc  00019616 R_ARM_JUMP_SLOT        0009e1d9   _ZSt9terminatev
+000c7ac0  00001516 R_ARM_JUMP_SLOT        00000000   pthread_cond_destroy
+000c7ac4  00000d16 R_ARM_JUMP_SLOT        00000000   __aeabi_memcpy8
+000c7ac8  00023516 R_ARM_JUMP_SLOT        0009de6d   __cxa_end_catch
+000c7acc  00014916 R_ARM_JUMP_SLOT        0009dc69   __cxa_allocate_exception
+000c7ad0  0000cf16 R_ARM_JUMP_SLOT        0009dcc5   __cxa_throw
+000c7ad4  00000e16 R_ARM_JUMP_SLOT        00000000   __aeabi_memcpy4
+000c7ad8  00000816 R_ARM_JUMP_SLOT        00000000   __aeabi_memclr4
+000c7adc  00000f16 R_ARM_JUMP_SLOT        00000000   __aeabi_memset
+000c7ae0  00002216 R_ARM_JUMP_SLOT        00000000   __aeabi_memclr
+000c7ae4  00002316 R_ARM_JUMP_SLOT        00000000   __aeabi_memclr8
+000c7ae8  00002416 R_ARM_JUMP_SLOT        00000000   __aeabi_memmove8
+000c7aec  00000916 R_ARM_JUMP_SLOT        00000000   __aeabi_memmove
+000c7af0  0002e816 R_ARM_JUMP_SLOT        0009df5d   __cxa_rethrow
+000c7af4  00002516 R_ARM_JUMP_SLOT        00000000   strcmp
+000c7af8  00029516 R_ARM_JUMP_SLOT        0009ea69   __cxa_pure_virtual
+000c7afc  00002616 R_ARM_JUMP_SLOT        00000000   strlen
+000c7b00  00003016 R_ARM_JUMP_SLOT        00000000   __errno
+000c7b04  00003116 R_ARM_JUMP_SLOT        00000000   read
+000c7b08  00003216 R_ARM_JUMP_SLOT        00000000   write
+000c7b0c  00002816 R_ARM_JUMP_SLOT        00000000   AAsset_close
+000c7b10  00002a16 R_ARM_JUMP_SLOT        00000000   AAsset_read
+000c7b14  00002b16 R_ARM_JUMP_SLOT        00000000   AAsset_seek64
+000c7b18  00002916 R_ARM_JUMP_SLOT        00000000   AAsset_getLength64
+000c7b1c  00016416 R_ARM_JUMP_SLOT        00042505   OodleLZ_GetCompressedStepForRawStep
+000c7b20  00024f16 R_ARM_JUMP_SLOT        00041af1   OodleLZ_Decompress
+000c7b24  0000e416 R_ARM_JUMP_SLOT        0004096f   OodleLZ_ThreadPhased_BlockDecoderMemorySizeNeeded
+000c7b28  00003316 R_ARM_JUMP_SLOT        00000000   realloc
+000c7b2c  00003516 R_ARM_JUMP_SLOT        00000000   puts
+000c7b30  00003616 R_ARM_JUMP_SLOT        00000000   wcscmp
+000c7b34  00004016 R_ARM_JUMP_SLOT        00000000   towupper
+000c7b38  00003f16 R_ARM_JUMP_SLOT        00000000   strstr
+000c7b3c  00002116 R_ARM_JUMP_SLOT        00000000   __aeabi_memmove4
+000c7b40  00005916 R_ARM_JUMP_SLOT        00000000   wcscpy
+000c7b44  00004a16 R_ARM_JUMP_SLOT        00000000   getcwd
+000c7b48  00005316 R_ARM_JUMP_SLOT        00000000   stat
+000c7b4c  00005516 R_ARM_JUMP_SLOT        00000000   time
+000c7b50  00005816 R_ARM_JUMP_SLOT        00000000   utime
+000c7b54  00004d16 R_ARM_JUMP_SLOT        00000000   lstat
+000c7b58  00004516 R_ARM_JUMP_SLOT        00000000   chmod
+000c7b5c  00004916 R_ARM_JUMP_SLOT        00000000   fopen
+000c76f8  00004816 R_ARM_JUMP_SLOT        00000000   fgets
+000c7b64  00004716 R_ARM_JUMP_SLOT        00000000   fclose
+000c7b68  00005716 R_ARM_JUMP_SLOT        00000000   unlink
+000c7b6c  00005416 R_ARM_JUMP_SLOT        00000000   symlink
+000c7b70  00005216 R_ARM_JUMP_SLOT        00000000   rmdir
+000c7b74  00005116 R_ARM_JUMP_SLOT        00000000   rename
+000c7b78  00004f16 R_ARM_JUMP_SLOT        00000000   open
+000c7b7c  00004616 R_ARM_JUMP_SLOT        00000000   close
+000c7b80  00004e16 R_ARM_JUMP_SLOT        00000000   mkdir
+000c7b84  00005016 R_ARM_JUMP_SLOT        00000000   remove
+000c7b88  00004416 R_ARM_JUMP_SLOT        00000000   chdir
+000c7b8c  00004c16 R_ARM_JUMP_SLOT        00000000   getpid
+000c7b90  00004b16 R_ARM_JUMP_SLOT        00000000   getenv
+000c7b94  00005616 R_ARM_JUMP_SLOT        00000000   umask
+000c7b98  00005b16 R_ARM_JUMP_SLOT        00000000   closedir
+000c7b9c  00005c16 R_ARM_JUMP_SLOT        00000000   opendir
+000c7ba0  00005d16 R_ARM_JUMP_SLOT        00000000   readdir
+000c7ba4  00005a16 R_ARM_JUMP_SLOT        00000000   access
+000c7ba8  0002f916 R_ARM_JUMP_SLOT        0009dc93   __cxa_free_exception
+000c7bac  00004316 R_ARM_JUMP_SLOT        00000000   strerror
+000c7bb0  00006016 R_ARM_JUMP_SLOT        00000000   readlink
+000c7bb4  00005f16 R_ARM_JUMP_SLOT        00000000   lseek64
+000c7bb8  00005e16 R_ARM_JUMP_SLOT        00000000   ftruncate64
+000c7bbc  00006816 R_ARM_JUMP_SLOT        00000000   mktime
+000c7bc0  00006616 R_ARM_JUMP_SLOT        00000000   gmtime
+000c7bc4  00006516 R_ARM_JUMP_SLOT        00000000   gettimeofday
+000c7bc8  00006716 R_ARM_JUMP_SLOT        00000000   localtime
+000c7bcc  00006916 R_ARM_JUMP_SLOT        00000000   AAssetManager_fromJava
+000c7bd0  00018c16 R_ARM_JUMP_SLOT        00092f8d   _ZN3oo27oo64toAEx
+000c7bd4  00031916 R_ARM_JUMP_SLOT        00092f65   _ZN3oo213ooLogErrorPreEv
+000c7bd8  00016a16 R_ARM_JUMP_SLOT        00092f79   _ZN3oo214ooLogErrorPostEv
+000c7bdc  0002b116 R_ARM_JUMP_SLOT        000930e1   _ZN3oo215OodleCore_EnterEv
+000c7be0  00009416 R_ARM_JUMP_SLOT        00044379   _ZN3oo224Oodle_Core_Malloc_FailedEi
+000c7be4  00027e16 R_ARM_JUMP_SLOT        00044faf   _ZN3oo212rrMemSetZeroEPvi
+000c7be8  00016f16 R_ARM_JUMP_SLOT        0004487d   _ZN3oo217LZBlockHeader_GetEPNS_13LZBlockHeaderEPKh
+000c7bec  0002e316 R_ARM_JUMP_SLOT        00044d99   _ZN3oo224LZLargeQuantumHeader_GetEPKhS1_PNS_15LZQuantumHeaderEii
+000c7bf0  0002e116 R_ARM_JUMP_SLOT        000470cd   _ZN3oo220LZB_DecodeOneQuantumEPhS0_PKhS2_RKNS_15LZQuantumHeaderES2_iiS2_
+000c7bf4  0001ad16 R_ARM_JUMP_SLOT        00044bad   _ZN3oo219LZQuantumHeader_GetEPKhS1_PNS_15LZQuantumHeaderEii
+000c7bf8  0001b616 R_ARM_JUMP_SLOT        00066fa1   _ZN3oo224Mermaid_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
+000c7bfc  0001c116 R_ARM_JUMP_SLOT        0004c5bd   _ZN3oo223Kraken_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
+000c7c00  0002ee16 R_ARM_JUMP_SLOT        0005509d   _ZN3oo226Leviathan_DecodeOneQuantumEPhS0_PKhiS2_iPviNS_26OodleLZ_Decode_ThreadPhaseE
+000c7c04  00014c16 R_ARM_JUMP_SLOT        00044ae7   _ZN3oo226LZQuantumHeader_ComputeCRCEPKhi
+000c7c08  00025e16 R_ARM_JUMP_SLOT        00044f9b   _ZN3oo213rrMemSetLargeEPvii
+000c7c0c  0002fa16 R_ARM_JUMP_SLOT        000443d5   _ZN3oo214lz_copygenericEPhii
+000c7c10  0001cd16 R_ARM_JUMP_SLOT        000421f1   OodleLZ_GetAllChunksCompressor
+000c7c14  00013216 R_ARM_JUMP_SLOT        0004c175   _ZN3oo218rrDisplayAssertionEPKciS1_S1_
+000c7c18  00025916 R_ARM_JUMP_SLOT        00040d05   OodleLZDecoder_DecodeSome
+000c7c1c  00014616 R_ARM_JUMP_SLOT        00044843   _ZN3oo217LZBlockHeader_PutERKNS_13LZBlockHeaderEPh
+000c7c20  00010516 R_ARM_JUMP_SLOT        0004c355   _ZN3oo210rrNextPow2Ej
+000c7c24  00011a16 R_ARM_JUMP_SLOT        0004c2e1   _ZN3oo213rrIlog2roundfEf
+000c7c28  00016c16 R_ARM_JUMP_SLOT        00042ea5   OodleLZ_FillSeekTable
+000c7c2c  00026a16 R_ARM_JUMP_SLOT        00044f91   _ZN3oo215rrLZH_CRC_BlockEPKhi
+000c7c30  00018116 R_ARM_JUMP_SLOT        00044139   OodleLZ_CompressOptions_Validate
+000c7c34  0000f216 R_ARM_JUMP_SLOT        000514bd   _ZN3oo215Kraken_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
+000c7c38  0002f516 R_ARM_JUMP_SLOT        00051551   _ZN3oo214Hydra_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
+000c7c3c  00029216 R_ARM_JUMP_SLOT        00046c79   _ZN3oo212LZB_CompressEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES1_PKNS_10LRMCascadeE
+000c7c40  00024616 R_ARM_JUMP_SLOT        00078009   _ZN3oo216Mermaid_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
+000c7c44  0002bf16 R_ARM_JUMP_SLOT        000599bd   _ZN3oo218Leviathan_CompressENS_18OodleLZ_CompressorEPKhPhiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsES2_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
+000c7c48  0001eb16 R_ARM_JUMP_SLOT        0004c373   _ZN3oo210rrPrevPow2Ej
+000c7c4c  00025f16 R_ARM_JUMP_SLOT        0004cde1   _ZN3oo224Kraken_Decode_HeaderlessEPhiPKhijiiiPvi
+000c7c50  00015816 R_ARM_JUMP_SLOT        00092369   _ZN3oo216rrSumOfHistogramEPKji
+000c7c54  00020d16 R_ARM_JUMP_SLOT        00097a6d   _ZN3oo226rrHuffman_MemorySizeNeededEii
+000c7c58  00012d16 R_ARM_JUMP_SLOT        00044771   _ZN3oo217rrScopeArenaAllocC2EiPNS_16rrArenaAllocatorEPPv
+000c7c5c  0000b016 R_ARM_JUMP_SLOT        00097aa5   _ZN3oo216rrHuffman_CreateEiiPv
+000c7c60  0002ac16 R_ARM_JUMP_SLOT        000965c1   _ZN3oo223rrHuffman_BuildCodeLensEPNS_9rrHuffmanEPKjjiPNS_16rrArenaAllocatorEi
+000c7c64  0001a016 R_ARM_JUMP_SLOT        000980c9   _ZN3oo222rrHuffman_PackCodeLensEPNS_9rrHuffmanEPNS_11_rrVarBits_E
+000c7c68  00014a16 R_ARM_JUMP_SLOT        000444e9   _ZN3oo233rrHuffman_ComputeTransmissionCostEPKjiPNS_16rrArenaAllocatorE
+000c7c6c  0002cf16 R_ARM_JUMP_SLOT        000933c5   _ZN3oo216rrBigHash64_SIMDEPKvi
+000c7c70  00010116 R_ARM_JUMP_SLOT        0009473f   _ZN3oo229rrPutVariableModPow2SeriesWBAEPhiii
+000c7c74  0000a216 R_ARM_JUMP_SLOT        000947a3   _ZN3oo229rrGetVariableModPow2SeriesWBAEPKhS1_Piii
+000c7c78  00031716 R_ARM_JUMP_SLOT        00045147   _ZN3oo210rrIsMemsetEPKhi
+000c7c7c  00006a16 R_ARM_JUMP_SLOT        00000000   AAssetManager_open
+000c7c80  0000de16 R_ARM_JUMP_SLOT        000915c5   _ZN3oo229LRMSet_CheckWholeMatchQuantumEPKNS_6LRMSetEPKhii
+000c7c84  00027116 R_ARM_JUMP_SLOT        00044fb9   _ZN3oo218rrMemSet32_AlignedEPvji
+000c7c88  00028016 R_ARM_JUMP_SLOT        0004528d   _ZN3oo229OodleLZB_CompressFast_ContextC2EPhbi
+000c7c8c  00007816 R_ARM_JUMP_SLOT        00044f15   _ZN3oo218MemsetQuantum_TestEPKhi
+000c7c90  00031d16 R_ARM_JUMP_SLOT        00044af5   _ZN3oo219LZQuantumHeader_PutEPhPKNS_15LZQuantumHeaderEii
+000c7c94  0000f716 R_ARM_JUMP_SLOT        0004412d   OodleLZ_CompressOptions_GetDefault
+000c7c98  00014716 R_ARM_JUMP_SLOT        00042a81   _ZN3oo233OodleLZ_CompressMemcpy_DecodeTypeEiPKhiPhS1_PKNS_23OodleLZ_CompressOptionsE
+000c7c9c  0002fb16 R_ARM_JUMP_SLOT        00044089   _ZN3oo219GetLZMatchTableBitsEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEiiii
+000c7ca0  00028616 R_ARM_JUMP_SLOT        0008f13d   _ZN3oo213rrlog2_bk_U64Ey
+000c7ca4  00022e16 R_ARM_JUMP_SLOT        0004c4c1   _ZN3oo218newlz_scratchblock6extendEiPNS_16rrArenaAllocatorE
+000c7ca8  0001b316 R_ARM_JUMP_SLOT        0007cfd9   _ZN3oo219newLZ_get_arraylensEPKhS1_Pii
+000c7cac  00028516 R_ARM_JUMP_SLOT        00040945   _ZN3oo233OodleLZ_Compressor_ScratchMemSizeENS_18OodleLZ_CompressorEi
+000c7cb0  00030316 R_ARM_JUMP_SLOT        0008c149   _ZN3oo226newLZ_get_offsets_excessesEPKhS1_S1_S1_ijS1_iPiPjihi
+000c7cb4  00033416 R_ARM_JUMP_SLOT        0007d3b1   _ZN3oo220newLZ_get_array_compEjPPhPKhS3_PiiS0_S0_
+000c7cb8  00009d16 R_ARM_JUMP_SLOT        0009a961   _ZN3oo220speedfit_get_defaultEv
+000c7cbc  0001a816 R_ARM_JUMP_SLOT        0009a6d9   _ZN3oo229kraken_custom_reduced_profileEPNS_12newlz_vtableE
+000c7cc0  0001d016 R_ARM_JUMP_SLOT        0007c65d   _ZN3oo243newlz_guess_should_hash_length_be_over_fourEPKvi
+000c7cc4  00009e16 R_ARM_JUMP_SLOT        0004d2dd   _ZN3oo223newlz_vtable_setup_ctmfINS_8FastCTMFIjEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7cc8  0002eb16 R_ARM_JUMP_SLOT        0004e671   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFIjLi1ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7ccc  00008916 R_ARM_JUMP_SLOT        0004d831   _ZN3oo223newlz_vtable_setup_ctmfINS_8FastCTMFItEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7cd0  00025a16 R_ARM_JUMP_SLOT        0004f4ad   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFIjLi2ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7cd4  0002c716 R_ARM_JUMP_SLOT        000503f9   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFIjLi2ELi8ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7cd8  0000c316 R_ARM_JUMP_SLOT        00052245   _ZN3oo28FastCTMFIjE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7cdc  00013416 R_ARM_JUMP_SLOT        00052355   _ZN3oo28FastCTMFIjE20set_base_and_preloadEPKvS3_i
+000c7ce0  00018816 R_ARM_JUMP_SLOT        00052cb5   _ZN3oo28FastCTMFItE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7ce4  00025016 R_ARM_JUMP_SLOT        00052dc5   _ZN3oo28FastCTMFItE20set_base_and_preloadEPKvS3_i
+000c7ce8  0002e416 R_ARM_JUMP_SLOT        00052fc9   _ZN3oo24CTMFIjLi1ELi0ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7cec  00010a16 R_ARM_JUMP_SLOT        000530dd   _ZN3oo24CTMFIjLi1ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7cf0  00021316 R_ARM_JUMP_SLOT        000532a1   _ZN3oo24CTMFIjLi1ELi0ELi4EE15step_and_insertEPKhi
+000c7cf4  00024c16 R_ARM_JUMP_SLOT        000533e9   _ZN3oo24CTMFIjLi2ELi0ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7cf8  0001ba16 R_ARM_JUMP_SLOT        000534fd   _ZN3oo24CTMFIjLi2ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7cfc  00019416 R_ARM_JUMP_SLOT        00053f79   _ZN3oo24CTMFIjLi2ELi0ELi4EE15step_and_insertEPKhi
+000c7d00  00017e16 R_ARM_JUMP_SLOT        000540c5   _ZN3oo24CTMFIjLi2ELi8ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7d04  0001c516 R_ARM_JUMP_SLOT        000541d9   _ZN3oo24CTMFIjLi2ELi8ELi4EE20set_base_and_preloadEPKvS3_i
+000c7d08  0001f316 R_ARM_JUMP_SLOT        00054ef1   _ZN3oo24CTMFIjLi2ELi8ELi4EE15step_and_insertEPKhi
+000c7d0c  00011b16 R_ARM_JUMP_SLOT        00089dc5   _ZN3oo212newlz_vtableC1Ev
+000c7d10  0002ff16 R_ARM_JUMP_SLOT        0004d0a9   _ZN3oo217Kraken_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
+000c7d14  0000ab16 R_ARM_JUMP_SLOT        00089eb1   _ZN3oo221newlz_compress_vtableEPNS_12newlz_vtableEPKhPhiS3_PKNS_10LRMCascadeEPNS_16rrArenaAllocatorE
+000c7d18  00011616 R_ARM_JUMP_SLOT        00089e1d   _ZN3oo219newlz_enc_mem_boundEPNS_12newlz_vtableEi
+000c7d1c  00010b16 R_ARM_JUMP_SLOT        00089de5   _ZN3oo212newlz_vtableD1Ev
+000c7d20  0000fa16 R_ARM_JUMP_SLOT        0006cd61   _ZN3oo218Mermaid_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
+000c7d24  0002a916 R_ARM_JUMP_SLOT        00055af9   _ZN3oo220Leviathan_FillVTableEPNS_12newlz_vtableENS_18OodleLZ_CompressorEiNS_24OodleLZ_CompressionLevelEPKNS_23OodleLZ_CompressOptionsEPKhS8_PNS_16rrArenaAllocatorE
+000c7d28  00031c16 R_ARM_JUMP_SLOT        0007cd8d   _ZN3oo228newLZ_put_array_uncompressedEPhS0_PKhi
+000c7d2c  00007016 R_ARM_JUMP_SLOT        0008c6e1   _ZN3oo231newLZ_put_excesses_u32_separateEPhS0_PKji
+000c7d30  00009c16 R_ARM_JUMP_SLOT        00091de5   _ZN3oo217CountHistoArrayU8EPKhiPjib
+000c7d34  0000eb16 R_ARM_JUMP_SLOT        0007c445   _ZN3oo233newlz_array_estimate_complen_bitsEPKjij
+000c7d38  00023b16 R_ARM_JUMP_SLOT        0007c801   _ZN3oo221newLZ_put_array_histoEPhS0_PKhiPKjjfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEi
+000c7d3c  00028c16 R_ARM_JUMP_SLOT        0007ce09   _ZN3oo215newLZ_put_arrayEPhS0_PKhijfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEiPj
+000c7d40  00009b16 R_ARM_JUMP_SLOT        0008e221   _ZN3oo233newLZ_put_offset_44_or_alt_arraysEPhS0_S0_PjijfPKNS_13OodleSpeedFitEPffNS_16ENewLZ_MinOffsetEiPiPNS_16rrArenaAllocatorENS_24OodleLZ_CompressionLevelES1_S1_
+000c7d44  0000ae16 R_ARM_JUMP_SLOT        0008ccd9   _ZN3oo226newLZ_put_offsets_excessesEPhS0_PKhPKjiiS4_iii
+000c7d48  00020016 R_ARM_JUMP_SLOT        00082b1d   _ZN3oo220newLZ_get_multiarrayEPKhS1_PhS2_PS2_PiiS4_bS2_S2_
+000c7d4c  00009616 R_ARM_JUMP_SLOT        00055c55   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFIjLi0ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7d50  00009216 R_ARM_JUMP_SLOT        00060175   _ZN3oo24CTMFIjLi0ELi0ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7d54  00031f16 R_ARM_JUMP_SLOT        00060289   _ZN3oo24CTMFIjLi0ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7d58  00029016 R_ARM_JUMP_SLOT        00060579   _ZN3oo24CTMFIjLi0ELi0ELi4EE15step_and_insertEPKhi
+000c7d5c  00019c16 R_ARM_JUMP_SLOT        000837bd   _ZN3oo229newLZ_put_array_split2_hintedEPhS0_PKhijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEiPji
+000c7d60  00010816 R_ARM_JUMP_SLOT        00085ac1   _ZN3oo228newLZ_put_multiarray_indexedEPhS0_PKPKhPKiijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEi
+000c7d64  0000b516 R_ARM_JUMP_SLOT        0007bca5   _ZN3oo219simd_interleave_8x2EPtiPKhS2_
+000c7d68  0000a316 R_ARM_JUMP_SLOT        0006491d   _ZN3oo223newLZF_decode_parse_rawEPhiS0_S0_PKhPNS_19newLZF_chunk_arraysEPi
+000c7d6c  00017c16 R_ARM_JUMP_SLOT        00066485   _ZN3oo229newLZF_decode_parse_raw_firstEPhiS0_S0_PKhPNS_19newLZF_chunk_arraysEPi
+000c7d70  0001cb16 R_ARM_JUMP_SLOT        000638a9   _ZN3oo223newLZF_decode_parse_subEPhiS0_S0_PKhPNS_19newLZF_chunk_arraysEPi
+000c7d74  00030816 R_ARM_JUMP_SLOT        0006584d   _ZN3oo229newLZF_decode_parse_sub_firstEPhiS0_S0_PKhPNS_19newLZF_chunk_arraysEPi
+000c7d78  00031816 R_ARM_JUMP_SLOT        0007c285   _ZN3oo217histo_to_codecostEPKjPiiii
+000c7d7c  00012116 R_ARM_JUMP_SLOT        00072a01   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFItLi1ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7d80  0001d116 R_ARM_JUMP_SLOT        00074de5   _ZN3oo223newlz_vtable_setup_ctmfINS_5CTMF2ItLi4ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7d84  00026416 R_ARM_JUMP_SLOT        000761f1   _ZN3oo223newlz_vtable_setup_ctmfINS_5CTMF2IjLi4ELi8ELi8EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7d88  00019116 R_ARM_JUMP_SLOT        0006d105   _ZN3oo223newlz_vtable_setup_ctmfINS_4CTMFItLi0ELi0ELi4EEEEEvPNS_12newlz_vtableEPKhS6_iPNS_16rrArenaAllocatorEi
+000c7d8c  00011c16 R_ARM_JUMP_SLOT        00079995   _ZN3oo24CTMFItLi0ELi0ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7d90  00017516 R_ARM_JUMP_SLOT        00079aa9   _ZN3oo24CTMFItLi0ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7d94  0000d316 R_ARM_JUMP_SLOT        00079c61   _ZN3oo24CTMFItLi0ELi0ELi4EE15step_and_insertEPKhi
+000c7d98  00009f16 R_ARM_JUMP_SLOT        00079d8d   _ZN3oo24CTMFItLi1ELi0ELi4EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7d9c  00025316 R_ARM_JUMP_SLOT        00079ea1   _ZN3oo24CTMFItLi1ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7da0  00033616 R_ARM_JUMP_SLOT        0007a05d   _ZN3oo24CTMFItLi1ELi0ELi4EE15step_and_insertEPKhi
+000c7da4  0001fa16 R_ARM_JUMP_SLOT        0007a249   _ZN3oo25CTMF2ItLi4ELi0ELi4EE20set_base_and_preloadEPKvS3_i
+000c7da8  00013516 R_ARM_JUMP_SLOT        0007a4d1   _ZN3oo25CTMF2IjLi4ELi8ELi8EE8allocateEiiiPNS_16rrArenaAllocatorEi
+000c7dac  0001db16 R_ARM_JUMP_SLOT        0007a731   _ZN3oo25CTMF2IjLi4ELi8ELi8EE20set_base_and_preloadEPKvS3_i
+000c7db0  00007316 R_ARM_JUMP_SLOT        0007985d   _ZN3oo217rrScopeArenaAlloc5AllocEiPNS_16rrArenaAllocatorE
+000c7db4  0001bd16 R_ARM_JUMP_SLOT        0007bda1   _ZN3oo221simd_find_max_U32_256EPKj
+000c7db8  00010d16 R_ARM_JUMP_SLOT        0007cc31   _ZN3oo222newLZ_put_array_memsetEPhS0_PKhijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorE
+000c7dbc  0001dd16 R_ARM_JUMP_SLOT        00080d95   _ZN3oo219newLZ_put_array_rleEPhS0_PKhifPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEji
+000c7dc0  0001d316 R_ARM_JUMP_SLOT        0007d585   _ZN3oo220newLZ_put_array_huffEPhS0_PKhiPKjfPKNS_13OodleSpeedFitEPffPjjPNS_16rrArenaAllocatorEi
+000c7dc4  0001a116 R_ARM_JUMP_SLOT        0007f251   _ZN3oo220newLZ_put_array_tansEPhS0_PKhiPKjfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorE
+000c7dc8  00032b16 R_ARM_JUMP_SLOT        00085be5   _ZN3oo225newLZ_put_array_sub_splitEPhS0_PKhiPKjPNS_16rrArenaAllocatorEijfPKNS_13OodleSpeedFitEfPf
+000c7dcc  00010216 R_ARM_JUMP_SLOT        000836d5   _ZN3oo221newLZ_get_array_splitEPKhiPhiS2_S2_
+000c7dd0  0000b716 R_ARM_JUMP_SLOT        00080181   _ZN3oo220newlz_get_array_tansEPKhiPhiS2_S2_
+000c7dd4  0001d516 R_ARM_JUMP_SLOT        000813f5   _ZN3oo219newLZ_get_array_rleEPKhiPhiS2_S2_
+000c7dd8  00018716 R_ARM_JUMP_SLOT        0007e0c1   _ZN3oo220newlz_get_array_huffEPKhiPhib
+000c7ddc  0002e916 R_ARM_JUMP_SLOT        0009236d   _ZN3oo221CodeLenOfHistogram256EPKjiPKhi
+000c7de0  00012216 R_ARM_JUMP_SLOT        00095e51   _ZN3oo219EntropyOfCountsRiceEPiii
+000c7de4  00019216 R_ARM_JUMP_SLOT        000824c1   _ZN3oo241newLZ_encode_alphabet_shape_runlens_splitEPhS0_S0_iPKii
+000c7de8  0002a216 R_ARM_JUMP_SLOT        000826e1   _ZN3oo234newLZ_encode_alphabet_shape_num_EGEPNS_11_rrVarBits_Eii
+000c7dec  0001e416 R_ARM_JUMP_SLOT        00082131   _ZN3oo226newLZ_encode_rice_U8_splitEPhS0_PKhii
+000c7df0  00014216 R_ARM_JUMP_SLOT        00081e79   _ZN3oo224newLZ_encode_unary_blockEPNS_11_rrVarBits_EPKhi
+000c7df4  00026616 R_ARM_JUMP_SLOT        00081be5   _ZN3oo229newLZ_encode_uniform_U8_blockEPNS_11_rrVarBits_EPKhii
+000c7df8  00018b16 R_ARM_JUMP_SLOT        00081d21   _ZN3oo230newLZ_encode_variable_U8_blockEPNS_11_rrVarBits_EPKhS3_i
+000c7dfc  00012b16 R_ARM_JUMP_SLOT        000976dd   _ZN3oo226rrHuffman_BuildEncodeTableEPNS_9rrHuffmanE
+000c7e00  0000d716 R_ARM_JUMP_SLOT        00082059   _ZN3oo224newLZ_decode_unary_blockEPhiPNS_14BlockBitReaderE
+000c7e04  0002c316 R_ARM_JUMP_SLOT        00082271   _ZN3oo233newLZ_decode_rice_U8_bottom_blockEPhiiPNS_14BlockBitReaderE
+000c7e08  00008016 R_ARM_JUMP_SLOT        00082975   _ZN3oo235newLZ_decode_alphabet_shape_runlensEPtjjPKhPNS_11_rrVarBits_E
+000c7e0c  0002a316 R_ARM_JUMP_SLOT        00095095   _ZN3oo219normalize_counts_v6EPjiPKjii
+000c7e10  0000d816 R_ARM_JUMP_SLOT        000887cd   _ZN3oo221newlz_tans_PackCountsEPNS_11_rrVarBits_EiPKjii
+000c7e14  00007116 R_ARM_JUMP_SLOT        000873e9   _ZN3oo223newlz_tans_Encoder_SizeEi
+000c7e18  00011816 R_ARM_JUMP_SLOT        00087407   _ZN3oo223newlz_tans_Encoder_InitEPvii
+000c7e1c  0002c416 R_ARM_JUMP_SLOT        00087461   _ZN3oo223newlz_tans_Encoder_FillEPNS_18newlz_tans_EncoderEPKji
+000c7e20  00033516 R_ARM_JUMP_SLOT        00089595   _ZN3oo223newlz_tans_UnPackCountsEPNS_11_rrVarBits_EiPNS_25newlz_tans_UnpackedCountsE
+000c7e24  0002aa16 R_ARM_JUMP_SLOT        000873f9   _ZN3oo223newlz_tans_Decoder_SizeEi
+000c7e28  0000c416 R_ARM_JUMP_SLOT        00087437   _ZN3oo223newlz_tans_Decoder_InitEPvii
+000c7e2c  0001a316 R_ARM_JUMP_SLOT        00087889   _ZN3oo223newlz_tans_Decoder_FillEPNS_18newlz_tans_DecoderEPKNS_25newlz_tans_UnpackedCountsE
+000c7e30  00025716 R_ARM_JUMP_SLOT        0007cf01   _ZN3oo223newLZ_reput_array_smallEPhiPf
+000c7e34  00010916 R_ARM_JUMP_SLOT        000827ad   _ZN3oo242newLZ_decode_alphabet_shape_run_pairs_neonEPtPNS_14BlockBitReaderEPKhj
+000c7e38  0002f416 R_ARM_JUMP_SLOT        0007d20d   _ZN3oo229newLZ_put_array_small_allowedEPhS0_PKhijfPKNS_13OodleSpeedFitEPffPNS_16rrArenaAllocatorEiPj
+000c7e3c  00024916 R_ARM_JUMP_SLOT        00092171   _ZN3oo224CountHistoArrayU8_SimpleEPKhiPjib
+000c7e40  00010716 R_ARM_JUMP_SLOT        000924b5   _ZN3oo229entropysets_histo_to_codelensERKNS_8Histo256EiPNS_27entropyset_codelens_U16_256E
+000c7e44  0001e116 R_ARM_JUMP_SLOT        00092415   _ZN3oo224entropysets_self_codelenERKNS_8Histo256Ei
+000c7e48  0000bb16 R_ARM_JUMP_SLOT        00092501   _ZN3oo225entropysets_cross_codelenERKNS_8Histo256EjRKNS_27entropyset_codelens_U16_256E
+000c7e4c  0001df16 R_ARM_JUMP_SLOT        0009240b   _ZN3oo29histo_addEPNS_8Histo256ERKS0_S3_
+000c7e50  00008d16 R_ARM_JUMP_SLOT        000927f1   _ZN3oo241entropysets_order0_codelen_bits_cpudetectEv
+000c7e54  0002fc16 R_ARM_JUMP_SLOT        000927fd   _ZN3oo217merge_entropysetsERNS_8vector_aINS_10entropysetEEEffiPFjRKNS_8Histo256EiEPNS_16rrArenaAllocatorE
+000c7e58  00031116 R_ARM_JUMP_SLOT        0007b9a1   _ZN3oo235newlz_multiarrays_trellis_core_neonEPyPhPKhS3_S3_PKtS5_iiii
+000c7e5c  00013016 R_ARM_JUMP_SLOT        00092ef5   _ZN3oo225remove_unused_entropysetsERNS_8vector_aINS_10entropysetEEE
+000c7e60  00032916 R_ARM_JUMP_SLOT        00092ea1   _ZN3oo236merge_entropysets_for_entropy_arraysERNS_8vector_aINS_10entropysetEEEfPKNS_13OodleSpeedFitEiPNS_16rrArenaAllocatorE
+000c7e64  00019d16 R_ARM_JUMP_SLOT        00087081   _ZN3oo211vector_baseIhNS_16vector_storage_aIhEEE6insertEjPKhS5_
+000c7e68  00033116 R_ARM_JUMP_SLOT        00083961   _ZN3oo232newLZ_put_multiarray_indexed_subEPhS0_PKPKhPKiijfPKNS_13OodleSpeedFitEPfPNS_16rrArenaAllocatorEi
+000c7e6c  0002ab16 R_ARM_JUMP_SLOT        00092381   _ZN3oo211histo_slideEPKhiRNS_8Histo256ES3_
+000c7e70  0000fe16 R_ARM_JUMP_SLOT        0009b53b   _ZN3oo216histo_estimate_JERKNS_8Histo256EifPKNS_13OodleSpeedFitE
+000c7e74  00031316 R_ARM_JUMP_SLOT        0009240f   _ZN3oo29histo_subEPNS_8Histo256ERKS0_S3_
+000c7e78  00026f16 R_ARM_JUMP_SLOT        00092609   _ZN3oo225entropysets_codelen_deltaEPKhiRKNS_8Histo256EiS4_i
+000c7e7c  00021c16 R_ARM_JUMP_SLOT        00095ff1   _ZN3oo224EntropyOfCountsExpGolombEPKjii
+000c7e80  00032516 R_ARM_JUMP_SLOT        00042a4d   OodleLZ_GetCompressedBufferSizeNeeded
+000c7e84  0000bc16 R_ARM_JUMP_SLOT        00044d09   _ZN3oo224LZLargeQuantumHeader_PutEPhPKNS_15LZQuantumHeaderEii
+000c7e88  0002c516 R_ARM_JUMP_SLOT        0008a471   _ZN3oo221newlz_encoder_scratchD2Ev
+000c7e8c  00028e16 R_ARM_JUMP_SLOT        0008a989   _ZN3oo228newLZ_offset44_decode_finishEPNS_17KrakenOffsetStateE
+000c7e90  00011d16 R_ARM_JUMP_SLOT        0008ac1d   _ZN3oo227newLZ_offset44_decode64_tabEPNS_17KrakenOffsetStateE
+000c7e94  00030616 R_ARM_JUMP_SLOT        0008b3f1   _ZN3oo229newLZ_offsetalt_decode_finishEPNS_17KrakenOffsetStateE
+000c7e98  00026316 R_ARM_JUMP_SLOT        0008b5f1   _ZN3oo228newLZ_offsetalt_decode64_tabEPNS_17KrakenOffsetStateE
+000c7e9c  0000e816 R_ARM_JUMP_SLOT        0008ba41   _ZN3oo227newLZ_offsetalt_decode_neonEPNS_17KrakenOffsetStateE
+000c7ea0  00017616 R_ARM_JUMP_SLOT        0008b0d1   _ZN3oo226newLZ_offset44_decode_neonEPNS_17KrakenOffsetStateE
+000c7ea4  00018316 R_ARM_JUMP_SLOT        0007bb95   _ZN3oo219simd_mul_s32_sub_u8EPiiiPKh
+000c7ea8  0000cc16 R_ARM_JUMP_SLOT        0008bcf1   _ZN3oo218newLZ_get_excessesEPNS_11_rrVarBits_ES1_PjS2_i
+000c7eac  0001e316 R_ARM_JUMP_SLOT        000917e5   _ZN3oo211vector_baseINS_8LRMEntryENS_14vector_storageIS1_EEE8makefit1Ej
+000c7eb0  00015516 R_ARM_JUMP_SLOT        000916c9   _ZN3oo211vector_flexINS_8LRMEntryENS_14vector_storageIS1_EEE7tightenEv
+000c7eb4  00028a16 R_ARM_JUMP_SLOT        000918e1   _ZN3oo211vector_flexIiNS_14vector_storageIiEEE6resizeEj
+000c7eb8  0002d616 R_ARM_JUMP_SLOT        0008f381   _ZN3oo28LRM_FillEPNS_3LRMEPKhiiii
+000c7ebc  0002d316 R_ARM_JUMP_SLOT        0009011d   _ZN3oo213LRM_FillMergeEPNS_3LRMEPKS0_S3_i
+000c7ec0  0000cb16 R_ARM_JUMP_SLOT        0008fe89   _ZN3oo213LRM_FindMatchEPKNS_3LRMEjPKhS4_Pii
+000c7ec4  00014016 R_ARM_JUMP_SLOT        00091a09   _ZN3oo211vector_flexIPNS_3LRMENS_14vector_storageIS2_EEE6resizeEjRKS2_
+000c7ec8  00016116 R_ARM_JUMP_SLOT        00090c49   _ZN3oo211OodleDeleteINS_10LRMCascadeEEEvPT_
+000c7ecc  00014b16 R_ARM_JUMP_SLOT        00091c01   _ZN3oo211vector_flexIPNS_3LRMENS_14vector_storageIS2_EEE9push_backERKS2_
+000c7ed0  00008b16 R_ARM_JUMP_SLOT        00090fcd   _ZN3oo215LRMScanner_InitEPNS_10LRMScannerEPKNS_6LRMSetEPKhS6_i
+000c7ed4  00015e16 R_ARM_JUMP_SLOT        0009127d   _ZN3oo223LRMScannerWindowed_InitEPNS_18LRMScannerWindowedEPKNS_6LRMSetEPKhS6_i
+000c7ed8  0002de16 R_ARM_JUMP_SLOT        000913fd   _ZN3oo235LRMScannerWindowed_FindMatchAndRollEPNS_18LRMScannerWindowedEPKhS3_Pi
+000c7edc  00012a16 R_ARM_JUMP_SLOT        0007a8e5   _ZN3oo223simd_horizontal_sum_s32EPKii
+000c7ee0  0002f316 R_ARM_JUMP_SLOT        0007b88b   _ZN3oo226simd_dotproduct_s32_s8_256EPKibPKai
+000c7ee4  00016216 R_ARM_JUMP_SLOT        0007a971   _ZN3oo216simd_add_u32_256EPjPKjS2_
+000c7ee8  00021016 R_ARM_JUMP_SLOT        0007b069   _ZN3oo216simd_sub_u32_256EPjPKjS2_
+000c7eec  0001dc16 R_ARM_JUMP_SLOT        0007b795   _ZN3oo227simd_dotproduct_s32_s16_256EPKibPKs
+000c7ef0  00003416 R_ARM_JUMP_SLOT        00000000   memcmp
+000c7ef4  00009516 R_ARM_JUMP_SLOT        0009da35   _ZN3oo211rrvsnprintfEPciPKcSt9__va_list
+000c7ef8  00002c16 R_ARM_JUMP_SLOT        00000000   memalign
+000c7efc  00002e16 R_ARM_JUMP_SLOT        00000000   fputs
+000c7f00  00026516 R_ARM_JUMP_SLOT        00093101   OodleCore_Plugin_MallocAligned_Default
+000c7f04  00013316 R_ARM_JUMP_SLOT        0009310b   OodleCore_Plugin_Free_Default
+000c7f08  0000e316 R_ARM_JUMP_SLOT        00093111   OodleCore_Plugin_Printf_Default
+000c7f0c  0002e516 R_ARM_JUMP_SLOT        0009317d   OodleCore_Plugin_DisplayAssertion_Default
+000c7f10  00022516 R_ARM_JUMP_SLOT        000931a9   OodleCore_Plugin_RunJob_Default
+000c7f14  00024816 R_ARM_JUMP_SLOT        000931b9   OodleCore_Plugin_WaitJob_Default
+000c7f18  0001ee16 R_ARM_JUMP_SLOT        00099979   _ZN3oo215rrsprintfcommasEPcy
+000c7f1c  00017416 R_ARM_JUMP_SLOT        0004c211   _ZN3oo210rrlog2_F64Ed
+000c7f20  0002d016 R_ARM_JUMP_SLOT        000961df   _ZN3oo238rrHuffman_BuildCodeLens_Moffat_InPlaceEPNS_9rrHuffmanEiPNS_22rrHuffman_CharAndCountE
+000c7f24  00018516 R_ARM_JUMP_SLOT        00099d51   _ZN3oo214rrPrintfBinaryEji
+000c7f28  00002d16 R_ARM_JUMP_SLOT        00000000   fprintf
+000c7f2c  00026b16 R_ARM_JUMP_SLOT        000922dd   _ZN3oo220rrEntropyOfHistogramEPKji
+000c7f30  00002716 R_ARM_JUMP_SLOT        00000000   sqrt
+000c7f34  0000cd16 R_ARM_JUMP_SLOT        00097d05   _ZN3oo226rrHuffman_BuildDecodeTableEPNS_9rrHuffmanE
+000c7f38  00027316 R_ARM_JUMP_SLOT        0009d9e1   _ZN3oo29rrsprintfEPcPKcz
+000c7f3c  0000af16 R_ARM_JUMP_SLOT        0009b5a1   _ZN3oo212rrvsprintfcbEPFPcS0_PviES1_S0_PKcSt9__va_list
+000c7f40  00006b16 R_ARM_JUMP_SLOT        00000000   __aeabi_memset4
+000c7f44  00006c16 R_ARM_JUMP_SLOT        00000000   __android_log_print
+000c7f48  0000ce16 R_ARM_JUMP_SLOT        0009e0f9   __cxa_get_globals
+000c7f4c  00012316 R_ARM_JUMP_SLOT        0009e1c5   _ZSt14get_unexpectedv
+000c7f50  00030916 R_ARM_JUMP_SLOT        0009e245   _ZSt13get_terminatev
+000c7f54  00027516 R_ARM_JUMP_SLOT        0009dee5   __cxa_decrement_exception_refcount
+000c7f58  00008416 R_ARM_JUMP_SLOT        0009e141   __cxa_get_globals_fast
+000c7f5c  00015616 R_ARM_JUMP_SLOT        0009dca3   __cxa_allocate_dependent_exception
+000c7f60  0001c816 R_ARM_JUMP_SLOT        0009e0e1   __cxa_uncaught_exceptions
+000c7f64  00006116 R_ARM_JUMP_SLOT        00000000   abort
+000c7f68  00001d16 R_ARM_JUMP_SLOT        00000000   pthread_setspecific
+000c7f6c  00001c16 R_ARM_JUMP_SLOT        00000000   pthread_once
+000c7f70  00001e16 R_ARM_JUMP_SLOT        00000000   pthread_getspecific
+000c7f74  00018e16 R_ARM_JUMP_SLOT        0009dc41   _ZN10__cxxabiv121__isOurExceptionClassEPK21_Unwind_Control_Block
+000c7f78  00015c16 R_ARM_JUMP_SLOT        0009dd51   __cxa_begin_cleanup
+000c7f7c  0002b216 R_ARM_JUMP_SLOT        0009dc3b   _ZN10__cxxabiv119__getExceptionClassEPK21_Unwind_Control_Block
+000c7f80  0000dd16 R_ARM_JUMP_SLOT        0009f957   _ZNSt13bad_exceptionD1Ev
+000c7f84  00001f16 R_ARM_JUMP_SLOT        00000000   pthread_key_create
+000c7f88  00032316 R_ARM_JUMP_SLOT        0009f9b9   _ZNSt9type_infoD2Ev
+000c7f8c  0002af16 R_ARM_JUMP_SLOT        0009f351   __dynamic_cast
+000c7f90  0002b416 R_ARM_JUMP_SLOT        0009f957   _ZNSt9exceptionD2Ev
+000c7f94  0001c416 R_ARM_JUMP_SLOT        0009f989   _ZNSt9bad_allocD0Ev
+000c7f98  00013116 R_ARM_JUMP_SLOT        0009f98d   _ZNKSt9bad_alloc4whatEv
+000c7f9c  0002ba16 R_ARM_JUMP_SLOT        0009f9a9   _ZNSt20bad_array_new_lengthD0Ev
+000c7fa0  0000c716 R_ARM_JUMP_SLOT        0009f9ad   _ZNKSt20bad_array_new_length4whatEv
+000c7fa4  00022916 R_ARM_JUMP_SLOT        0009f959   _ZNSt9exceptionD0Ev
+000c7fa8  00022116 R_ARM_JUMP_SLOT        0009f95d   _ZNKSt9exception4whatEv
+000c7fac  0000a116 R_ARM_JUMP_SLOT        0009f969   _ZNSt13bad_exceptionD0Ev
+000c7fb0  00026116 R_ARM_JUMP_SLOT        0009f96d   _ZNKSt13bad_exception4whatEv
+000c7fb4  00032e16 R_ARM_JUMP_SLOT        0009f9d1   _ZNSt8bad_castD2Ev
+000c7fb8  0002b016 R_ARM_JUMP_SLOT        0009f9d5   _ZNSt8bad_castD0Ev
+000c7fbc  00031a16 R_ARM_JUMP_SLOT        0009f9e5   _ZNKSt8bad_cast4whatEv
+000c7fc0  00014516 R_ARM_JUMP_SLOT        0009fa01   _ZNSt10bad_typeidD2Ev
+000c7fc4  0000d416 R_ARM_JUMP_SLOT        0009fa05   _ZNSt10bad_typeidD0Ev
+000c7fc8  00029116 R_ARM_JUMP_SLOT        0009fa15   _ZNKSt10bad_typeid4whatEv
+000c7fcc  0002a716 R_ARM_JUMP_SLOT        0009f9bb   _ZNSt9type_infoD0Ev
+000c7fd0  00002016 R_ARM_JUMP_SLOT        00000000   calloc
+000c7fd4  00003916 R_ARM_JUMP_SLOT        00000000   vfprintf
+000c7fd8  00003a16 R_ARM_JUMP_SLOT        00000000   fputc
+000c7fdc  00003b16 R_ARM_JUMP_SLOT        00000000   vasprintf
+000c7fe0  00018a16 R_ARM_JUMP_SLOT        0009fbd9   __cxa_demangle
+000c7fe4  00003c16 R_ARM_JUMP_SLOT        00000000   __assert2
+000c7fe8  00003716 R_ARM_JUMP_SLOT        00000000   islower
+000c7fec  00003816 R_ARM_JUMP_SLOT        00000000   isxdigit
+000c7ff0  00004216 R_ARM_JUMP_SLOT        00000000   snprintf
+000c7ff4  00003e16 R_ARM_JUMP_SLOT        00000000   fflush
+000c7ff8  00003d16 R_ARM_JUMP_SLOT        00000000   dladdr
+000c7ffc  00006d16 R_ARM_JUMP_SLOT        00000000   __gnu_Unwind_Find_exidx
+000cec9c  00034016 R_ARM_JUMP_SLOT        00000000   __cxa_finalize
+000ceca0  00034116 R_ARM_JUMP_SLOT        00000000   __cxa_atexit
+000ceca4  00034216 R_ARM_JUMP_SLOT        00000000   memcmp
+000ceca8  00034316 R_ARM_JUMP_SLOT        00000000   __stack_chk_fail
+000cecac  00034716 R_ARM_JUMP_SLOT        00000000   __errno
+000cecb0  00034816 R_ARM_JUMP_SLOT        00000000   __vsnprintf_chk
+000cecb4  00034a16 R_ARM_JUMP_SLOT        00000000   getpagesize
+000cecb8  00034b16 R_ARM_JUMP_SLOT        00000000   mprotect
+000cecbc  00034c16 R_ARM_JUMP_SLOT        00000000   strlen
+000cecc0  00034d16 R_ARM_JUMP_SLOT        00000000   strncmp
 
 
-Disassembly of section .text:
+===== dynamic | exit=0 =====
 
-0004424c <OodleKraken_Decode_Headerless>:
-   4424c:	0742      	lsls	r2, r0, #29
-   4424e:	1db1      	adds	r1, r6, #6
-   44250:	5b9f      	ldrh	r7, [r3, r6]
-   44252:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   44254:	0235      	lsls	r5, r6, #8
-   44256:	f4bc f4b6 	bl	ff900bc6 <_end+0xff83659e>
-   4425a:	4704      	bxns	r0
-   4425c:	8db2      	ldrh	r2, [r6, #44]	@ 0x2c
-   4425e:	f482 0d1a 	eor.w	sp, r2, #10092544	@ 0x9a0000
-   44262:	46fd      	mov	sp, pc
-   44264:	82b2      	strh	r2, [r6, #20]
-   44266:	9cb3      	ldr	r4, [sp, #716]	@ 0x2cc
-   44268:	0d0a      	lsrs	r2, r1, #20
-   4426a:	46fd      	mov	sp, pc
-   4426c:	82b2      	strh	r2, [r6, #20]
-   4426e:	f42a 59b2 	bic.w	r9, sl, #5696	@ 0x1640
-   44272:	b2f2      	uxtb	r2, r6
-   44274:	40ff      	lsrs	r7, r7
-   44276:	b392      	cbz	r2, 442de <OodleKraken_Decode_Headerless+0x92>
-   44278:	f423 aaf7 	beq.w	2786a <__gnu_Unwind_Find_exidx@plt+0x14052>
-   4427c:	457c      	cmp	r4, pc
-   4427e:	5e2e      	ldrsh	r6, [r5, r0]
-   44280:	db0a      	blt.n	44298 <OodleKraken_Decode_Headerless+0x4c>
-   44282:	0372      	lsls	r2, r6, #13
-   44284:	db4b      	blt.n	4431e <OodleKraken_Decode_Headerless+0xd2>
-   44286:	f03f 6fa7 	bics.w	pc, pc, #87556096	@ 0x5380000
-   4428a:	457c      	cmp	r4, pc
-   4428c:	5e38      	ldrsh	r0, [r7, r0]
-   4428e:	fa85 f6ca 			@ <UNDEFINED> instruction: 0xfa85f6ca
-   44292:	dab2      	bge.n	441fa <OodleLZ_CompressOptions_Validate+0xc2>
-   44294:	dab4      	bge.n	44200 <OodleLZ_CompressOptions_Validate+0xc8>
-   44296:	038c      	lsls	r4, r1, #14
-   44298:	fb87 92b2 			@ <UNDEFINED> instruction: 0xfb8792b2
-   4429c:	f987 44f2 	vst1.16			@ <UNDEFINED> instruction: 0xf98744f2
-   442a0:	d0cb      	beq.n	4423a <OodleLZ_CompressOptions_Validate+0x102>
-   442a2:	f6cb f6c9 	bl	ffb10038 <_end+0xffa45a10>
-   442a6:	f502 457c 	add.w	r5, r2, #64512	@ 0xfc00
-   442aa:	5e32      	ldrsh	r2, [r6, r0]
-   442ac:	92b2      	str	r2, [sp, #712]	@ 0x2c8
-   442ae:	02b5      	lsls	r5, r6, #10
-   442b0:	5a0f      	ldrh	r7, [r1, r0]
-   442b2:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   442b4:	0f42      	lsrs	r2, r0, #29
-   442b6:	5b65      	ldrh	r5, [r4, r5]
-   442b8:	93b6      	str	r3, [sp, #728]	@ 0x2d8
-   442ba:	9ab2      	ldr	r2, [sp, #712]	@ 0x2c8
-   442bc:	5b65      	ldrh	r5, [r4, r5]
-   442be:	01b0      	lsls	r0, r6, #6
-   442c0:	62bd      	str	r5, [r7, #40]	@ 0x28
-   442c2:	5b7f      	ldrh	r7, [r7, r5]
-   442c4:	01b2      	lsls	r2, r6, #6
-   442c6:	f4f1 5b7f 			@ <UNDEFINED> instruction: 0xf4f15b7f
-   442ca:	93b0      	str	r3, [sp, #704]	@ 0x2c0
-   442cc:	f483 5b7f 	eor.w	fp, r3, #16320	@ 0x3fc0
-   442d0:	b7b6      			@ <UNDEFINED> instruction: 0xb7b6
-   442d2:	f492 f4f8 	bl	ff8d6cc6 <_end+0xff80c69e>
-   442d6:	457c      	cmp	r4, pc
-   442d8:	5faa      	ldrsh	r2, [r5, r6]
-   442da:	02b5      	lsls	r5, r6, #10
-   442dc:	5a0f      	ldrh	r7, [r1, r0]
-   442de:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   442e0:	0f42      	lsrs	r2, r0, #29
-   442e2:	faaf 93ba 			@ <UNDEFINED> instruction: 0xfaaf93ba
-   442e6:	f6ca dab2 	bl	ff70e84e <_end+0xff644226>
-   442ea:	dab0      	bge.n	4424e <OodleKraken_Decode_Headerless+0x2>
-   442ec:	f49a f522 	bl	ff8ded34 <_end+0xff81470c>
-   442f0:	f430 4308 	bics.w	r3, r0, #34816	@ 0x8800
-   442f4:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   442f6:	62a9      	str	r1, [r5, #40]	@ 0x28
-   442f8:	da4a      	bge.n	44390 <oo2::Oodle_Core_Malloc_Failed(int)+0x18>
-   442fa:	f483 22b3 	eor.w	r2, r3, #366592	@ 0x59800
-   442fe:	f4f8 db8a 	bl	ff53ca16 <_end+0xff4723ee>
-   44302:	f4f1 22b0 			@ <UNDEFINED> instruction: 0xf4f122b0
-   44306:	dbca      	blt.n	4429e <OodleKraken_Decode_Headerless+0x52>
-   44308:	4a7f      	ldr	r2, [pc, #508]	@ (44508 <oo2::rrHuffman_ComputeTransmissionCost(unsigned int const*, int, oo2::rrArenaAllocator*)+0x20>)
-   4430a:	02b2      	lsls	r2, r6, #10
-   4430c:	5b7f      	ldrh	r7, [r7, r5]
-   4430e:	b8b1      			@ <UNDEFINED> instruction: 0xb8b1
-   44310:	f492 27b7 	eors.w	r7, r2, #374784	@ 0x5b800
-   44314:	457c      	cmp	r4, pc
-   44316:	5e4a      	ldrsh	r2, [r1, r1]
-   44318:	f4b6 faa2 	bl	ffcfa860 <_end+0xffc30238>
-   4431c:	f6ca dab2 	bl	ff70e884 <_end+0xff64425c>
-   44320:	dab3      	bge.n	4428a <OodleKraken_Decode_Headerless+0x3e>
-   44322:	f4e2 f53a 	bl	ff926d9a <_end+0xff85c772>
-   44326:	f492 02b5 	eors.w	r2, r2, #5931008	@ 0x5a8000
-   4432a:	5a0f      	ldrh	r7, [r1, r0]
-   4432c:	bdb2      	pop	{r1, r4, r5, r7, pc}
-   4432e:	0f42      	lsrs	r2, r0, #29
-   44330:	f49a 457c 	eors.w	r5, sl, #64512	@ 0xfc00
-   44334:	5efa      	ldrsh	r2, [r7, r3]
-   44336:	457c      	cmp	r4, pc
-   44338:	5e86      	ldrsh	r6, [r0, r2]
-   4433a:	fabb f6ca 			@ <UNDEFINED> instruction: 0xfabbf6ca
-   4433e:	dab2      	bge.n	442a6 <OodleKraken_Decode_Headerless+0x5a>
-   44340:	dab4      	bge.n	442ac <OodleKraken_Decode_Headerless+0x60>
-   44342:	9cb2      	ldr	r4, [sp, #712]	@ 0x2c8
-   44344:	6202      	str	r2, [r0, #32]
-   44346:	fbb5 92b2 			@ <UNDEFINED> instruction: 0xfbb592b2
-   4434a:	f9b5 44f2 	ldrsh.w	r4, [r5, #1266]	@ 0x4f2
-   4434e:	d030      	beq.n	443b2 <oo2::Oodle_Core_Malloc_Failed(int)+0x3a>
-   44350:	f6cb f6c9 	bl	ffb100e6 <_end+0xffa45abe>
-   44354:	5515      	strb	r5, [r2, r4]
-   44356:	0db2      	lsrs	r2, r6, #22
-   44358:	84fc      	strh	r4, [r7, #38]	@ 0x26
-   4435a:	b2ba      	uxth	r2, r7
-   4435c:	84ae      	strh	r6, [r5, #36]	@ 0x24
-   4435e:	b2ba      	uxth	r2, r7
-   44360:	8746      	strh	r6, [r0, #58]	@ 0x3a
-   44362:	b2ba      	uxth	r2, r7
-   44364:	5da8      	ldrb	r0, [r5, r6]
-   44366:	b2b4      	uxth	r4, r6
-   44368:	b37a      	cbz	r2, 443ca <oo2::Oodle_Core_Malloc_Failed(int)+0x52>
-   4436a:	b2b5      	uxth	r5, r6
-   4436c:	8412      	strh	r2, [r2, #32]
-   4436e:	b2ba      	uxth	r2, r7
-   44370:	5d7a      	ldrb	r2, [r7, r5]
-   44372:	b2b4      	uxth	r4, r6
-   44374:	b090      	sub	sp, #64	@ 0x40
-   44376:	b2b5      	uxth	r5, r6
-
-00044378 <oo2::Oodle_Core_Malloc_Failed(int)>:
-   44378:	0702      	lsls	r2, r0, #28
-   4437a:	1db0      	adds	r0, r6, #6
-   4437c:	0230      	lsls	r0, r6, #8
-   4437e:	Address 0x4437e is out of bounds.
-
-/usr/bin/arm-linux-gnueabihf-objdump: /content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so: version count (831) does not match symbol count (846)
+Dynamic section at offset 0xc6728 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x00000003 (PLTGOT)                     0xc7a44
+ 0x00000002 (PLTRELSZ)                   2992 (bytes)
+ 0x00000017 (JMPREL)                     0x784c
+ 0x00000014 (PLTREL)                     REL
+ 0x00000011 (REL)                        0xd698
+ 0x00000012 (RELSZ)                      18008 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffa (RELCOUNT)                   1760
+ 0x00000006 (SYMTAB)                     0xd2a58
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0x1f0
+ 0x0000000a (STRSZ)                      30298 (bytes)
+ 0x6ffffef5 (GNU_HASH)                   0xa4fc
+ 0x00000004 (HASH)                       0xba74
+ 0x00000001 (NEEDED)                     Shared library: [libandroid.so]
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x00000001 (NEEDED)                     Shared library: [libstdc++.so]
+ 0x00000001 (NEEDED)                     Shared library: [libanort.so]
+ 0x0000000e (SONAME)                     Library soname: [libextractor.so]
+ 0x0000001a (FINI_ARRAY)                 0xc76f0
+ 0x0000001c (FINI_ARRAYSZ)               8 (bytes)
+ 0x0000000c (INIT)                       0xccb11
+ 0x0000001e (FLAGS)                      BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x00000000 (NULL)                       0x0
 
 
-===== mapping_symbols | exit=0 =====
-No mapping symbols found in symbol tables.
+===== ExtractInit =====
+FILE_OFFSET=0x3e254
+SIZE=176
+SHA256=943a53a877f7504c1c724dcba7ed801341eeb9de44d77f147fc81418ea2b0a8b
+FIRST_64=42 ff 9f 5b aa 02 3f 50 ba 62 ff 50 b2 d2 12 53 36 b2 2d 57 b2 b2 2d 55 b2 b2 e2 51 aa b2 b2 a8 aa b2 12 51 b1 c2 12 53 b0 f2 12 53 b3 e2 12 53 ba 32 29 57 ef e3 4d 59 d2 a2 2d 57 e2 b2 72 40
 
-===== RAW ExtractInit =====
-0003e254: 42 ff 9f 5b aa 02 3f 50 ba 62 ff 50 b2 d2 12 53
-0003e264: 36 b2 2d 57 b2 b2 2d 55 b2 b2 e2 51 aa b2 b2 a8
-0003e274: aa b2 12 51 b1 c2 12 53 b0 f2 12 53 b3 e2 12 53
-0003e284: ba 32 29 57 ef e3 4d 59 d2 a2 2d 57 e2 b2 72 40
-0003e294: ee 92 2d 57 b6 82 12 53 b3 a2 3d 52 b0 92 2d 55
-0003e2a4: b2 b2 33 57 b4 a2 12 53 ba 92 30 50 b2 92 32 57
-0003e2b4: b2 92 12 51 32 b3 3f 5a a6 92 32 57 b6 92 32 50
-0003e2c4: 3d b8 f0 46 b7 92 12 53 fc ba b2 59 96 b2 2d 57
-0003e2d4: b2 b2 2d 55 92 a2 2d 57 b3 b2 32 50 b3 a2 3d 52
-0003e2e4: b2 b2 33 57 aa 62 f9 50 42 3f 0f 5a be 13 ba b2
-0003e2f4: 6e 12 ba b2 ca 24 ba b2 12 12 ba b2 26 12 ba b2
-0003e304: a2 fe 9f 5b ba 02 3f 50 e6 f2 2d 57 e6 b2 2d 57
-0003e314: b6 f2 3d 52 b2 b2 2d 55 b3 b2 e2 50 b2 b2 36 57
-0003e324: a2 3e 0f 7a f2 b2 2d 57 b2 b2 2d 55 8e ba b2 59
-0003e334: 8a b2 2d 57 b2 b2 2d 55 b2 b2 e2 51 b0 b2 b2 b8
-0003e344: b2 a2 22 57 aa a2 23 57 83 4d 9d 53 92 b2 2d 57
-0003e354: b2 a2 12 51 b2 a2 36 57 b2 b2 3d 52 b2 a2 32 57
-0003e364: a2 3e 0f 5a d2 12 ba b2 ee 12 ba b2 fe 12 ba b2
-0003e374: f2 12 ba b2 ae 12 ba b2 b6 92 2d 57 b0 92 2d 55
-0003e384: 0d b1 b2 58 4a 2d ba b2 b6 82 2d 57 b1 82 2d 55
-0003e394: e0 b0 b2 58 5a 2d ba b2 b6 b2 2d 57
+===== ExtractUnInit =====
+FILE_OFFSET=0x3e304
+SIZE=120
+SHA256=7cc20513f2133d5e75aaaa4f3028b343140342534fff30f821a77c83dccca5d1
+FIRST_64=a2 fe 9f 5b ba 02 3f 50 e6 f2 2d 57 e6 b2 2d 57 b6 f2 3d 52 b2 b2 2d 55 b3 b2 e2 50 b2 b2 36 57 a2 3e 0f 7a f2 b2 2d 57 b2 b2 2d 55 8e ba b2 59 8a b2 2d 57 b2 b2 2d 55 b2 b2 e2 51 b0 b2 b2 b8
 
-===== RAW OodleLZ_Decompress =====
-00041af0: 42 07 b1 1d 9f 5b b2 bd 23 02 be f4 6d 4a 86 a4
-00041b00: 33 f4 6d 4a 9e b4 cb f6 28 f4 ca f6 21 f4 bb da
-00041b10: b2 da b2 da bb da f5 4a 96 be db 01 6d 4a aa b4
-00041b20: b2 90 b2 91 ca f6 3a f5 b7 f4 09 43 b2 bd 9a 62
-00041b30: 0b 43 b2 bd b2 42 6e 30 08 43 b2 bd 81 62 c8 db
-00041b40: b2 98 f4 62 fd 44 4d c2 19 59 b0 b3 72 40 b1 b2
-00041b50: b3 f0 f6 62 63 45 96 5a 6d 4a 52 b7 ca f6 b2 da
-00041b60: b4 da 24 01 6d 4a 6a a7 b2 92 6d 4a 6a 87 f2 40
-00041b70: 76 e0 cb f6 c9 f6 95 52 fd 42 4d 87 09 43 b2 bd
-00041b80: 64 63 63 45 bc 5a 6d 4a fe b4 ca f6 b2 da b4 da
-00041b90: 6c 03 6d 4a f6 a4 b2 92 6d 4a f2 84 f2 40 14 e0
-00041ba0: cb f6 c9 f6 a2 52 62 45 4e 5d 6d 4a a2 b4 ca f6
-00041bb0: b2 da b4 da fc 03 6d 4a ba a4 b2 92 6d 4a b6 84
-00041bc0: f2 40 19 e0 cb f6 c9 f6 02 f5 62 45 42 5d b2 96
-00041bd0: 08 52 b2 94 f5 4a f2 ee f5 4a fa 0e b6 52 f5 4a
-00041be0: fa 9e bc f4 f5 4a f2 ee fa f4 93 f4 e0 f4 0f db
-00041bf0: f5 4a 8e fe 63 45 9c 5a b4 59 b8 b6 32 f4 ba 43
+===== ExtractFile =====
+FILE_OFFSET=0x3e37c
+SIZE=32
+SHA256=40991997dc7996d8c5fdadca0d055ff55a789f1787e8eb2915964098b539601c
+FIRST_64=b6 92 2d 57 b0 92 2d 55 0d b1 b2 58 4a 2d ba b2 b6 82 2d 57 b1 82 2d 55 e0 b0 b2 58 5a 2d ba b2
 
-===== RAW OodleKraken =====
-0004424c: 42 07 b1 1d 9f 5b b2 bd 35 02 bc f4 b6 f4 04 47
-0004425c: b2 8d 82 f4 1a 0d fd 46 b2 82 b3 9c 0a 0d fd 46
-0004426c: b2 82 2a f4 b2 59 f2 b2 ff 40 92 b3 23 f4 f7 aa
-0004427c: 7c 45 2e 5e 0a db 72 03 4b db 3f f0 a7 6f 7c 45
-0004428c: 38 5e 85 fa ca f6 b2 da b4 da 8c 03 87 fb b2 92
-0004429c: 87 f9 f2 44 cb d0 cb f6 c9 f6 02 f5 7c 45 32 5e
-000442ac: b2 92 b5 02 0f 5a b2 bd 42 0f 65 5b b6 93 b2 9a
-000442bc: 65 5b b0 01 bd 62 7f 5b b2 01 f1 f4 7f 5b b0 93
-000442cc: 83 f4 7f 5b b6 b7 92 f4 f8 f4 7c 45 aa 5f b5 02
-000442dc: 0f 5a b2 bd 42 0f af fa ba 93 ca f6 b2 da b0 da
-000442ec: 9a f4 22 f5 30 f4 08 43 b2 bd a9 62 4a da 83 f4
-000442fc: b3 22 f8 f4 8a db f1 f4 b0 22 ca db 7f 4a b2 02
-0004430c: 7f 5b b1 b8 92 f4 b7 27 7c 45 4a 5e b6 f4 a2 fa
-0004431c: ca f6 b2 da b3 da e2 f4 3a f5 92 f4 b5 02 0f 5a
-0004432c: b2 bd 42 0f 9a f4 7c 45 fa 5e 7c 45 86 5e bb fa
-0004433c: ca f6 b2 da b4 da b2 9c 02 62 b5 fb b2 92 b5 f9
-0004434c: f2 44 30 d0 cb f6 c9 f6 15 55 b2 0d fc 84 ba b2
-0004435c: ae 84 ba b2 46 87 ba b2 a8 5d b4 b2 7a b3 b5 b2
-0004436c: 12 84 ba b2 7a 5d b4 b2 90 b0 b5 b2 02 07 b0 1d
-0004437c: 30 02 b7 f4
+===== OodleLZ_Decompress =====
+FILE_OFFSET=0x41af0
+SIZE=1792
+SHA256=c7323f853fc1fbb0dd7fc8bff23aa22d22b9a2f41e9e6728daef91ad508f2396
+FIRST_64=42 07 b1 1d 9f 5b b2 bd 23 02 be f4 6d 4a 86 a4 33 f4 6d 4a 9e b4 cb f6 28 f4 ca f6 21 f4 bb da b2 da b2 da bb da f5 4a 96 be db 01 6d 4a aa b4 b2 90 b2 91 ca f6 3a f5 b7 f4 09 43 b2 bd 9a 62
 
-Saved: /content/drive/MyDrive/LQ_ANALYSIS/OUTPUT/libextractor_dual_mode.txt
+===== OodleKraken =====
+FILE_OFFSET=0x4424c
+SIZE=300
+SHA256=b49dd4bb43b79df9e22df0f552efae5b45a3e05bd073bfe9e4565e0600a278c1
+FIRST_64=42 07 b1 1d 9f 5b b2 bd 35 02 bc f4 b6 f4 04 47 b2 8d 82 f4 1a 0d fd 46 b2 82 b3 9c 0a 0d fd 46 b2 82 2a f4 b2 59 f2 b2 ff 40 92 b3 23 f4 f7 aa 7c 45 2e 5e 0a db 72 03 4b db 3f f0 a7 6f 7c 45
+
+Saved: /content/drive/MyDrive/LQ_ANALYSIS/OUTPUT/libextractor_elf_layout.txt
 
