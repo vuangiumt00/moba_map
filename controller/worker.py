@@ -81,7 +81,98 @@ def inspect_elf_va(job: dict) -> dict:
         "note": "Candidate pointer only; validate target mapping and ARM/Thumb state before disassembly."
     }
 
-HANDLERS = {"inspect_elf_va": inspect_elf_va}
+
+
+def inspect_reloc_xrefs(job: dict) -> dict:
+    """Inspect ELF32 REL/RELA entries and literal data references to a target VA."""
+    path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
+    target = int(str(job.get("va", "0xCEC98")), 0)
+    if not path.is_file():
+        raise FileNotFoundError(f"ELF not found: {path}")
+    data = path.read_bytes()
+    if len(data) < 52 or data[:4] != b"\x7fELF" or data[4] != 1 or data[5] != 1:
+        raise ValueError("Expected ELF32 little-endian")
+    e_phoff = struct.unpack_from("<I", data, 28)[0]
+    e_shoff = struct.unpack_from("<I", data, 32)[0]
+    e_phentsize, e_phnum = struct.unpack_from("<HH", data, 42)
+    e_shentsize, e_shnum, e_shstrndx = struct.unpack_from("<HHH", data, 46)
+
+    loads = []
+    for i in range(e_phnum):
+        p = e_phoff + i * e_phentsize
+        p_type, p_offset, p_vaddr, _, p_filesz, _, _, _ = struct.unpack_from("<IIIIIIII", data, p)
+        if p_type == 1:
+            loads.append((p_vaddr, p_offset, p_filesz))
+
+    def off_to_va(off):
+        for va0, off0, size in loads:
+            if off0 <= off < off0 + size:
+                return va0 + off - off0
+        return None
+
+    sections = []
+    for i in range(e_shnum):
+        p = e_shoff + i * e_shentsize
+        sections.append(struct.unpack_from("<IIIIIIIIII", data, p))
+    shstr = b""
+    if e_shstrndx < len(sections):
+        s = sections[e_shstrndx]
+        shstr = data[s[4]:s[4] + s[5]]
+
+    def secname(no):
+        if no >= len(shstr):
+            return ""
+        end = shstr.find(b"\0", no)
+        if end < 0:
+            end = len(shstr)
+        return shstr[no:end].decode("utf-8", "replace")
+
+    relocations = []
+    for idx, s in enumerate(sections):
+        name_off, stype, flags, addr, off, size, link, info, align, entsize = s
+        if stype not in (4, 9):  # SHT_RELA / SHT_REL
+            continue
+        stride = entsize or (12 if stype == 4 else 8)
+        if stride < (12 if stype == 4 else 8):
+            continue
+        for pos in range(off, min(off + size, len(data)), stride):
+            if pos + (12 if stype == 4 else 8) > len(data):
+                break
+            r_offset, r_info = struct.unpack_from("<II", data, pos)
+            addend = struct.unpack_from("<i", data, pos + 8)[0] if stype == 4 else None
+            if r_offset == target or target <= r_offset < target + 4:
+                relocations.append({
+                    "section": secname(name_off), "type": "RELA" if stype == 4 else "REL",
+                    "r_offset": f"0x{r_offset:08X}",
+                    "symbol_index": r_info >> 8, "relocation_type": r_info & 0xFF,
+                    "addend": addend
+                })
+
+    needle = struct.pack("<I", target)
+    refs = []
+    start = 0
+    while len(refs) < 256:
+        hit = data.find(needle, start)
+        if hit < 0:
+            break
+        refs.append({
+            "file_offset": f"0x{hit:X}",
+            "source_va": (f"0x{off_to_va(hit):08X}" if off_to_va(hit) is not None else None),
+            "context": data[max(0, hit - 8):min(len(data), hit + 12)].hex(" ")
+        })
+        start = hit + 1
+
+    return {
+        "task": "inspect_reloc_xrefs", "file": str(path), "size": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "target_va": f"0x{target:08X}",
+        "relocations_at_target": relocations,
+        "literal_pointer_references": refs,
+        "literal_reference_count_capped": len(refs),
+        "note": "Raw 32-bit literal matches only; does not detect ARM/Thumb PC-relative, ADR, MOVW/MOVT, or computed references."
+    }
+
+HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs}
 
 def main():
     print(f"[worker] repo={OWNER}/{REPO} branch={BRANCH} poll={POLL_SECONDS}s")
