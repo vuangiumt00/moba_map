@@ -1119,3 +1119,46 @@
 0x000cda84: 0x00003f58
 0x000cda88: 0x00003a12
 0x000cda8c: 0x000039fc
+
+
+## GitHub ↔ Google Colab Worker
+
+The worker removes manual log copy/paste. Colab polls `controller/job.json`, runs only registered analysis tasks, writes a result under `results/`, and updates the job status.
+
+### One-time setup
+
+1. Open Google Colab and create/open a notebook.
+2. In Colab, open **Secrets** (key icon) and add `GITHUB_TOKEN` with a fine-grained GitHub token that has **Contents: Read and write** access to this repository. Do not put the token in notebook source or commit it.
+3. Run this bootstrap cell:
+
+```python
+from google.colab import drive, userdata
+import os, subprocess, sys
+drive.mount("/content/drive")
+os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
+worker_url = "https://raw.githubusercontent.com/vuangiumt00/moba_map/main/controller/worker.py"
+subprocess.run([sys.executable, "-c",
+    "import urllib.request; urllib.request.urlretrieve('" + worker_url + "', '/content/moba_map_worker.py')"],
+    check=True)
+%run /content/moba_map_worker.py
+```
+
+Keep the cell running while research is active. Interrupt it to stop the worker. If the Colab runtime resets, rerun the cell; analysis artifacts remain on Drive and GitHub.
+
+### Queue a task
+
+Edit `controller/job.json` on GitHub. Set a new unique `id`, `status` to `pending`, and choose a registered `task`. The worker currently allows:
+
+- `inspect_elf_va`: read a 32-bit little-endian ELF virtual address and report its file mapping, bytes, pointer value and Thumb bit.
+
+The default binary path is the existing Colab Drive path:
+`/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so`.
+
+Results are committed to `results/<job-id>.json`; the queue file changes to `done` or `error`. To run another job, replace `job.json` with a new ID and `pending` status. Do not reuse a previous job ID.
+
+### Security and limitations
+
+- Use a dedicated, least-privilege token; revoke it when no longer needed.
+- The worker has an allowlist of task handlers. It does not execute shell commands or Python supplied by GitHub.
+- Colab must remain connected and the worker cell must remain running. Colab can still disconnect or reset its runtime.
+- The worker currently processes one queue item at a time and writes compact JSON results. Large binaries/logs stay in Drive; only summaries go to GitHub.
