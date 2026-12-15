@@ -1,0 +1,4 @@
+ELF Header for libtransceiver.so
+Machine: armeabi-v7a
+Size: 183968 bytes
+Magic: 7F454C46010101000000000000000000

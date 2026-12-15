@@ -1,0 +1,3 @@
+Symbols for libMSDKCore.so
+il2cpp_init
+il2cpp_domain_get

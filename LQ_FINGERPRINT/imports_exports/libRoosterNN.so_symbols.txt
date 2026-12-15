@@ -1,0 +1,3 @@
+Symbols for libRoosterNN.so
+il2cpp_init
+il2cpp_domain_get

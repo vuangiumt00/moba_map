@@ -1,0 +1,4 @@
+ELF Header for libResources.so
+Machine: armeabi-v7a
+Size: 61646492 bytes
+Magic: 377ABCAF271C00046B26382157A6AC03
