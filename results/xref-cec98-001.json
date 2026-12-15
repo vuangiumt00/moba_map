@@ -1,0 +1,15 @@
+{
+  "job_id": "xref-cec98-001",
+  "status": "success",
+  "result": {
+    "task": "inspect_reloc_xrefs",
+    "file": "/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so",
+    "size": 852736,
+    "sha256": "d466a857dab4fd5dc47f4943ee1d57bc7959403881e1f512b63d20d46379c2e0",
+    "target_va": "0x000CEC98",
+    "relocations_at_target": [],
+    "literal_pointer_references": [],
+    "literal_reference_count_capped": 0,
+    "note": "Raw 32-bit literal matches only; does not detect ARM/Thumb PC-relative, ADR, MOVW/MOVT, or computed references."
+  }
+}
