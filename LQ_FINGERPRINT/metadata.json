@@ -1,0 +1,12 @@
+{
+    "package_name": "com.garena.game.kgvn",
+    "sha256": "eeb21b0e12564f915ec2a7b6ac2f8bcdf5701195c8706d14c64d2e59ae93f90e",
+    "xapk_size_bytes": 229267370,
+    "apk_count": 3,
+    "dex_count": 6,
+    "native_libraries_count": 35,
+    "elf_valid_count": 34,
+    "assets_count": 483,
+    "base_apk": "com.garena.game.kgvn.apk",
+    "analysis_scope": "all_apk_splits"
+}
