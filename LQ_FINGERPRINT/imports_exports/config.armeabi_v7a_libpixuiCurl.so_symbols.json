@@ -1,0 +1,918 @@
+{
+  "library": "lib/armeabi-v7a/libpixuiCurl.so",
+  "symbol_tables_found": [
+    ".dynsym"
+  ],
+  "import_count": 128,
+  "export_count": 23,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fopen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sscanf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fclose",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fwrite",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unlink",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtoul",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "time",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ftell",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_lock",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_unlock",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_destroy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_init",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__errno",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strlen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sigaction",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fputs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setvbuf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getpeername",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getsockname",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getsockopt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "close",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strpbrk",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setsockopt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "connect",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "inet_pton",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "atoi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strspn",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bind",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "snprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "recv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "socket",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "inflateInit_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcspn",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "inflateEnd",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "inflate",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "inflateInit2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "zlibVersion",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "gettimeofday",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "clock_gettime",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtoll",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strerror_r",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "send",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "select",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "rename",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__sF",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memmove",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtok_r",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strrchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "qsort",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "gmtime_r",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fcntl",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getpwuid_r",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "geteuid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getaddrinfo",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "freeaddrinfo",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fflush",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fgets",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "gethostname",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fputc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_create",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_detach",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_join",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "free",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "malloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "basename",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "realloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "access",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strdup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "stat",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "calloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "feof",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "vsnprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fread",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fseek",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "tolower",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtol",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "if_nametoindex",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strerror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getenv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strstr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "shutdown",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "recvfrom",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "accept",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "listen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ioctl",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "write",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "read",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bsd_signal",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memset",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "opendir",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "readdir",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "closedir",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "printf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "puts",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__assert2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "alarm",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "lrand48",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memset",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "putchar",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ferror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memset4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memset8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "raise",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__gnu_Unwind_Find_exidx",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "abort",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_begin_cleanup",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_type_match",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_call_unexpected",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    }
+  ],
+  "exports": [
+    {
+      "name": "pixui_curl_slist_free_all",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_add_handle",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_strerror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_wait",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_strerror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_remove_handle",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_getinfo",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_perform",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_slist_append",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_global_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_global_init",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_init",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_init",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_perform",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_info_read",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_easy_setopt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_multi_setopt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pixui_curl_version",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_edata",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_end",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__bss_start",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    }
+  ]
+}

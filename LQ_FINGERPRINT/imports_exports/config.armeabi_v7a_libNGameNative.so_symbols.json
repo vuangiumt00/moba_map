@@ -1,0 +1,222 @@
+{
+  "library": "lib/armeabi-v7a/libNGameNative.so",
+  "symbol_tables_found": [
+    ".dynsym"
+  ],
+  "import_count": 26,
+  "export_count": 9,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__android_log_print",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__errno",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fclose",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fgets",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fopen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sscanf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "statfs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_getschedparam",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_self",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_setschedparam",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sched_get_priority_max",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sched_get_priority_min",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__sF",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "abort",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fflush",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__gnu_Unwind_Find_exidx",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "dladdr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "snprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ],
+  "exports": [
+    {
+      "name": "GetProcessPssFromProc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "GetStorageAvailableSize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "GetStorageTotalSize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UpdatePriority",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Java_com_ngame_util_ProcessUtil_notifyBackground",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "SetBackGroundNotifyCallback",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_edata",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_end",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__bss_start",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "library": "lib/armeabi-v7a/libmain.so",
+  "symbol_tables_found": [
+    ".dynsym"
+  ],
+  "import_count": 38,
+  "export_count": 1,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "malloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "free",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "dlsym",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "dlclose",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "snprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "dlopen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "dlerror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_once",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "open",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "read",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__errno",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "close",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtol",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getauxval",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strlen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memmem",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "xxxxXXXXxxxx",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "g_acf_array",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__errno",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__vsnprintf_chk",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "g_aco_array",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getpagesize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "mprotect",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strlen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ],
+  "exports": [
+    {
+      "name": "JNI_OnLoad",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ]
+}

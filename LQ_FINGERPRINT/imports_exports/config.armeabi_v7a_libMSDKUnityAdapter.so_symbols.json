@@ -1,0 +1,5688 @@
+{
+  "library": "lib/armeabi-v7a/libMSDKUnityAdapter.so",
+  "symbol_tables_found": [
+    ".dynsym"
+  ],
+  "import_count": 268,
+  "export_count": 678,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKLoggerC1E9ILogLevelPKcS4_S4_i",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKLogger7consoleEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKLogger8writeLogEPKcz",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKLoggerD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK4MSDK19SetMSDKInitObserverEPNS0_16MSDKInitObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "btowc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "raise",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "lseek",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wctob",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "writev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wmemcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wcrtomb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "mbrtowc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strcoll",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wmemset",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wmemmove",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wctype",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "towupper",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "towlower",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "iswctype",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strxfrm",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wcscoll",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wcsxfrm",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "snprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ctype_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wmemchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strlen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wmemcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getwc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKUtils12Base64EncodeERKSs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_key_delete",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ungetc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriterC1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "syscall",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter13GetJsonStringEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "vsprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "free",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setlocale",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriterD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter6setKeyEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter11objectBeginEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter9objectEndEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKci",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter10convertPRVEPKcS3_i",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice20SetPRVNoticeObserverEPFvRKNS0_14InnerNoticeRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice15mNoticeObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "calloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "malloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice17LoadPRVNoticeDataERKNS0_6StringES4_iS4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memclr4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader4initEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKJsonReadercvbEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReaderD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader5beginEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader4nextEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKConfig15UpdateConfigPRVENS0_6VectorINS0_6KVPairELj16EEE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport4InitERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport14ReportEventPRVERKNS0_6StringENS0_6VectorINS0_6KVPairELj16EEES4_bS4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport12SetPushTokenERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport13GetInstanceIDERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport18EnablePluginReportERKNS0_6StringEb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash7LogInfoEiRKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash12SetUserValueERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash9SetUserIdERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash16CloseCrashReportEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash19SetPRVCrashObserverEPFvRKNS0_13InnerCrashRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash28SetExtraMessageCrashObserverEPFvRKNS0_13InnerCrashRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash14mCrashObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame18SetPRVGameObserverEPFvRKNS0_12InnerBaseRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame13mGameObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame5SetupERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame15ShowAchievementERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame15ShowLeaderBoardERKNS0_6StringES4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame8SetScoreERKNS0_6StringEiS4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame17UnlockAchievementERKNS0_6StringEdS4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools19SetToolsObserverPRVEPFvRKNS0_13InnerToolsRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools27SetToolsFrreFlowObserverPRVEPFvRKNS0_21InnerToolsFreeFlowRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools14mToolsObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools12IsAppInstallENS0_6StringES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools12OpenDeepLinkENS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools15ConvertShortUrlENS0_6StringES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools15GetFreeFlowInfoENS0_6StringES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKConfigManager3GetERKSsPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_lock",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKConfigManagerC1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_mutex_unlock",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools17OpenPrajnaWebViewESs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools12ReportPrajnaESs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools18GetConfigChannelIDERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash18ReportExceptionPRVEiRKNS0_6StringES4_S4_RNS0_6VectorINS0_6KVPairELj16EEE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKExtend20SetPRVExtendObserverEPFvRKNS0_14InnerExtendRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKExtend15mExtendObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKExtend6InvokeERKNS0_6StringES4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKSensitive28SetCouldCollectSensitiveInfoEb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKSensitive16SetSensitiveInfoERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKSensitive23SetCollectSensitiveInfoERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKPopupCore9HavePopupENS0_14PopupSceneTypeE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKPopupCore9ShowPopupENS0_6StringENS0_14PopupSceneTypeEPvPFvS4_iPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKConfig11SetLanguageERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKConfig9SetRegionERKNS0_6StringES4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTraceC1EPKcS3_iS3_S3_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTrace15traceMonitorEndERKNS0_12InnerBaseRetE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERiRKi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter10arrayBeginEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter8arrayEndEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fopen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fseek",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader7convertERNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strncmp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strtod",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend20SetPRVFriendObserverEPFvRKNS0_12InnerBaseRetEPKcEPFvRKNS0_14InnerFriendRetES6_E",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend15mFriendObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend11SendMessageERKNS0_17MSDKFriendReqInfoERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend5ShareERKNS0_17MSDKFriendReqInfoERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend12QueryFriendsEiibNS0_6StringES2_RKS2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend9AddFriendERKNS0_17MSDKFriendReqInfoERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReaderixEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader7convertERi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup19SetPRVGroupObserverEPFvRKNS0_13InnerGroupRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup14mGroupObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup11CreateGroupENS0_6StringES2_S2_S2_S2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup9BindGroupENS0_6StringES2_S2_S2_S2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup11UnbindGroupENS0_6StringES2_S2_S2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup17RemindToBindGroupENS0_6StringES2_S2_S2_S2_S2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup12GetGroupListEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup13GetGroupStateENS0_6StringES2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup16GetGroupRelationENS0_6StringES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup9JoinGroupENS0_6StringES2_S2_S2_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup16SendGroupMessageERKNS0_16MSDKGroupMessageENS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS17SetPRVLBSObserverEPFvRKNS0_19InnerLBSLocationRetEPKcEPFvRKNS0_19InnerLBSRelationRetES6_EPFvRKNS0_17InnerLBSIPInfoRetES6_EPFvRKNS0_12InnerBaseRetES6_E",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS12mLBSObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS11GetLocationEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS9GetNearbyEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS13ClearLocationEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS9GetIPInfoEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERdRKd",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERxRKx",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERbRKb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wcsftime",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strftime",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "putc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ungetwc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "wcslen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "putwc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_once",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKcd",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fstat",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKcx",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKcb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin19SetPRVLoginObserverEPFvRKNS0_13InnerLoginRetEPKcEPFvRKNS0_12InnerBaseRetES6_E",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin14mLoginObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin21SetPRVConnectObserverEPFvRKNS0_13InnerLoginRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin16mConnectObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin5LoginERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin21ChannelPermissionAuthERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin6LogoutERKNS0_6StringES4_b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin4BindERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin7ConnectERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin9UnConnectERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin16GetPRVConnectRetERNS0_15InnerConnectRetE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin14GetPRVLoginRetERNS0_13InnerLoginRetE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin9AutoLoginEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin10SwitchUserEb",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin13QueryUserInfoEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin20LoginWithConfirmCodeEiRKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin10ResetGuestEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin7LoginUIERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin6BindUIERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin7CanBindERKNS0_6StringES4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin18CheckUniversalLinkERKNS0_6StringES4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin5CheckERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin10CheckLoginERKNS0_6StringES4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin19BindWithConfirmCodeERKNS0_6StringEiS4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin16CheckLoginNotifyERKNS0_13InnerLoginRetEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin15GetBindUIEnableEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin19CheckHandleInBindUIERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTrace21tracePluginMonitorEndERKNS0_12InnerBaseRetESs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12InnerBaseRetC2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount21SetPRVAccountObserverEPFvRKNS0_15InnerAccountRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount16mAccountObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount17RequestVerifyCodeERKNS0_6StringES4_iiS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount13ResetPasswordERKNS0_6StringEiS4_S4_S4_iiS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount6ModifyERKNS0_6StringEiS4_iiiS4_S4_iS4_S4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount17GetRegisterStatusERKNS0_6StringES4_iS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount19GetVerifyCodeStatusERKNS0_6StringES4_iiiS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount15GetReceiveEmailERKNS0_6StringES4_iS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount14VerifyPasswordERKNS0_6StringES4_S4_iS4_S4_S4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount15GetBindUIEnableEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount29CheckHandleAccountRetInBindUIERKNS0_15InnerAccountRetEPKc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush18SetPushObserverPRVEPFvRKNS0_12InnerBaseRetEPKcEPFvRKNS0_12InnerPushRetES6_E",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush13mPushObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush12RegisterPushERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush14UnregisterPushERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush6SetTagERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush9DeleteTagERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush10SetAccountERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush13DeleteAccountERKNS0_6StringES4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush23AddLocalNotificationPRVERKNS0_6StringERKNS0_22InnerLocalNotificationE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush23ClearLocalNotificationsERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK22InnerLocalNotificationC1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader7convertERx",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView21SetPRVWebviewObserverEPFvRKNS0_15InnerWebViewRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView16mWebViewObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView7OpenUrlERKNS0_6StringEibbS4_b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView11SetPositionEiiii",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView15GetPRVEncodeURLERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView6CallJSERKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView13OpenAmsCenterERKNS0_6StringES4_S4_S4_S4_S4_iS4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView22OpenGameDataAuthCenterERKNS0_6StringEibS4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView20OpenDeleteAccountUrlERKNS0_6StringEibS4_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView5CloseEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView19IsGCloudWebViewModeEPNS0_14MSDKWebViewRetE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView22mGCloudWebViewObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERfRKf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKcf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView20SetPRVPxViewObserverEPFvRKNS0_14InnerPxViewRetEPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView15mPxViewObserverE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView13CreatePrvViewEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView11SetPositionEiii",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView7SetSizeEiii",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView7AddViewEi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView7LoadUrlEiRKNS0_6StringE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView13SetVisibilityEib",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView12IsPrvVisibleEi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView10RemoveViewEi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertEPKcRKNS0_6StringEi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ftell",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fread",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fclose",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memset",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fwrite",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sprintf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_getspecific",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_setspecific",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_key_create",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ioctl",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memchr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fflush",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "memmove",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "poll",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "pthread_create",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "realloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sscanf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__sF",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__errno",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "strerror",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fdopen",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "write",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "read",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "abort",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fputs",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setvbuf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "fputc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__google_potentially_blocking_region_begin",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__google_potentially_blocking_region_end",
+      "binding": "STB_WEAK",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__gnu_Unwind_Find_exidx",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ],
+  "exports": [
+    {
+      "name": "JNI_OnLoad",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_begin_catch",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt9terminatev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "JNI_OnUnload",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge9SetBridgeEPFPciPKcE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge11SendToUnityE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge9GetJavaVMEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setUnityCallback",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_Znwj",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setAccountObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setLoginObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setConnectObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setFriendObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setGroupObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setPushObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setWebViewObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setNoticeObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setGameObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setToolsObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setExtendObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setLBSObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setPxViewObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN6GCloud4MSDK21UnityMSDKInitObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unityForceCrash",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unityCrashCallback",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "crashObserverAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKInitObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21UnityMSDKInitObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZdlPv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21UnityMSDKInitObserver20OnInitCompleteNotifyERKNS0_11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_11MSDKBaseRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_11MSDKBaseRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN7_JNIEnv20CallStaticVoidMethodEP7_jclassP10_jmethodIDz",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_11MSDKBaseRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK11MSDKBaseRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK21UnityMSDKInitObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK21UnityMSDKInitObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK16MSDKInitObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK16MSDKInitObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN10__cxxabiv117__class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN10__cxxabiv120__si_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice17SetNoticeObserverEPNS0_18MSDKNoticeObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV19UnityNoticeObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice17NoticeRetObserverERKNS0_14InnerNoticeRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "loadNoticeDataAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6StringC2EPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKNotice14LoadNoticeDataERKNS0_6StringES4_iS4_S4_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "updateConfigAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader7convertISsEEvRSt3mapISsT_St4lessISsESaISt4pairIKSsS4_EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKConfig12UpdateConfigERSt3mapISsSsSt4lessISsESaISt4pairIKSsSsEEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE8_M_eraseEPSt13_Rb_tree_nodeIS2_E",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonReader7convertERSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKJsonReader3keyEv",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt3mapISsSsSt4lessISsESaISt4pairIKSsSsEEEixERS3_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6StringaSERKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6VectorINS0_6KVPairELj16EE9push_backERKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6VectorINS0_6KVPairELj16EEC2ERKS3_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6VectorINS0_6KVPairELj16EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "reportInitAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "reportEventAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKReport11ReportEventERKNS0_6StringERSt3mapISsSsSt4lessISsESaISt4pairIKSsSsEEES4_bS4_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "reportSetPushTokenAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getInstanceIDAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "enablePluginReportAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "logInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setUserValueAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setUserIdAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "closeCrashReportAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash16SetCrashObserverEPNS0_17MSDKCrashObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV13CrashObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash17CrashDataObserverERKNS0_13InnerCrashRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash20CrashMessageObserverERKNS0_13InnerCrashRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame15SetGameObserverEPNS0_16MSDKGameObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV17UnityGameObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKGame15BaseRetObserverERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "showAchievementAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "showLeaderBoardAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setScoreAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unlockAchievementAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools16SetToolsObserverEPNS0_17MSDKToolsObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV18UnityToolsObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools16ToolsRetObserverERKNS0_13InnerToolsRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKTools24ToolsFreeFlowRetObserverERKNS0_21InnerToolsFreeFlowRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "isAppInstalledAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openDeepLinkAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "convertShortUrlAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getFreeFlowInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getConfigAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13MSDKSingletonIN6GCloud4MSDK17MSDKConfigManagerEE11GetInstanceEv",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13MSDKSingletonIN6GCloud4MSDK17MSDKConfigManagerEE9mInstanceE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13MSDKSingletonIN6GCloud4MSDK17MSDKConfigManagerEE6mMutexE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openPrajnaWebViewAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "reportPrajnaAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getConfigChannelAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "reportExceptionAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKCrash15ReportExceptionEiRKNS0_6StringES4_S4_RSt3mapISsSsSt4lessISsESaISt4pairIKSsSsEEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKExtend17SetExtendObserverEPNS0_18MSDKExtendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV19UnityExtendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKExtend17ExtendRetObserverERKNS0_14InnerExtendRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "extendInvokeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setCouldCollectSensitiveInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setSensitiveInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setCollectSensitiveInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "havePopupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "showPopupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setLanguageAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setRegionAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKBaseRetC2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKNoticeRet15innerRetConvertINS0_14MSDKRetAdapterENS0_14InnerNoticeRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKNoticeRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKNoticeInfoESaIS2_EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertERSsRKNS0_6StringE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertINS0_14MSDKNoticeInfoENS0_15InnerNoticeInfoEEEvRSt6vectorIT_SaIS6_EERKNS0_6VectorIT0_Lj16EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKNoticeInfoESaIS2_EE6resizeEjS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKNoticeInfoD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKNoticeInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_15InnerNoticeInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKNoticeInfoESaIS2_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS2_S4_EEjRKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt6vectorIN6GCloud4MSDK14MSDKNoticeInfoESaIS2_EE12_M_check_lenEjPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Vector_baseIN6GCloud4MSDK14MSDKNoticeInfoESaIS2_EE11_M_allocateEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt22__uninitialized_fill_nILb0EE15__uninit_fill_nIPN6GCloud4MSDK14MSDKNoticeInfoEjS4_EEvT_T0_RKT1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIPN6GCloud4MSDK14MSDKNoticeInfoES5_EET0_T_S7_S6_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKNoticeInfoC2ERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt22__copy_move_backward_aILb0EPN6GCloud4MSDK14MSDKNoticeInfoES3_ET1_T0_S5_S4_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EEaSERKS4_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_rethrow",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_end_catch",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EEC2ERKS4_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Vector_baseIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EE11_M_allocateEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIN9__gnu_cxx17__normal_iteratorIPKN6GCloud4MSDK21MSDKNoticePictureInfoESt6vectorIS6_SaIS6_EEEEPS6_EET0_T_SF_SE_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt8_DestroyIPN6GCloud4MSDK21MSDKNoticePictureInfoES2_EvT_S4_RSaIT0_E",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKNoticePictureInfoC2ERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EE20_M_allocate_and_copyIN9__gnu_cxx17__normal_iteratorIPKS2_S4_EEEEPS2_jT_SC_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIPN6GCloud4MSDK21MSDKNoticePictureInfoES5_EET0_T_S7_S6_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Destroy_auxILb0EE9__destroyIN9__gnu_cxx17__normal_iteratorIPN6GCloud4MSDK21MSDKNoticePictureInfoESt6vectorIS6_SaIS6_EEEEEEvT_SC_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKNoticeTextInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_19InnerNoticeTextInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertINS0_21MSDKNoticePictureInfoENS0_22InnerNoticePictureInfoEEEvRSt6vectorIT_SaIS6_EERKNS0_6VectorIT0_Lj16EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EE6resizeEjS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKNoticePictureInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_22InnerNoticePictureInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS2_S4_EEjRKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt6vectorIN6GCloud4MSDK21MSDKNoticePictureInfoESaIS2_EE12_M_check_lenEjPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt22__uninitialized_fill_nILb0EE15__uninit_fill_nIPN6GCloud4MSDK21MSDKNoticePictureInfoEjS4_EEvT_T0_RKT1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKNoticeObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityNoticeObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityNoticeObserver16OnLoadNoticeDataERKN6GCloud4MSDK13MSDKNoticeRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_13MSDKNoticeRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_13MSDKNoticeRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKNoticeRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK13MSDKNoticeRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKNoticeInfoEEERS1_PKcRKSt6vectorIT_SaIS8_EE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKNoticeInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKNoticeInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_18MSDKNoticeTextInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_21MSDKNoticePictureInfoEEERS1_PKcRKSt6vectorIT_SaIS8_EE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK18MSDKNoticeTextInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_21MSDKNoticePictureInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK21MSDKNoticePictureInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6VectorINS0_6KVPairELj16EE7reserveEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6StringaSERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKCrashObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13CrashObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13CrashObserver22OnCrashExtraDataNotifyERN6GCloud4MSDK12MSDKCrashRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge21pInvokeHandleCallbackINS0_11MSDKBaseRetEEEPcRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN13CrashObserver25OnCrashExtraMessageNotifyEv",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKBaseRet15innerRetConvertINS0_14MSDKRetAdapterENS0_12InnerBaseRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKGameObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN17UnityGameObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN17UnityGameObserver15OnBaseRetNotifyERKN6GCloud4MSDK11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKToolsRet15innerRetConvertINS0_14MSDKRetAdapterENS0_13InnerToolsRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKToolsRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK20MSDKToolsFreeFlowRet15innerRetConvertINS0_14MSDKRetAdapterENS0_21InnerToolsFreeFlowRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK20MSDKToolsFreeFlowRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKToolsFreeFlowInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_22InnerToolsFreeFlowInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKToolsObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityToolsObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityToolsObserver16OnToolsRetNotifyERKN6GCloud4MSDK12MSDKToolsRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_12MSDKToolsRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityToolsObserver24OnToolsFreeFlowRetNotifyERKN6GCloud4MSDK20MSDKToolsFreeFlowRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_20MSDKToolsFreeFlowRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_12MSDKToolsRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_12MSDKToolsRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK12MSDKToolsRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_20MSDKToolsFreeFlowRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_20MSDKToolsFreeFlowRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK20MSDKToolsFreeFlowRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_21MSDKToolsFreeFlowInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK21MSDKToolsFreeFlowInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKExtendRet15innerRetConvertINS0_14MSDKRetAdapterENS0_14InnerExtendRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKExtendRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityExtendObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityExtendObserver14OnExtendNotifyERKN6GCloud4MSDK13MSDKExtendRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_13MSDKExtendRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKExtendObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_13MSDKExtendRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKExtendRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK13MSDKExtendRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE11lower_boundERS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt4pairIKSsSsEC2ERS0_S2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE17_M_insert_unique_ESt23_Rb_tree_const_iteratorIS2_ERKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS2_ERS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE10_M_insert_EPSt18_Rb_tree_node_baseSA_RKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE24_M_get_insert_unique_posERS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE14_M_create_nodeERKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI19UnityNoticeObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS19UnityNoticeObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK18MSDKNoticeObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK18MSDKNoticeObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI13CrashObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS13CrashObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK17MSDKCrashObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK17MSDKCrashObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI17UnityGameObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS17UnityGameObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK16MSDKGameObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK16MSDKGameObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI18UnityToolsObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS18UnityToolsObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK17MSDKToolsObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK17MSDKToolsObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI19UnityExtendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS19UnityExtendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK18MSDKExtendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK18MSDKExtendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend17SetFriendObserverEPNS0_18MSDKFriendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV19UnityFriendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend15BaseRetObserverERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKFriend17FriendRetObserverERKNS0_14InnerFriendRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sendMessageAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKFriendReqInfoC2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager8LoadJsonINS0_17MSDKFriendReqInfoEEEbRKSsRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKFriendReqInfoD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKFriendReqInfo11json2StructINS0_14MSDKJsonReaderEEEvRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "shareAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "queryFriendsAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "addFriendAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKFriendRet15innerRetConvertINS0_14MSDKRetAdapterENS0_14InnerFriendRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKFriendRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKPersonInfoESaIS2_EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertINS0_14MSDKPersonInfoENS0_15InnerPersonInfoEEEvRSt6vectorIT_SaIS6_EERKNS0_6VectorIT0_Lj16EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKPersonInfoESaIS2_EE6resizeEjS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKPersonInfoD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKPersonInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_15InnerPersonInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK14MSDKPersonInfoESaIS2_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS2_S4_EEjRKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt6vectorIN6GCloud4MSDK14MSDKPersonInfoESaIS2_EE12_M_check_lenEjPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Vector_baseIN6GCloud4MSDK14MSDKPersonInfoESaIS2_EE11_M_allocateEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt22__uninitialized_fill_nILb0EE15__uninit_fill_nIPN6GCloud4MSDK14MSDKPersonInfoEjS4_EEvT_T0_RKT1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIPN6GCloud4MSDK14MSDKPersonInfoES5_EET0_T_S7_S6_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKPersonInfoC2ERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKFriendObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityFriendObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityFriendObserver22OnDeliverMessageNotifyERKN6GCloud4MSDK11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityFriendObserver19OnQueryFriendNotifyERKN6GCloud4MSDK13MSDKFriendRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_13MSDKFriendRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_13MSDKFriendRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKFriendRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK13MSDKFriendRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKPersonInfoEEERS1_PKcRKSt6vectorIT_SaIS8_EE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKPersonInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKPersonInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI19UnityFriendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS19UnityFriendObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK18MSDKFriendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK18MSDKFriendObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup16SetGroupObserverEPNS0_17MSDKGroupObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV18UnityGroupObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKGroup16GroupRetObserverERKNS0_13InnerGroupRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "createGroupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bindGroupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unbindGroupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "remindToBindGroupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getGroupListAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getGroupStateAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getGroupRelationAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "joinGroupAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "sendGroupMessageAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager8LoadJsonINS0_16MSDKGroupMessageEEEbRKSsRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKGroupMessage11json2StructINS0_14MSDKJsonReaderEEEvRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKGroupRet15innerRetConvertINS0_14MSDKRetAdapterENS0_13InnerGroupRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKGroupRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK13MSDKGroupInfoESaIS2_EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertINS0_13MSDKGroupInfoENS0_14InnerGroupInfoEEEvRSt6vectorIT_SaIS6_EERKNS0_6VectorIT0_Lj16EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK13MSDKGroupInfoESaIS2_EE6resizeEjS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKGroupInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_14InnerGroupInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK13MSDKGroupInfoESaIS2_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS2_S4_EEjRKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt6vectorIN6GCloud4MSDK13MSDKGroupInfoESaIS2_EE12_M_check_lenEjPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Vector_baseIN6GCloud4MSDK13MSDKGroupInfoESaIS2_EE11_M_allocateEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt22__uninitialized_fill_nILb0EE15__uninit_fill_nIPN6GCloud4MSDK13MSDKGroupInfoEjS4_EEvT_T0_RKT1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIPN6GCloud4MSDK13MSDKGroupInfoES5_EET0_T_S7_S6_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKGroupObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityGroupObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityGroupObserver15OnLoadGroupDataERKN6GCloud4MSDK12MSDKGroupRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_12MSDKGroupRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_12MSDKGroupRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_12MSDKGroupRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK12MSDKGroupRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKGroupInfoEEERS1_PKcRKSt6vectorIT_SaIS8_EE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKGroupInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK13MSDKGroupInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI18UnityGroupObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS18UnityGroupObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK17MSDKGroupObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK17MSDKGroupObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS14SetLBSObserverEPNS0_15MSDKLBSObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV16UnityLBSObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS19LocationRetObserverERKNS0_19InnerLBSLocationRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS19RelationRetObserverERKNS0_19InnerLBSRelationRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS17IPInfoRetObserverERKNS0_17InnerLBSIPInfoRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK7MSDKLBS15BaseRetObserverERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getLocationAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getNearbyAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "clearLocationAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getIPInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKLBSLocationRet15innerRetConvertINS0_14MSDKRetAdapterENS0_19InnerLBSLocationRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKLBSRelationRet15innerRetConvertINS0_14MSDKRetAdapterENS0_19InnerLBSRelationRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKLBSRelationRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKLBSIPInfoRet15innerRetConvertINS0_14MSDKRetAdapterENS0_17InnerLBSIPInfoRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKLBSIPInfoRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK17MSDKLBSPersonInfoESaIS2_EED2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKRetAdapter7convertINS0_17MSDKLBSPersonInfoENS0_18InnerLBSPersonInfoEEEvRSt6vectorIT_SaIS6_EERKNS0_6VectorIT0_Lj16EEE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK17MSDKLBSPersonInfoESaIS2_EE6resizeEjS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKLBSPersonInfo15innerRetConvertINS0_14MSDKRetAdapterENS0_18InnerLBSPersonInfoEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt6vectorIN6GCloud4MSDK17MSDKLBSPersonInfoESaIS2_EE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPS2_S4_EEjRKS2_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt6vectorIN6GCloud4MSDK17MSDKLBSPersonInfoESaIS2_EE12_M_check_lenEjPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt12_Vector_baseIN6GCloud4MSDK17MSDKLBSPersonInfoESaIS2_EE11_M_allocateEj",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt22__uninitialized_fill_nILb0EE15__uninit_fill_nIPN6GCloud4MSDK17MSDKLBSPersonInfoEjS4_EEvT_T0_RKT1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20__uninitialized_copyILb0EE13__uninit_copyIPN6GCloud4MSDK17MSDKLBSPersonInfoES5_EET0_T_S7_S6_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKLBSObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN16UnityLBSObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN16UnityLBSObserver22OnLBSLocationRetNotifyERKN6GCloud4MSDK18MSDKLBSLocationRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_18MSDKLBSLocationRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN16UnityLBSObserver22OnLBSRelationRetNotifyERKN6GCloud4MSDK18MSDKLBSRelationRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_18MSDKLBSRelationRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN16UnityLBSObserver20OnLBSIPInfoRetNotifyERKN6GCloud4MSDK16MSDKLBSIPInfoRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_16MSDKLBSIPInfoRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN16UnityLBSObserver18OnLBSBaseRetNotifyERKN6GCloud4MSDK11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_18MSDKLBSLocationRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_18MSDKLBSLocationRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK18MSDKLBSLocationRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_18MSDKLBSRelationRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_18MSDKLBSRelationRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK18MSDKLBSRelationRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_17MSDKLBSPersonInfoEEERS1_PKcRKSt6vectorIT_SaIS8_EE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_17MSDKLBSPersonInfoEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK17MSDKLBSPersonInfo11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_16MSDKLBSIPInfoRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_16MSDKLBSIPInfoRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK16MSDKLBSIPInfoRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI16UnityLBSObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS16UnityLBSObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK15MSDKLBSObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK15MSDKLBSObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin16SetLoginObserverEPNS0_17MSDKLoginObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV18UnityLoginObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin16LoginRetObserverERKNS0_13InnerLoginRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin15BaseRetObserverERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin18SetConnectObserverEPNS0_19MSDKConnectObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV20UnityConnectObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin18ConnectRetObserverERKNS0_13InnerLoginRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "loginAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "channelPermissionAuthAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "logoutAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bindAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "connectAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unconnectAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getConnectRetAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKLoginRetC2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin13GetConnectRetERNS0_12MSDKLoginRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_12MSDKLoginRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKLoginRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13InnerLoginRetC2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13InnerLoginRetC2ERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKLoginRet15innerRetConvertINS0_14MSDKRetAdapterENS0_15InnerConnectRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13InnerLoginRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_12MSDKLoginRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getLoginRetAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK9MSDKLogin11GetLoginRetERNS0_12MSDKLoginRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK12MSDKLoginRet15innerRetConvertINS0_14MSDKRetAdapterENS0_13InnerLoginRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "autoLoginAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "switchUserAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "queryUserInfoAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "loginWithConfirmcodeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "resetGuestAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "loginUIAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bindUIAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "canBindAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "checkUniversalLinkAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "checkAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "checkLoginAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "bindWithConfirmCodeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK6StringC2ERKS1_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK17MSDKLoginObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityLoginObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityLoginObserver16OnLoginRetNotifyERKN6GCloud4MSDK12MSDKLoginRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_12MSDKLoginRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN18UnityLoginObserver15OnBaseRetNotifyERKN6GCloud4MSDK11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityConnectObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityConnectObserver18OnConnectRetNotifyERKN6GCloud4MSDK12MSDKLoginRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK19MSDKConnectObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK12MSDKLoginRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI18UnityLoginObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS18UnityLoginObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK17MSDKLoginObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK17MSDKLoginObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI20UnityConnectObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS20UnityConnectObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK19MSDKConnectObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK19MSDKConnectObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV20UnityAccountObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKAccount15BaseRetObserverERKNS0_15InnerAccountRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "requestVerifyCodeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "resetPasswordAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "modifyAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getRegisterStatusAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getVerifyCodeStatusAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getReceiveEmailAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "verifyPasswordAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKAccountRet15innerRetConvertINS0_14MSDKRetAdapterENS0_15InnerAccountRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKAccountRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityAccountObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityAccountObserver15OnAccountNotifyERKN6GCloud4MSDK14MSDKAccountRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_14MSDKAccountRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK19MSDKAccountObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_14MSDKAccountRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKAccountRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt7nothrow",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKAccountRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI20UnityAccountObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS20UnityAccountObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK19MSDKAccountObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK19MSDKAccountObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush15SetPushObserverEPNS0_16MSDKPushObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV17UnityPushObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush19PushBaseRetObserverERKNS0_12InnerBaseRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush15PushRetObserverERKNS0_12InnerPushRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "registerPushAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "unregisterPushAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setTagAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "deleteTagAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setAccountAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "deleteAccountAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "addLocalNotificationAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKLocalNotificationC2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager8LoadJsonINS0_21MSDKLocalNotificationEEEbRKSsRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK8MSDKPush20AddLocalNotificationERKNS0_6StringERKNS0_21MSDKLocalNotificationE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_guard_abort",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKLocalNotificationD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK21MSDKLocalNotification11json2StructINS0_14MSDKJsonReaderEEEvRT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK21MSDKLocalNotification14convertToInnerEv",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK22InnerLocalNotificationD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "clearLocalNotificationsAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKPushRet15innerRetConvertINS0_14MSDKRetAdapterENS0_12InnerPushRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKPushRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN17UnityPushObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN17UnityPushObserver15OnPushOptNotifyERKN6GCloud4MSDK11MSDKBaseRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN17UnityPushObserver21OnReceiveNotificationERKN6GCloud4MSDK11MSDKPushRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_11MSDKPushRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK16MSDKPushObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_11MSDKPushRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_11MSDKPushRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK11MSDKPushRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK22InnerLocalNotification15innerRetConvertINS0_14MSDKRetAdapterENS0_21MSDKLocalNotificationEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI17UnityPushObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS17UnityPushObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK16MSDKPushObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK16MSDKPushObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView18SetWebViewObserverEPNS0_19MSDKWebViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV20UnityWebViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView18WebViewRetObserverERKNS0_15InnerWebViewRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openUrlAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setWebViewPositionAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "getEncodeUrlAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView12GetEncodeUrlERKNS0_6StringE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "callJSAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openAmsCenterAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openGameDataAuthCenterAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "openDeleteAccountUrlAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "closeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKWebViewRet15innerRetConvertINS0_14MSDKRetAdapterENS0_15InnerWebViewRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK11MSDKWebView16WebViewOptNotifyEPNS0_19MSDKWebViewObserverEPNS0_14MSDKWebViewRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKWebViewRetD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK19MSDKWebViewObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityWebViewObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN20UnityWebViewObserver18OnWebViewOptNotifyERKN6GCloud4MSDK14MSDKWebViewRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_14MSDKWebViewRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_14MSDKWebViewRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_14MSDKWebViewRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK14MSDKWebViewRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI20UnityWebViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS20UnityWebViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK19MSDKWebViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK19MSDKWebViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView17SetPxViewObserverEPNS0_18MSDKPxViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTV19UnityPxViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK10MSDKPxView17PxViewRetObserverERKNS0_14InnerPxViewRetEPKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "createViewAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setPositionAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setSizeAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "addViewAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "loadUrlAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "setVisibilityAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "isVisibleAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "removeViewAdapter",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK13MSDKPxViewRet15innerRetConvertINS0_14MSDKRetAdapterENS0_14InnerPxViewRetEEEvRT_RKT0_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityPxViewObserverD0Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN19UnityPxViewObserver14OnPxViewNotifyERKN6GCloud4MSDK13MSDKPxViewRetE",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKUnityBridge14handleCallbackINS0_13MSDKPxViewRetEEEvRKT_i",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK18MSDKPxViewObserverD2Ev",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK15MSDKJsonManager6ToJsonINS0_13MSDKPxViewRetEEESsRKT_RKSs",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN6GCloud4MSDK14MSDKJsonWriter7convertINS0_13MSDKPxViewRetEEEvPKcRKT_",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK6GCloud4MSDK13MSDKPxViewRet11struct2JsonINS0_14MSDKJsonWriterEEEvRT_PKc",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTI19UnityPxViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTS19UnityPxViewObserver",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN6GCloud4MSDK18MSDKPxViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN6GCloud4MSDK18MSDKPxViewObserverE",
+      "binding": "STB_WEAK",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_edata",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_end",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__bss_start",
+      "binding": "STB_GLOBAL",
+      "type": "STT_NOTYPE",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PPv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv117__class_type_info20__do_find_public_srcEiPKvPKS0_S2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv117__class_type_infoD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv117__class_type_infoD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv117__class_type_infoD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PKvRNS0_15__upcast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv117__class_type_info10__do_catchEPKSt9type_infoPPvj",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv117__class_type_info12__do_dyncastEiNS0_10__sub_kindEPKS0_PKvS3_S5_RNS0_16__dyncast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN10__cxxabiv117__class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN10__cxxabiv117__class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_get_exception_ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_get_globals",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_end_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_call_unexpected",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_get_globals_fast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt18uncaught_exceptionv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_begin_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt10unexpectedv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_type_match",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv111__terminateEPFvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt13set_terminatePFvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv119__terminate_handlerE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt13get_terminatev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv112__unexpectedEPFvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt14set_unexpectedPFvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv120__unexpected_handlerE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt14get_unexpectedv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_free_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_throw",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt15get_new_handlerv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_allocate_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt9bad_alloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt9bad_alloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9bad_allocD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv120__si_class_type_infoD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv120__si_class_type_infoD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv120__si_class_type_infoD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv120__si_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv120__si_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv120__si_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN10__cxxabiv120__si_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN10__cxxabiv120__si_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN10__cxxabiv115__forced_unwindE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZdaPv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_Znaj",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__dynamic_cast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_bad_cast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt14__convert_to_vIeEvPKcRT_RSt12_Ios_IostateRKPi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt14__convert_to_vIfEvPKcRT_RSt12_Ios_IostateRKPi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt14__convert_to_vIdEvPKcRT_RSt12_Ios_IostateRKPi",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_pure_virtual",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9exceptionD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_guard_acquire",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_guard_release",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt9exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt13bad_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt13bad_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt13bad_exceptionD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt8bad_cast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt8bad_cast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8bad_castD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt10bad_typeid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt10bad_typeid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt10bad_typeidD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt9bad_alloc4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9bad_allocD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9bad_allocD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt9bad_alloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt8bad_cast4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8bad_castD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt8bad_castD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt8bad_cast",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt10bad_typeid4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt10bad_typeidD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt10bad_typeidD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt10bad_typeid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_allocate_dependent_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_free_dependent_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__gnu_end_cleanup",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN10__cxxabiv119__foreign_exceptionE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_bad_typeid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_throw_bad_array_new_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt20bad_array_new_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt20bad_array_new_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20bad_array_new_lengthD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_throw_bad_array_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt16bad_array_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTISt16bad_array_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt16bad_array_lengthD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9exceptionD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt13bad_exceptionD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt9exception4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt13bad_exception4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt9exceptionD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt13bad_exceptionD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv115__forced_unwindD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv115__forced_unwindD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv115__forced_unwindD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv119__foreign_exceptionD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv119__foreign_exceptionD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv119__foreign_exceptionD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt9exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt13bad_exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN10__cxxabiv115__forced_unwindE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN10__cxxabiv119__foreign_exceptionE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVSt9exception",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN10__cxxabiv115__forced_unwindE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN10__cxxabiv119__foreign_exceptionE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptr18_M_safe_bool_dummyEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC2EMS0_FvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC1EMS0_FvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptr9_M_addrefEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC2EPv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC1EPv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC2ERKS0_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrC1ERKS0_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptr10_M_releaseEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptrD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt15__exception_ptr13exception_ptr6_M_getEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptr4swapERS0_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptr13exception_ptraSERKS0_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt15__exception_ptr13exception_ptrntEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt15__exception_ptr13exception_ptrcvMS0_FvvEEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt15__exception_ptr13exception_ptr20__cxa_exception_typeEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptreqERKNS_13exception_ptrES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt15__exception_ptrneERKNS_13exception_ptrES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt17current_exceptionv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt17rethrow_exceptionNSt15__exception_ptr13exception_ptrE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN9__gnu_cxx27__verbose_terminate_handlerEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTVN9__gnu_cxx20recursive_init_errorE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN9__gnu_cxx20recursive_init_errorE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN9__gnu_cxx20recursive_init_errorD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN9__gnu_cxx20recursive_init_errorD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN9__gnu_cxx20recursive_init_errorD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN9__gnu_cxx20recursive_init_errorE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZSt15set_new_handlerPFvvE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_deleted_virtual",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv121__vmi_class_type_infoD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv121__vmi_class_type_infoD1Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZN10__cxxabiv121__vmi_class_type_infoD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv121__vmi_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv121__vmi_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNK10__cxxabiv121__vmi_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSN10__cxxabiv121__vmi_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTIN10__cxxabiv121__vmi_class_type_infoE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_current_exception_type",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_demangle",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt16bad_array_length4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt16bad_array_lengthD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt16bad_array_lengthD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt16bad_array_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNKSt20bad_array_new_length4whatEv",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20bad_array_new_lengthD2Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZNSt20bad_array_new_lengthD0Ev",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "_ZTSSt20bad_array_new_length",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__gcclibcxx_demangle_callback",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ]
+}

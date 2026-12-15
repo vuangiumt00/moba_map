@@ -1,0 +1,84 @@
+{
+  "library": "lib/armeabi-v7a/libencrypt.so",
+  "symbol_tables_found": [
+    ".dynsym"
+  ],
+  "import_count": 8,
+  "export_count": 4,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "malloc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "rand",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "free",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ],
+  "exports": [
+    {
+      "name": "Java_com_tencent_tme_net_encrypt_MinaNetworkEngine_native_1encrypt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "QtOicqEncrypt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Java_com_tencent_tme_net_encrypt_MinaNetworkEngine_native_1decrypt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "QtOicqDecrypt",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    }
+  ]
+}

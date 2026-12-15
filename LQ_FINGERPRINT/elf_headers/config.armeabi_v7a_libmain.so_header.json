@@ -1,0 +1,10 @@
+{
+  "file": "lib/armeabi-v7a/libmain.so",
+  "apk": "config.armeabi_v7a.apk",
+  "elf_class": 32,
+  "endianness": "little",
+  "machine": "EM_ARM",
+  "entry_point": "0x0",
+  "section_count": 23,
+  "program_header_count": 13
+}

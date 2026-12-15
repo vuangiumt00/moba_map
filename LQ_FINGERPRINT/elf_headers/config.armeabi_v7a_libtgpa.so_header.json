@@ -1,0 +1,10 @@
+{
+  "file": "lib/armeabi-v7a/libtgpa.so",
+  "apk": "config.armeabi_v7a.apk",
+  "elf_class": 32,
+  "endianness": "little",
+  "machine": "EM_ARM",
+  "entry_point": "0x57ea0",
+  "section_count": 27,
+  "program_header_count": 9
+}

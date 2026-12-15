@@ -1,0 +1,2653 @@
+{
+  "library": "lib/armeabi-v7a/lib_burst_generated.so",
+  "symbol_tables_found": [
+    ".dynsym",
+    ".symtab"
+  ],
+  "import_count": 4,
+  "export_count": 436,
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "__cxa_finalize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "__cxa_atexit",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    }
+  ],
+  "exports": [
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_trits_$__data_d1835e806ae98bc3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::scramble_map",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Mathematics.int3 Unity.Mathematics.int3::zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.ffbfa8f9468181ee01437772260f8c26",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MallocTracked_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32 Unity.Collections.AllocatorManager::FirstGlobalScratchpadAllocatorIndex",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Insert(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 width, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 height, Yarp.RectPacking.MaxRectsBinPack+FreeRectChoiceHeuristic, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null method, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 padding) -> Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.SplitFreeNode(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null freeNode, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null usedNode) -> System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Single UnityEngine.Mathf::Epsilon",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.d0b93ee7fcf5ddc862fb74c88f441fac",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.UnsafeQueue`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Free(Unity.Collections.UnsafeQueue`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null data) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.byte4[] Yarp.realtime_astc.texture_block_mode::rho_possible_result",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.d9f80c917ff2c0932a33512c28b630d8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::rightVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise/btq_count[] Yarp.realtime_astc.bise::btq_counts_$__data_f1ce708e75c87822",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.d4144f1165ceea83fae3ad98e36915e1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.xxHash3+Hash64Long_00000A67$BurstDirectCall, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret) -> System.UInt64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::GetPosition_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst_abort_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Burst.SharedStatic`1<Unity.Collections.AllocatorManager/Array32768`1<Unity.Collections.AllocatorManager/TableEntry>> Unity.Collections.AllocatorManager/SharedStatics/TableEntry::Ref",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::CULLED",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.texture_block_mode::weight_range_to_rho_index",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::forwardVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt16 Unity.Collections.AllocatorManager::NumGlobalScratchAllocators",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::quant_method_to_level_$__data_66817877d827a750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.ResizeExact<Unity.Collections.AllocatorManager+AllocatorHandle, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null>(Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+AllocatorHandle&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null allocator, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 newCapacity) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Burst.LowLevel.BurstCompilerService::GetOrCreateSharedMemory_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::TempJob",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccessArray::GetSortedTransformAccess_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::PARTIALLY_VISIBLE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::quant_method_to_level",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.memset.inline.ARMV7A_NEON32.i64",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.encode(Yarp.realtime_astc.bise+quant_method, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null quant_level, System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 character_count, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input_data, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 output_data, System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 bit_offset) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.1",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise/btq_count[] Yarp.realtime_astc.bise::btq_counts",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Jobs.LowLevel.Unsafe.JobsUtility::GetWorkStealingRange_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::oneVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::GetRotation_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.IntPtr System.IntPtr::Zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.bc77e56f72475bcb1ba0b4d16fff9cb4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.792c6641b1e7e842052c2e59a0c740e4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.ef1d7725f25e36552ec31e22050eb8e7",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.ResizeExact<Unity.Collections.AllocatorManager+AllocatorHandle, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null>(Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+AllocatorHandle&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null allocator, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 newCapacity) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_quints_$__data_4b15da6a9a5583dd",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.a49d1bf1dee7fae5dc72ac4f72601177",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.22ec91e5bc43e7e512fc53c9ce97a8e0",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt16 Unity.Collections.AllocatorManager::MaxNumGlobalAllocators",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.FindPositionForNewNodeContactPoint(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 width, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 height, System.Int32&, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 bestContactScore) -> Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.InsertNewFreeRectangle(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null newFreeRect) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::upVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.memcpy.inline.ARMV7A_NEON32.i64",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.b2f92778eea3d4fec2d417ae3253d035",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.47f51fcea1db3d8c6806b705b40b3226",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.808e8e7f94567b9f878889686ba14eb1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.eaad8b23af5b0c8b9985712fede84c06",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Invalid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32 Unity.Collections.AllocatorManager::GlobalAllocatorBaseIndex",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::color_uquant_to_scrambled_pquant_tables",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.symbolic_block, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.write_to_physical_block(Yarp.realtime_astc.symbolic_block*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 pcb, System.Byte, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 weight_unorm_range) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeStream, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Deallocate(Unity.Collections.LowLevel.Unsafe.UnsafeStream*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Quaternion::FromToRotation_Injected_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.57a01b00185c83d1eb43aeca89f29647",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.1ea13c7f7ea144ea32205d7ec317f39f",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccessArray::GetSortedToUserIndex_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.9975246c74658fd7484cbacbac1e33cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager+SlabAllocator, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Try(Unity.Collections.AllocatorManager+SlabAllocator*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+Block&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null block) -> System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.xxHash3, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.DefaultHashLongInternalLoop(System.UInt64*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 acc, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 isHash64) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::VISIBLE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::scramble_map_$__data_60e3debd4987ad82",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.xxHash3+Hash128Long_00000A6E$BurstDirectCall, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret, Unity.Mathematics.uint4&, Unity.Mathematics, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null result) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.8e5903df5608b81698ce21d2808fbcf4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.texture_block_mode::weight_range_to_rho_index_$__data_32a18c4c1dda678d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.realtime_astc.byte4[] Yarp.realtime_astc.texture_block_mode::rho_possible_result_$__data_834c96568b1face2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_quints",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_trits",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeUtility::FreeTracked_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::AudioKernel",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.03bb0bbe86ba419eda2df46b2e679c49",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.ArrayOfArrays`1[[System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.LockfreeAdd(Unity.Collections.ArrayOfArrays`1[[System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 t) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.feed54fc5b78992fec17cb567fdaad9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.ShadowCullingUtilities, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.TestFrustumAABB(UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane0, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane1, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane2, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane3, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane4, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane5, UnityEngine.Bounds&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null bounds) -> System.Byte, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Jobs.LowLevel.Unsafe.JobsUtility::get_ThreadIndexCount_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.PlaceRect(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null node) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Mathematics.float4 Unity.Mathematics.float4::zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Temp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.string.89b95f9e7884157db7c89dcfd947be64",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.PruneFreeList(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Persistent",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::color_uquant_to_scrambled_pquant_tables_$__data_ffebe57b6ee0902e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.externals.93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::None",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::SetPositionAndRotation_Internal_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".dynsym"
+    },
+    {
+      "name": "Unity.Collections.RewindableAllocator, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Try(Unity.Collections.RewindableAllocator*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+Block&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null block) -> System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "burst.initialize.statics.d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".dynsym"
+    },
+    {
+      "name": "8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.808e8e7f94567b9f878889686ba14eb1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst_abort_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.8c2be93e18276203cbd918daa2748a10",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Jobs.LowLevel.Unsafe.JobsUtility::GetWorkStealingRange_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.bc77e56f72475bcb1ba0b4d16fff9cb4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.2e25bb11b1f28d03df4a587d307a1862",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.xxHash3+Hash64Long_00000A67$BurstDirectCall, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret) -> System.UInt64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.93df17b7366cd622dfa5ea2d3c75cf0b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.xxHash3, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.DefaultHashLongInternalLoop(System.UInt64*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 acc, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 isHash64) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.memcpy.inline.ARMV7A_NEON32.i64",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.ShadowCullingUtilities, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.TestFrustumAABB(UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane0, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane1, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane2, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane3, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane4, UnityEngine.Plane&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null plane5, UnityEngine.Bounds&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null bounds) -> System.Byte, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.9a3f9b572fc106235dbfa62e208704c5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.742b9ab1bc1447267d47d3f600d7ff7e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "d4c2ed347c5d2f31621c3e8072410ad9",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeUtility::FreeTracked_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Burst.SharedStatic`1<Unity.Collections.AllocatorManager/Array32768`1<Unity.Collections.AllocatorManager/TableEntry>> Unity.Collections.AllocatorManager/SharedStatics/TableEntry::Ref",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Invalid",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.1ea13c7f7ea144ea32205d7ec317f39f",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.d0b93ee7fcf5ddc862fb74c88f441fac",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.8e5903df5608b81698ce21d2808fbcf4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Jobs.LowLevel.Unsafe.JobsUtility::get_ThreadIndexCount_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.ffbfa8f9468181ee01437772260f8c26",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MallocTracked_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.22ec91e5bc43e7e512fc53c9ce97a8e0",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.57a01b00185c83d1eb43aeca89f29647",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Burst.LowLevel.BurstCompilerService::GetOrCreateSharedMemory_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.9ec4cbd609d0ce32be9a43e477fa08be",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::None",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::TempJob",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Persistent",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::AudioKernel",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager/AllocatorHandle Unity.Collections.AllocatorManager::Temp",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt16 Unity.Collections.AllocatorManager::NumGlobalScratchAllocators",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32 Unity.Collections.AllocatorManager::GlobalAllocatorBaseIndex",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt16 Unity.Collections.AllocatorManager::MaxNumGlobalAllocators",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32 Unity.Collections.AllocatorManager::FirstGlobalScratchpadAllocatorIndex",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.4a1dc7df3f09b836e86a41d0d8fb4229",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.36a800eeeae3c643da5520fa383c8c70",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.baf840f8150b604b0fd300ceb19dd50e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "da352d92cabf024fc9986011d52a4537",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.memset.inline.ARMV7A_NEON32.i64",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.164a9957f2c75e5d4b481d1ceff90393",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "d80d424acb95f65fb0ba667993d83662",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.symbolic_block, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.write_to_physical_block(Yarp.realtime_astc.symbolic_block*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 pcb, System.Byte, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 weight_unorm_range) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.encode(Yarp.realtime_astc.bise+quant_method, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null quant_level, System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 character_count, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input_data, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 output_data, System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 bit_offset) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.1",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise/btq_count[] Yarp.realtime_astc.bise::btq_counts_$__data_f1ce708e75c87822",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_trits_$__data_d1835e806ae98bc3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_quints_$__data_4b15da6a9a5583dd",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::quant_method_to_level_$__data_66817877d827a750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::color_uquant_to_scrambled_pquant_tables_$__data_ffebe57b6ee0902e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::scramble_map_$__data_60e3debd4987ad82",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.texture_block_mode::weight_range_to_rho_index_$__data_32a18c4c1dda678d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.byte4[] Yarp.realtime_astc.texture_block_mode::rho_possible_result_$__data_834c96568b1face2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "f17fa8d7fb56bb603b05d420e8a6843b",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeStream, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Deallocate(Unity.Collections.LowLevel.Unsafe.UnsafeStream*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.1d663b8d3110406501ef71e24cbc8c20",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccessArray::GetSortedToUserIndex_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccessArray::GetSortedTransformAccess_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::GetPosition_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::GetRotation_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.a49d1bf1dee7fae5dc72ac4f72601177",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.d9f80c917ff2c0932a33512c28b630d8",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.b2f92778eea3d4fec2d417ae3253d035",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.d4144f1165ceea83fae3ad98e36915e1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.b7e86a180a513d676b7a67c86ea97101",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.59142aef52ef9b6ab273da58974494a1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.UnsafeQueue`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Free(Unity.Collections.UnsafeQueue`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null data) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.68a8ea65a4f1ea752d1138be3be73a9a",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.03bb0bbe86ba419eda2df46b2e679c49",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Jobs.TransformAccess::SetPositionAndRotation_Internal_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.792c6641b1e7e842052c2e59a0c740e4",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.b92083211b392f7b92d4e18b4348b3df",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.34a51100df797c7b578e56edc4335696",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.47f51fcea1db3d8c6806b705b40b3226",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.027d1c28103a1381ae64161c5340b997",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "f7daf29273ab2f86d86c27c3a1d6eeb5",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.xxHash3+Hash128Long_00000A6E$BurstDirectCall, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 input, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 dest, System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 length, System.Byte*, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 secret, Unity.Mathematics.uint4&, Unity.Mathematics, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null result) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.428d454056b9288c93f4435d6e6f7fda",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.9975246c74658fd7484cbacbac1e33cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Quaternion::FromToRotation_Injected_Ptr",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "ed7d91efb0a9679521dd192546e375ab",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "cf20d690c33ab495d44c548cd6a31428",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.RewindableAllocator, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Try(Unity.Collections.RewindableAllocator*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+Block&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null block) -> System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.9158ad0c7b1f439e6e4b8e153f6320c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.ef1d7725f25e36552ec31e22050eb8e7",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.b223785fcbdbe4a27e2d3722e3db36c3",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.b7f64abd98328aa394821d327a414750",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.AllocatorManager+SlabAllocator, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Try(Unity.Collections.AllocatorManager+SlabAllocator*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+Block&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null block) -> System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.2434a4c10d01dbab5e7438b2b580d1d1",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.478bf3abafa12cba2083fb45bca79b9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "cd6864adedf8b0bba3f7d1c89554f9c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.feed54fc5b78992fec17cb567fdaad9c",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.760037f9e4b42ec56ef1759249aa8afe",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.660453e77e7446c547511a17e62a4458",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.959783104064e8c81fba5d33d94ead01",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.4764b7e14cb6aedee4b8e7bbce9d5c0e",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.ArrayOfArrays`1[[System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.LockfreeAdd(Unity.Collections.ArrayOfArrays`1[[System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 t) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.07fd39dcd121e0de66cd5435146dd2c2",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "d7616755ee978ddfa764d9c22491ef05",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.ResizeExact<Unity.Collections.AllocatorManager+AllocatorHandle, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null>(Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+AllocatorHandle&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null allocator, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 newCapacity) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "ca60ab232d19a9f4380a530fa0d222cf",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.276b96e48754d7f5ba865bd7f5b37c11",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Insert(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 width, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 height, Yarp.RectPacking.MaxRectsBinPack+FreeRectChoiceHeuristic, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null method, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 padding) -> Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.5eb46b58497bc4f6a0d65f96745775cc",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.ResizeExact<Unity.Collections.AllocatorManager+AllocatorHandle, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null>(Unity.Collections.LowLevel.Unsafe.UnsafeList`1[[Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]*, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Unity.Collections.AllocatorManager+AllocatorHandle&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null allocator, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 newCapacity) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_10e1041d047b891a5f8717d613089899 from Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.FindPositionForNewNodeContactPoint(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 width, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 height, System.Int32&, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 bestContactScore) -> Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.PlaceRect(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null node) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.InsertNewFreeRectangle(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null newFreeRect) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.89b95f9e7884157db7c89dcfd947be64",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.string.eaad8b23af5b0c8b9985712fede84c06",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.SplitFreeNode(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null freeNode, Yarp.RectPacking.Rect, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null usedNode) -> System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.RectPacking.MaxRectsBinPack, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.PruneFreeList(Yarp.RectPacking.MaxRectsBinPack*, Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_5320836683074dda1eea382a3df7a501 from Yarp.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "binding": "STB_WEAK",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.89425a97f3f500fa810ad03f0c382542",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.externals.b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize.statics.b78f808503c8b5fe97a83e833bd5871d",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::CULLED",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::PARTIALLY_VISIBLE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte Yarp.ShadowCullingUtilities::VISIBLE",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::color_uquant_to_scrambled_pquant_tables",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_quints",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.bise::integer_of_trits",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Byte[] Yarp.realtime_astc.texture_block_mode::weight_range_to_rho_index",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.IntPtr System.IntPtr::Zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.Single UnityEngine.Mathf::Epsilon",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::quant_method_to_level",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "System.UInt32[] Yarp.realtime_astc.bise::scramble_map",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Mathematics.float4 Unity.Mathematics.float4::zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Unity.Mathematics.int3 Unity.Mathematics.int3::zero",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::forwardVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::oneVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::rightVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "UnityEngine.Vector3 UnityEngine.Vector3::upVector",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.bise/btq_count[] Yarp.realtime_astc.bise::btq_counts",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "Yarp.realtime_astc.byte4[] Yarp.realtime_astc.texture_block_mode::rho_possible_result",
+      "binding": "STB_GLOBAL",
+      "type": "STT_OBJECT",
+      "table": ".symtab"
+    },
+    {
+      "name": "burst.initialize",
+      "binding": "STB_GLOBAL",
+      "type": "STT_FUNC",
+      "table": ".symtab"
+    }
+  ]
+}
