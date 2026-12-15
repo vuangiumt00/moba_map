@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Allowlisted GitHub <-> Colab analysis worker. Python 3.10+."""
+from __future__ import annotations
+import base64, hashlib, json, os, struct, sys, time, traceback
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+
+OWNER = "vuangiumt00"
+REPO = "moba_map"
+BRANCH = "main"
+API = f"https://api.github.com/repos/{OWNER}/{REPO}/contents"
+TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
+POLL_SECONDS = int(os.environ.get("POLL_SECONDS", "45"))
+MAX_CYCLES = int(os.environ.get("MAX_CYCLES", "0"))  # 0 = run until interrupted
+DEFAULT_SO = Path("/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so")
+
+if not TOKEN:
+    raise SystemExit("Missing GITHUB_TOKEN. Add it to Colab Secrets and restart this cell.")
+
+def api(path: str, method: str = "GET", payload: dict | None = None):
+    data = json.dumps(payload).encode() if payload is not None else None
+    req = Request(f"{API}/{path}?ref={BRANCH}" if method == "GET" else f"{API}/{path}",
+                  data=data, method=method, headers={
+                      "Authorization": f"Bearer {TOKEN}",
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "Content-Type": "application/json",
+                      "User-Agent": "moba-map-colab-worker"
+                  })
+    try:
+        with urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode())
+    except HTTPError as e:
+        body = e.read().decode(errors="replace")
+        raise RuntimeError(f"GitHub API {e.code}: {body[:1000]}") from e
+
+def get_text(path: str):
+    obj = api(path)
+    return base64.b64decode(obj["content"]).decode("utf-8"), obj["sha"]
+
+def put_text(path: str, content: str, message: str, sha: str | None = None):
+    payload = {"message": message, "content": base64.b64encode(content.encode()).decode(), "branch": BRANCH}
+    if sha:
+        payload["sha"] = sha
+    return api(path, "PUT", payload)
+
+def va_to_offset(data: bytes, va: int) -> int:
+    if len(data) < 52 or data[:4] != b"\x7fELF":
+        raise ValueError("Input is not an ELF file")
+    if data[4] != 1 or data[5] != 1:
+        raise ValueError("Expected ELF32 little-endian")
+    e_phoff = struct.unpack_from("<I", data, 28)[0]
+    e_phentsize, e_phnum = struct.unpack_from("<HH", data, 42)
+    for i in range(e_phnum):
+        off = e_phoff + i * e_phentsize
+        p_type, p_offset, p_vaddr, _, p_filesz, _, _, _ = struct.unpack_from("<IIIIIIII", data, off)
+        if p_type == 1 and p_vaddr <= va < p_vaddr + p_filesz:
+            return p_offset + va - p_vaddr
+    raise ValueError(f"VA 0x{va:X} is not inside a file-backed PT_LOAD")
+
+def inspect_elf_va(job: dict) -> dict:
+    path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
+    va = int(str(job.get("va", "0xCEC98")), 0)
+    if not path.is_file():
+        raise FileNotFoundError(f"ELF not found: {path}")
+    data = path.read_bytes()
+    off = va_to_offset(data, va)
+    raw = data[off:off+32]
+    if len(raw) < 4:
+        raise ValueError("Not enough bytes at target VA")
+    word = struct.unpack_from("<I", data, off)[0]
+    target = word & ~1
+    return {
+        "task": "inspect_elf_va", "file": str(path), "size": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "elf_class": "ELF32", "endianness": "little",
+        "va": f"0x{va:08X}", "file_offset": f"0x{off:X}",
+        "bytes_32": raw.hex(" "), "u32_le": f"0x{word:08X}",
+        "thumb_bit": bool(word & 1), "candidate_target": f"0x{target:08X}",
+        "note": "Candidate pointer only; validate target mapping and ARM/Thumb state before disassembly."
+    }
+
+HANDLERS = {"inspect_elf_va": inspect_elf_va}
+
+def main():
+    print(f"[worker] repo={OWNER}/{REPO} branch={BRANCH} poll={POLL_SECONDS}s")
+    print(f"[worker] binary={os.environ.get('LQ_SO_PATH', str(DEFAULT_SO))}")
+    cycles = 0
+    while MAX_CYCLES == 0 or cycles < MAX_CYCLES:
+        cycles += 1
+        try:
+            raw, job_sha = get_text("controller/job.json")
+            job = json.loads(raw)
+            if job.get("status") == "pending":
+                job_id = str(job.get("id", "")).strip()
+                task = str(job.get("task", "")).strip()
+                if not job_id or task not in HANDLERS:
+                    raise ValueError(f"Invalid job id/task: {job_id!r}/{task!r}")
+                print(f"[worker] running job={job_id} task={task}")
+                try:
+                    result = {"job_id": job_id, "status": "success", "result": HANDLERS[task](job)}
+                except Exception as e:
+                    result = {"job_id": job_id, "status": "error", "error": repr(e),
+                              "traceback": traceback.format_exc()[-12000:]}
+                result_text = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
+                put_text(f"results/{job_id}.json", result_text, f"worker: result {job_id}")
+                job["status"] = "done" if result["status"] == "success" else "error"
+                job["result_path"] = f"results/{job_id}.json"
+                job["completed_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+                put_text("controller/job.json", json.dumps(job, indent=2) + "\n",
+                         f"worker: mark {job_id} {job['status']}", job_sha)
+                print(f"[worker] completed {job_id}: {result['status']}")
+            else:
+                print(f"[worker] idle; job status={job.get('status')!r}")
+        except KeyboardInterrupt:
+            print("\n[worker] stopped by user")
+            break
+        except Exception as e:
+            print(f"[worker] cycle error: {e}", file=sys.stderr)
+        if MAX_CYCLES == 0 or cycles < MAX_CYCLES:
+            time.sleep(POLL_SECONDS)
+
+if __name__ == "__main__":
+    main()
