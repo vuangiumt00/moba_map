@@ -1,4 +1,0 @@
-ELF Header for libtgpa.so
-Machine: armeabi-v7a
-Size: 1154128 bytes
-Magic: 7F454C46010101000000000000000000

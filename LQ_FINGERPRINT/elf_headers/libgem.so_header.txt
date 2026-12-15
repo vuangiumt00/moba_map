@@ -1,4 +1,0 @@
-ELF Header for libgem.so
-Machine: armeabi-v7a
-Size: 111196 bytes
-Magic: 7F454C46010101000000000000000000

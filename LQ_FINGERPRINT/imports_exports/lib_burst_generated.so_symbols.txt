@@ -1,3 +1,0 @@
-Symbols for lib_burst_generated.so
-il2cpp_init
-il2cpp_domain_get
