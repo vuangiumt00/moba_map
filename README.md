@@ -1162,3 +1162,40 @@ Results are committed to `results/<job-id>.json`; the queue file changes to `don
 - The worker has an allowlist of task handlers. It does not execute shell commands or Python supplied by GitHub.
 - Colab must remain connected and the worker cell must remain running. Colab can still disconnect or reset its runtime.
 - The worker currently processes one queue item at a time and writes compact JSON results. Large binaries/logs stay in Drive; only summaries go to GitHub.
+
+---
+
+## Colab reliability upgrade (2026-12-16)
+
+The worker now has bounded retry for transient GitHub/network failures, idempotent result writes (so a result already committed before a runtime reset is not duplicated), and best-effort heartbeat/checkpoint files on Drive.
+
+### One-cell START
+
+Keep `GITHUB_TOKEN` in Colab **Secrets** (Contents: Read and write for this repository). Do not hard-code it.
+
+Run this single cell in the notebook:
+
+```python
+from google.colab import drive, userdata
+import os, urllib.request, runpy
+drive.mount("/content/drive")
+os.environ["GITHUB_TOKEN"] = userdata.get("GITHUB_TOKEN")
+url = "https://raw.githubusercontent.com/vuangiumt00/moba_map/main/controller/colab_bootstrap.py"
+path = "/content/moba_map_bootstrap.py"
+urllib.request.urlretrieve(url, path)
+runpy.run_path(path, run_name="__main__")
+```
+
+The bootstrap validates the Drive mount, downloads and syntax-checks the latest worker, then starts polling. Stop it with the notebook interrupt button. After a runtime reset, reconnect and run the same START cell; the worker and its code are fetched again, while analysis files and checkpoint records on Drive remain.
+
+### Recovery state
+
+- Drive state directory: `MyDrive/LQ_ANALYSIS/WORK/MOBA_MAP_STATE/`
+- `heartbeat.json`: last worker poll heartbeat.
+- `checkpoint.json`: last completed job and result reference.
+- GitHub `controller/job.json` remains the queue source of truth.
+- GitHub `results/<job-id>.json` remains the durable result record.
+
+### Runtime constraints
+
+This improves recovery; it does **not** keep a Colab Free runtime alive after Google reclaims it. A runtime reset still requires reconnecting and rerunning START. Tasks are retried from their pending queue item; long-running task handlers must be split into smaller resumable stages before they can resume mid-task.
