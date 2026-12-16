@@ -29,13 +29,13 @@ class WorkerTests(unittest.TestCase):
             W["va_to_offset"](bytes(data), 0x1000)
 
     def test_claim_job_uses_sha_conditional_write(self):
-        original = W["put_text"]
+        original = W["claim_job"].__globals__["put_text"]
         seen = {}
         try:
             def fake_put(path, content, message, sha):
                 seen.update(path=path, content=content, sha=sha)
                 return {"content": {"sha": "new-blob"}}
-            W["put_text"] = fake_put
+            W["claim_job"].__globals__["put_text"] = fake_put
             job = {"id": "unit-1", "task": "inspect_elf_va", "status": "pending"}
             claimed, result_sha = W["claim_job"](job, "old-blob")
             self.assertEqual(seen["path"], "controller/job.json")
@@ -44,20 +44,20 @@ class WorkerTests(unittest.TestCase):
             self.assertEqual(result_sha, "new-blob")
             self.assertGreater(claimed["lease_until"], 0)
         finally:
-            W["put_text"] = original
+            W["claim_job"].__globals__["put_text"] = original
 
     def test_live_lease_is_not_stolen(self):
         job = {"id": "unit-2", "status": "processing", "lease_until": 4102444800}
         self.assertIsNone(W["claim_job"](job, "sha"))
 
     def test_existing_result_is_reused(self):
-        original = W["get_text"]
+        original = W["load_existing_result"].__globals__["get_text"]
         try:
-            W["get_text"] = lambda path: ('{"job_id":"unit-3","status":"success","result":{"ok":true}}', "sha")
+            W["load_existing_result"].__globals__["get_text"] = lambda path: ('{"job_id":"unit-3","status":"success","result":{"ok":true}}', "sha")
             result = W["load_existing_result"]("unit-3")
             self.assertEqual(result["result"]["ok"], True)
         finally:
-            W["get_text"] = original
+            W["load_existing_result"].__globals__["get_text"] = original
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
