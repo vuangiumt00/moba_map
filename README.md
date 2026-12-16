@@ -1199,3 +1199,12 @@ The bootstrap validates the Drive mount, downloads and syntax-checks the latest 
 ### Runtime constraints
 
 This improves recovery; it does **not** keep a Colab Free runtime alive after Google reclaims it. A runtime reset still requires reconnecting and rerunning START. Tasks are retried from their pending queue item; long-running task handlers must be split into smaller resumable stages before they can resume mid-task.
+
+### Worker concurrency and crash recovery (2026-12-16)
+
+- Jobs are claimed by changing `controller/job.json` from `pending` to `processing` with the previously-read Git blob SHA. GitHub accepts only one competing conditional update, preventing two workers from claiming the same revision.
+- A processing job has a renewable-by-reclaim lease (`JOB_LEASE_SECONDS`, default 3600). If Colab disappears, another START can reclaim it after the lease expires.
+- Before executing a reclaimed job, the worker checks `results/<job-id>.json`. A valid durable result is reused rather than computed again.
+- Regression tests: run `python controller/test_worker.py` from the repository root. The tests use only Python standard library and do not access GitHub or Drive.
+
+Current automated tests cover ELF32 VA-to-file-offset mapping, unmapped VA rejection, conditional job claims, active-lease protection, and result reuse. They do not replace an end-to-end test against the user's mounted Drive and real binary.
