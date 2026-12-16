@@ -21,7 +21,7 @@ class WorkerTests(unittest.TestCase):
 
     def test_va_to_offset_rejects_out_of_bounds_program_header_table(self):
         data = bytearray(64)
-        data[:4] = b"\\x7fELF"
+        data[:4] = b"\x7fELF"
         data[4], data[5] = 1, 1
         struct.pack_into("<I", data, 28, 60)
         struct.pack_into("<HH", data, 42, 32, 1)
@@ -30,7 +30,7 @@ class WorkerTests(unittest.TestCase):
 
     def test_va_to_offset_rejects_out_of_bounds_segment(self):
         data = bytearray(0x80)
-        data[:4] = b"\\x7fELF"
+        data[:4] = b"\x7fELF"
         data[4], data[5] = 1, 1
         struct.pack_into("<I", data, 28, 52)
         struct.pack_into("<HH", data, 42, 32, 1)
