@@ -1167,7 +1167,7 @@ Results are committed to `results/<job-id>.json`; the queue file changes to `don
 
 ## Colab reliability upgrade (2026-12-16)
 
-The worker now has bounded retry for transient GitHub/network failures, idempotent result writes (so a result already committed before a runtime reset is not duplicated), and best-effort heartbeat/checkpoint files on Drive.
+The worker now has bounded retry for transient GitHub/network failures, idempotent result writes, best-effort heartbeat/checkpoint files on Drive, queue validation before claiming, and read-after-write reconciliation when a claim PUT has an ambiguous network outcome.
 
 ### One-cell START
 
@@ -1205,6 +1205,8 @@ This improves recovery; it does **not** keep a Colab Free runtime alive after Go
 - Jobs are claimed by changing `controller/job.json` from `pending` to `processing` with the previously-read Git blob SHA. GitHub accepts only one competing conditional update, preventing two workers from claiming the same revision.
 - A processing job has a renewable-by-reclaim lease (`JOB_LEASE_SECONDS`, default 3600). If Colab disappears, another START can reclaim it after the lease expires.
 - Before executing a reclaimed job, the worker checks `results/<job-id>.json`. A valid durable result is reused rather than computed again.
+- Invalid job IDs (including path separators/traversal) and unsupported task names are rejected before claiming, so they cannot leave a bad queue item leased for an hour.
+- If GitHub commits a claim but the response is lost, the worker reads the queue back and confirms ownership instead of unnecessarily waiting for lease expiry.
 - Regression tests: run `python controller/test_worker.py` from the repository root. The tests use only Python standard library and do not access GitHub or Drive.
 
-Current automated tests cover ELF32 VA-to-file-offset mapping, unmapped VA rejection, conditional job claims, active-lease protection, and result reuse. They do not replace an end-to-end test against the user's mounted Drive and real binary.
+Current automated tests cover ELF32 VA-to-file-offset mapping, unmapped VA rejection, conditional claims, active-lease protection, stale-lease reclaim, invalid-job rejection, competing claims, ambiguous network outcomes, and durable result reuse. Latest Colab regression run: **9/9 PASS**, and both Python files pass `py_compile`. This is an offline regression test, not an end-to-end test against the user's mounted Drive and real binary.
