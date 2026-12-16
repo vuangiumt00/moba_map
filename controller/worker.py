@@ -92,6 +92,157 @@ def va_to_offset(data: bytes, va: int) -> int:
             return p_offset + va - p_vaddr
     raise ValueError(f"VA 0x{va:X} is not inside a file-backed PT_LOAD")
 
+
+def parse_elf32(data: bytes) -> dict:
+    """Parse bounded ELF32 little-endian headers, PT_LOADs, sections and symbols."""
+    if len(data) < 52 or data[:4] != b"\x7fELF":
+        raise ValueError("Input is not a complete ELF header")
+    if data[4] != 1 or data[5] != 1:
+        raise ValueError("Expected ELF32 little-endian")
+    e_type, e_machine = struct.unpack_from("<HH", data, 16)
+    e_entry, e_phoff, e_shoff, e_flags = struct.unpack_from("<IIII", data, 24)
+    e_ehsize, e_phentsize, e_phnum, e_shentsize, e_shnum, e_shstrndx = struct.unpack_from("<HHHHHH", data, 40)
+    if e_ehsize < 52:
+        raise ValueError("Invalid ELF header size")
+    if e_phnum and e_phentsize < 32:
+        raise ValueError("Invalid ELF program-header entry size")
+    if e_shnum and e_shentsize < 40:
+        raise ValueError("Invalid ELF section-header entry size")
+
+    def checked_table(offset: int, count: int, stride: int, minimum: int, label: str):
+        if count == 0:
+            return
+        if stride < minimum or offset > len(data) or count > (len(data) - offset) // stride:
+            raise ValueError(f"ELF {label} table is out of bounds")
+
+    checked_table(e_phoff, e_phnum, e_phentsize, 32, "program-header")
+    checked_table(e_shoff, e_shnum, e_shentsize, 40, "section-header")
+
+    phdrs = []
+    for i in range(e_phnum):
+        p = e_phoff + i * e_phentsize
+        p_type, p_offset, p_vaddr, p_paddr, p_filesz, p_memsz, p_flags, p_align = struct.unpack_from("<IIIIIIII", data, p)
+        if p_type == 1 and (p_offset > len(data) or p_filesz > len(data) - p_offset):
+            raise ValueError(f"PT_LOAD[{i}] file range is out of bounds")
+        phdrs.append({"type": p_type, "offset": p_offset, "vaddr": p_vaddr,
+                      "filesz": p_filesz, "memsz": p_memsz, "flags": p_flags,
+                      "align": p_align})
+
+    sections = []
+    for i in range(e_shnum):
+        p = e_shoff + i * e_shentsize
+        name, stype, flags, addr, off, size, link, info, align, entsize = struct.unpack_from("<IIIIIIIIII", data, p)
+        if stype != 8 and size and (off > len(data) or size > len(data) - off):
+            raise ValueError(f"section[{i}] file range is out of bounds")
+        sections.append({"index": i, "name_offset": name, "type": stype, "flags": flags,
+                         "addr": addr, "offset": off, "size": size, "link": link,
+                         "info": info, "align": align, "entsize": entsize})
+
+    if sections and e_shstrndx != 0:
+        if e_shstrndx >= len(sections):
+            raise ValueError("ELF section-name string-table index is invalid")
+        shstr = sections[e_shstrndx]
+        if shstr["type"] == 8:
+            raise ValueError("ELF section-name string table cannot be NOBITS")
+        names = data[shstr["offset"]:shstr["offset"] + shstr["size"]]
+        for sec in sections:
+            n = sec["name_offset"]
+            if n < len(names):
+                end = names.find(b"\0", n)
+                if end < 0:
+                    end = len(names)
+                sec["name"] = names[n:end].decode("utf-8", "replace")
+            else:
+                sec["name"] = ""
+    else:
+        for sec in sections:
+            sec["name"] = ""
+
+    symbols = []
+    for sec in sections:
+        if sec["type"] not in (2, 11):  # SYMTAB / DYNSYM
+            continue
+        stride = sec["entsize"] or 16
+        if stride < 16 or sec["size"] % stride:
+            raise ValueError(f"symbol table {sec['name']!r} has invalid entry size")
+        if sec["link"] >= len(sections):
+            raise ValueError(f"symbol table {sec['name']!r} has invalid string-table link")
+        strsec = sections[sec["link"]]
+        if strsec["type"] == 8:
+            raise ValueError("symbol string table cannot be NOBITS")
+        strings = data[strsec["offset"]:strsec["offset"] + strsec["size"]]
+        for pos in range(sec["offset"], sec["offset"] + sec["size"], stride):
+            st_name, st_value, st_size, st_info, st_other, st_shndx = struct.unpack_from("<IIIBBH", data, pos)
+            if st_name < len(strings):
+                end = strings.find(b"\0", st_name)
+                if end < 0:
+                    end = len(strings)
+                name = strings[st_name:end].decode("utf-8", "replace")
+            else:
+                name = ""
+            symbols.append({"table": sec["name"], "index": (pos - sec["offset"]) // stride,
+                            "name": name, "value": st_value, "size": st_size,
+                            "bind": st_info >> 4, "type": st_info & 0xF,
+                            "visibility": st_other & 3, "shndx": st_shndx})
+
+    relocations = []
+    for sec in sections:
+        if sec["type"] not in (4, 9):  # RELA / REL
+            continue
+        minimum = 12 if sec["type"] == 4 else 8
+        stride = sec["entsize"] or minimum
+        if stride < minimum or sec["size"] % stride:
+            raise ValueError(f"relocation section {sec['name']!r} has invalid entry size")
+        for pos in range(sec["offset"], sec["offset"] + sec["size"], stride):
+            r_offset, r_info = struct.unpack_from("<II", data, pos)
+            addend = struct.unpack_from("<i", data, pos + 8)[0] if sec["type"] == 4 else None
+            relocations.append({"section": sec["name"], "offset": r_offset,
+                                "symbol_index": r_info >> 8, "type": r_info & 0xFF,
+                                "addend": addend})
+
+    return {"type": e_type, "machine": e_machine, "entry": e_entry, "flags": e_flags,
+            "program_headers": phdrs, "sections": sections,
+            "symbols": symbols, "relocations": relocations}
+
+
+def inspect_elf_inventory(job: dict) -> dict:
+    path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
+    if not path.is_file():
+        raise FileNotFoundError(f"ELF not found: {path}")
+    data = path.read_bytes()
+    parsed = parse_elf32(data)
+    loads = [p for p in parsed["program_headers"] if p["type"] == 1]
+    dynsyms = [s for s in parsed["symbols"] if s["table"] == ".dynsym"]
+    if not dynsyms:
+        dynsyms = [s for s in parsed["symbols"] if "dynsym" in s["table"]]
+    reloc_summary = {}
+    for r in parsed["relocations"]:
+        reloc_summary[r["section"]] = reloc_summary.get(r["section"], 0) + 1
+    return {
+        "task": "inspect_elf_inventory", "file": str(path), "size": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "elf_class": "ELF32", "endianness": "little",
+        "type": parsed["type"], "machine": parsed["machine"],
+        "entry": f"0x{parsed['entry']:08X}", "flags": f"0x{parsed['flags']:08X}",
+        "load_segments": [
+            {"index": i, "vaddr": f"0x{p['vaddr']:08X}",
+             "file_offset": f"0x{p['offset']:X}", "file_size": p["filesz"],
+             "memory_size": p["memsz"], "flags": p["flags"], "align": p["align"]}
+            for i, p in enumerate(loads)
+        ],
+        "sections": [
+            {"index": x["index"], "name": x["name"], "type": x["type"],
+             "address": f"0x{x['addr']:08X}", "offset": f"0x{x['offset']:X}",
+             "size": x["size"], "entry_size": x["entsize"]}
+            for x in parsed["sections"]
+        ],
+        "dynamic_symbols": dynsyms[:2000],
+        "dynamic_symbol_count": len(dynsyms),
+        "relocation_counts": reloc_summary,
+        "relocation_count": len(parsed["relocations"]),
+        "note": "ELF32 little-endian section-based inventory. Stripped binaries without section headers may require PT_DYNAMIC parsing."
+    }
+
 def inspect_elf_va(job: dict) -> dict:
     path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
     va = int(str(job.get("va", "0xCEC98")), 0)
@@ -205,7 +356,7 @@ def inspect_reloc_xrefs(job: dict) -> dict:
         "note": "Raw 32-bit literal matches only; does not detect ARM/Thumb PC-relative, ADR, MOVW/MOVT, or computed references."
     }
 
-HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs}
+HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs, "inspect_elf_inventory": inspect_elf_inventory}
 
 def persist_runtime_state(job_id: str, status: str, detail: str = ""):
     """Best-effort durable heartbeat/checkpoint; Drive survives Colab runtime resets."""
