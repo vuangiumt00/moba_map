@@ -50,6 +50,59 @@ class WorkerTests(unittest.TestCase):
         job = {"id": "unit-2", "status": "processing", "lease_until": 4102444800}
         self.assertIsNone(W["claim_job"](job, "sha"))
 
+    def test_invalid_job_is_rejected_before_claim_write(self):
+        original = W["claim_job"].__globals__["put_text"]
+        try:
+            def forbidden(*args, **kwargs):
+                raise AssertionError("invalid job must not be written")
+            W["claim_job"].__globals__["put_text"] = forbidden
+            with self.assertRaises(ValueError):
+                W["claim_job"]({"id": "../escape", "task": "inspect_elf_va", "status": "pending"}, "sha")
+            with self.assertRaises(ValueError):
+                W["claim_job"]({"id": "bad-task", "task": "exec", "status": "pending"}, "sha")
+        finally:
+            W["claim_job"].__globals__["put_text"] = original
+
+    def test_expired_lease_can_be_reclaimed(self):
+        original = W["claim_job"].__globals__["put_text"]
+        try:
+            W["claim_job"].__globals__["put_text"] = lambda *a, **k: {"content": {"sha": "new"}}
+            job = {"id": "stale-1", "task": "inspect_elf_va", "status": "processing", "lease_until": 1}
+            claimed, _ = W["claim_job"](job, "old")
+            self.assertEqual(claimed["status"], "processing")
+            self.assertNotEqual(claimed.get("worker_id"), job.get("worker_id"))
+        finally:
+            W["claim_job"].__globals__["put_text"] = original
+
+    def test_ambiguous_claim_is_reconciled_after_readback(self):
+        g = W["claim_job"].__globals__
+        old_put, old_get = g["put_text"], g["get_text"]
+        captured = {}
+        try:
+            def uncertain_put(path, content, message, sha):
+                captured["job"] = __import__("json").loads(content)
+                raise TimeoutError("response lost after server commit")
+            def readback(path):
+                return __import__("json").dumps(captured["job"]), "committed-sha"
+            g["put_text"], g["get_text"] = uncertain_put, readback
+            claimed, sha = W["claim_job"](
+                {"id": "ambiguous-1", "task": "inspect_elf_va", "status": "pending"}, "old-sha")
+            self.assertEqual(claimed["worker_id"], captured["job"]["worker_id"])
+            self.assertEqual(sha, "committed-sha")
+        finally:
+            g["put_text"], g["get_text"] = old_put, old_get
+
+    def test_conflicting_claim_is_not_taken(self):
+        g = W["claim_job"].__globals__
+        old_put, old_get = g["put_text"], g["get_text"]
+        try:
+            g["put_text"] = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("GitHub API 409: conflict"))
+            g["get_text"] = lambda path: ('{"id":"race-1","status":"processing","worker_id":"other","lease_until":4102444800}', "other-sha")
+            self.assertIsNone(W["claim_job"](
+                {"id": "race-1", "task": "inspect_elf_va", "status": "pending"}, "old-sha"))
+        finally:
+            g["put_text"], g["get_text"] = old_put, old_get
+
     def test_existing_result_is_reused(self):
         original = W["load_existing_result"].__globals__["get_text"]
         try:
