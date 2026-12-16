@@ -38,6 +38,40 @@ class WorkerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "file range is out of bounds"):
             W["va_to_offset"](bytes(data), 0x1000)
 
+    def test_parse_elf32_reads_dynsym_and_sections(self):
+        data = bytearray(320)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<HH", data, 16, 3, 40)
+        struct.pack_into("<I", data, 24, 0x1000)
+        struct.pack_into("<I", data, 32, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 0, 40, 4, 3)
+        # .dynstr
+        data[212:217] = b"\0foo\0"
+        # .dynsym: null symbol + global function named "foo"
+        struct.pack_into("<IIIBBH", data, 220, 0, 0, 0, 0, 0, 0)
+        struct.pack_into("<IIIBBH", data, 236, 1, 0x1234, 4, 0x12, 0, 1)
+        names = b"\0.dynstr\0.dynsym\0.shstrtab\0"
+        data[252:252 + len(names)] = names
+        struct.pack_into("<IIIIIIIIII", data, 92, 1, 3, 0, 0, 212, 5, 0, 0, 1, 0)
+        struct.pack_into("<IIIIIIIIII", data, 132, 9, 11, 0, 0, 220, 32, 1, 0, 4, 16)
+        struct.pack_into("<IIIIIIIIII", data, 172, 17, 3, 0, 0, 252, len(names), 0, 0, 1, 0)
+        parsed = W["parse_elf32"](bytes(data))
+        self.assertEqual(parsed["machine"], 40)
+        self.assertEqual(parsed["sections"][2]["name"], ".dynsym")
+        self.assertEqual(parsed["symbols"][1]["name"], "foo")
+        self.assertEqual(parsed["symbols"][1]["value"], 0x1234)
+
+    def test_parse_elf32_rejects_out_of_bounds_section(self):
+        data = bytearray(128)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<I", data, 32, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 0, 40, 1, 0)
+        struct.pack_into("<IIIIIIIIII", data, 52, 0, 1, 0, 0, 120, 32, 0, 0, 1, 0)
+        with self.assertRaisesRegex(ValueError, "section\\[0\\] file range"):
+            W["parse_elf32"](bytes(data))
+
     def test_va_to_offset_rejects_unmapped_va(self):
         data = bytearray(0x100)
         data[:4] = b"\x7fELF"
