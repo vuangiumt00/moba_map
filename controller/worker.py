@@ -19,27 +19,50 @@ if not TOKEN:
     raise SystemExit("Missing GITHUB_TOKEN. Add it to Colab Secrets and restart this cell.")
 
 def api(path: str, method: str = "GET", payload: dict | None = None):
+    """GitHub Contents API with bounded retry for transient network/rate-limit errors."""
     data = json.dumps(payload).encode() if payload is not None else None
-    req = Request(f"{API}/{path}?ref={BRANCH}" if method == "GET" else f"{API}/{path}",
-                  data=data, method=method, headers={
-                      "Authorization": f"Bearer {TOKEN}",
-                      "Accept": "application/vnd.github+json",
-                      "X-GitHub-Api-Version": "2022-11-28",
-                      "Content-Type": "application/json",
-                      "User-Agent": "moba-map-colab-worker"
-                  })
-    try:
-        with urlopen(req, timeout=30) as r:
-            return json.loads(r.read().decode())
-    except HTTPError as e:
-        body = e.read().decode(errors="replace")
-        raise RuntimeError(f"GitHub API {e.code}: {body[:1000]}") from e
+    url = f"{API}/{path}?ref={BRANCH}" if method == "GET" else f"{API}/{path}"
+    headers = {
+        "Authorization": f"Bearer {TOKEN}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json",
+        "User-Agent": "moba-map-colab-worker"
+    }
+    for attempt in range(6):
+        req = Request(url, data=data, method=method, headers=headers)
+        try:
+            with urlopen(req, timeout=45) as r:
+                return json.loads(r.read().decode())
+        except HTTPError as e:
+            body = e.read().decode(errors="replace")
+            if e.code in (429, 500, 502, 503, 504) and attempt < 5:
+                retry_after = e.headers.get("Retry-After")
+                delay = min(120, int(retry_after)) if retry_after and retry_after.isdigit() else min(60, 2 ** attempt)
+                print(f"[worker] GitHub HTTP {e.code}; retry in {delay}s")
+                time.sleep(delay)
+                continue
+            raise RuntimeError(f"GitHub API {e.code}: {body[:1000]}") from e
+        except (TimeoutError, OSError) as e:
+            if attempt >= 5:
+                raise
+            delay = min(60, 2 ** attempt)
+            print(f"[worker] network error {type(e).__name__}; retry in {delay}s")
+            time.sleep(delay)
+    raise RuntimeError("GitHub API retry budget exhausted")
 
 def get_text(path: str):
     obj = api(path)
     return base64.b64decode(obj["content"]).decode("utf-8"), obj["sha"]
 
 def put_text(path: str, content: str, message: str, sha: str | None = None):
+    # Idempotent writes recover when a result was committed before a runtime reset.
+    if sha is None:
+        try:
+            sha = api(path).get("sha")
+        except RuntimeError as e:
+            if "GitHub API 404" not in str(e):
+                raise
     payload = {"message": message, "content": base64.b64encode(content.encode()).decode(), "branch": BRANCH}
     if sha:
         payload["sha"] = sha
@@ -174,12 +197,34 @@ def inspect_reloc_xrefs(job: dict) -> dict:
 
 HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs}
 
+def persist_runtime_state(job_id: str, status: str, detail: str = ""):
+    """Best-effort durable heartbeat/checkpoint; Drive survives Colab runtime resets."""
+    roots = [Path("/content/drive/MyDrive/LQ_ANALYSIS/WORK/MOBA_MAP_STATE"), Path("/content/moba_map_state")]
+    payload = {
+        "job_id": job_id, "status": status, "detail": detail[:1000],
+        "updated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "worker_pid": os.getpid()
+    }
+    for root in roots:
+        try:
+            root.mkdir(parents=True, exist_ok=True)
+            target = root / ("checkpoint.json" if status != "heartbeat" else "heartbeat.json")
+            temp = target.with_suffix(target.suffix + ".tmp")
+            temp.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+            os.replace(temp, target)
+            if str(root).startswith("/content/drive/"):
+                return
+        except (OSError, PermissionError):
+            continue
+
 def main():
     print(f"[worker] repo={OWNER}/{REPO} branch={BRANCH} poll={POLL_SECONDS}s")
+    persist_runtime_state("", "started", "worker booted")
     print(f"[worker] binary={os.environ.get('LQ_SO_PATH', str(DEFAULT_SO))}")
     cycles = 0
     while MAX_CYCLES == 0 or cycles < MAX_CYCLES:
         cycles += 1
+        persist_runtime_state("", "heartbeat", f"poll cycle {cycles}")
         try:
             raw, job_sha = get_text("controller/job.json")
             job = json.loads(raw)
@@ -201,6 +246,7 @@ def main():
                 job["completed_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
                 put_text("controller/job.json", json.dumps(job, indent=2) + "\n",
                          f"worker: mark {job_id} {job['status']}", job_sha)
+                persist_runtime_state(job_id, result["status"], f"result_path=results/{job_id}.json")
                 print(f"[worker] completed {job_id}: {result['status']}")
             else:
                 print(f"[worker] idle; job status={job.get('status')!r}")
