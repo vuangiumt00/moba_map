@@ -19,6 +19,25 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<IIIIIIII", data, 52, 1, 0x100, 0x1000, 0, 0x40, 0x40, 5, 0x1000)
         self.assertEqual(W["va_to_offset"](bytes(data), 0x1020), 0x120)
 
+    def test_va_to_offset_rejects_out_of_bounds_program_header_table(self):
+        data = bytearray(64)
+        data[:4] = b"\\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<I", data, 28, 60)
+        struct.pack_into("<HH", data, 42, 32, 1)
+        with self.assertRaisesRegex(ValueError, "table is out of bounds"):
+            W["va_to_offset"](bytes(data), 0x1000)
+
+    def test_va_to_offset_rejects_out_of_bounds_segment(self):
+        data = bytearray(0x80)
+        data[:4] = b"\\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<I", data, 28, 52)
+        struct.pack_into("<HH", data, 42, 32, 1)
+        struct.pack_into("<IIIIIIII", data, 52, 1, 0x70, 0x1000, 0, 0x40, 0x40, 5, 0x1000)
+        with self.assertRaisesRegex(ValueError, "file range is out of bounds"):
+            W["va_to_offset"](bytes(data), 0x1000)
+
     def test_va_to_offset_rejects_unmapped_va(self):
         data = bytearray(0x100)
         data[:4] = b"\x7fELF"
