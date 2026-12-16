@@ -69,16 +69,26 @@ def put_text(path: str, content: str, message: str, sha: str | None = None):
     return api(path, "PUT", payload)
 
 def va_to_offset(data: bytes, va: int) -> int:
+    """Map an ELF32 VA only through a validated, file-backed PT_LOAD segment."""
     if len(data) < 52 or data[:4] != b"\x7fELF":
-        raise ValueError("Input is not an ELF file")
+        raise ValueError("Input is not a complete ELF header")
     if data[4] != 1 or data[5] != 1:
         raise ValueError("Expected ELF32 little-endian")
     e_phoff = struct.unpack_from("<I", data, 28)[0]
     e_phentsize, e_phnum = struct.unpack_from("<HH", data, 42)
+    if e_phnum and e_phentsize < 32:
+        raise ValueError("Invalid ELF program-header entry size")
+    table_end = e_phoff + e_phentsize * e_phnum
+    if e_phoff > len(data) or table_end > len(data):
+        raise ValueError("ELF program-header table is out of bounds")
     for i in range(e_phnum):
         off = e_phoff + i * e_phentsize
         p_type, p_offset, p_vaddr, _, p_filesz, _, _, _ = struct.unpack_from("<IIIIIIII", data, off)
-        if p_type == 1 and p_vaddr <= va < p_vaddr + p_filesz:
+        if p_type != 1 or p_filesz == 0:
+            continue
+        if p_offset > len(data) or p_filesz > len(data) - p_offset:
+            raise ValueError(f"PT_LOAD[{i}] file range is out of bounds")
+        if p_vaddr <= va < p_vaddr + p_filesz:
             return p_offset + va - p_vaddr
     raise ValueError(f"VA 0x{va:X} is not inside a file-backed PT_LOAD")
 
