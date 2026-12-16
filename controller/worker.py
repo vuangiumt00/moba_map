@@ -217,6 +217,42 @@ def persist_runtime_state(job_id: str, status: str, detail: str = ""):
         except (OSError, PermissionError):
             continue
 
+def claim_job(job: dict, job_sha: str) -> tuple[dict, str] | None:
+    """Atomically claim a pending job using the Contents API blob SHA."""
+    now = int(time.time())
+    status = job.get("status")
+    lease_until = int(job.get("lease_until", 0) or 0)
+    if status == "processing" and lease_until > now:
+        return None
+    if status not in ("pending", "processing"):
+        return None
+    claimed = dict(job)
+    claimed.update({
+        "status": "processing",
+        "worker_id": f"colab-{os.getpid()}-{int(time.time())}",
+        "claimed_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "lease_until": now + int(os.environ.get("JOB_LEASE_SECONDS", "3600"))
+    })
+    try:
+        result = put_text("controller/job.json", json.dumps(claimed, indent=2) + "\n",
+                          f"worker: claim {claimed.get('id', 'unknown')}", job_sha)
+        return claimed, result.get("content", {}).get("sha", "")
+    except RuntimeError as e:
+        if "GitHub API 409" in str(e) or "GitHub API 422" in str(e):
+            print("[worker] job claim lost to another worker; will poll again")
+            return None
+        raise
+
+def load_existing_result(job_id: str) -> dict | None:
+    try:
+        raw, _ = get_text(f"results/{job_id}.json")
+        obj = json.loads(raw)
+        return obj if obj.get("job_id") == job_id and obj.get("status") in ("success", "error") else None
+    except RuntimeError as e:
+        if "GitHub API 404" in str(e):
+            return None
+        raise
+
 def main():
     print(f"[worker] repo={OWNER}/{REPO} branch={BRANCH} poll={POLL_SECONDS}s")
     persist_runtime_state("", "started", "worker booted")
@@ -228,28 +264,42 @@ def main():
         try:
             raw, job_sha = get_text("controller/job.json")
             job = json.loads(raw)
-            if job.get("status") == "pending":
-                job_id = str(job.get("id", "")).strip()
-                task = str(job.get("task", "")).strip()
+            claimed_pair = claim_job(job, job_sha)
+            if claimed_pair is None:
+                print(f"[worker] idle; job status={job.get('status')!r}")
+            else:
+                claimed, _ = claimed_pair
+                job_id = str(claimed.get("id", "")).strip()
+                task = str(claimed.get("task", "")).strip()
                 if not job_id or task not in HANDLERS:
                     raise ValueError(f"Invalid job id/task: {job_id!r}/{task!r}")
-                print(f"[worker] running job={job_id} task={task}")
-                try:
-                    result = {"job_id": job_id, "status": "success", "result": HANDLERS[task](job)}
-                except Exception as e:
-                    result = {"job_id": job_id, "status": "error", "error": repr(e),
-                              "traceback": traceback.format_exc()[-12000:]}
-                result_text = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
-                put_text(f"results/{job_id}.json", result_text, f"worker: result {job_id}")
-                job["status"] = "done" if result["status"] == "success" else "error"
-                job["result_path"] = f"results/{job_id}.json"
-                job["completed_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-                put_text("controller/job.json", json.dumps(job, indent=2) + "\n",
-                         f"worker: mark {job_id} {job['status']}", job_sha)
+                print(f"[worker] claimed job={job_id} task={task}")
+                persist_runtime_state(job_id, "processing", f"task={task}")
+                result = load_existing_result(job_id)
+                if result is not None:
+                    print(f"[worker] recovered existing result for {job_id}; skipping re-execution")
+                else:
+                    try:
+                        result = {"job_id": job_id, "status": "success", "result": HANDLERS[task](claimed)}
+                    except Exception as e:
+                        result = {"job_id": job_id, "status": "error", "error": repr(e),
+                                  "traceback": traceback.format_exc()[-12000:]}
+                    result_text = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
+                    put_text(f"results/{job_id}.json", result_text, f"worker: result {job_id}")
+                # Re-read the queue record to obtain its latest SHA before finalizing.
+                current_raw, current_sha = get_text("controller/job.json")
+                current = json.loads(current_raw)
+                if current.get("id") != job_id or current.get("worker_id") != claimed.get("worker_id"):
+                    print(f"[worker] lease ownership changed for {job_id}; result is durable, not changing queue")
+                else:
+                    current["status"] = "done" if result["status"] == "success" else "error"
+                    current["result_path"] = f"results/{job_id}.json"
+                    current["completed_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+                    current.pop("lease_until", None)
+                    put_text("controller/job.json", json.dumps(current, indent=2) + "\n",
+                             f"worker: mark {job_id} {current['status']}", current_sha)
                 persist_runtime_state(job_id, result["status"], f"result_path=results/{job_id}.json")
                 print(f"[worker] completed {job_id}: {result['status']}")
-            else:
-                print(f"[worker] idle; job status={job.get('status')!r}")
         except KeyboardInterrupt:
             print("\n[worker] stopped by user")
             break
