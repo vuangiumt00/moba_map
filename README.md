@@ -1235,3 +1235,12 @@ Example queue payload (replace the ID and select a verified executable code rang
 ```
 
 Do not use the example range until confirmed executable for the exact binary build. Regression tests cover branch displacement/PC bias, ARM-to-Thumb BLX state transition, alignment and executable-segment enforcement.
+
+
+### Symbol-guided ARM/Thumb branch xrefs (2026-12-17)
+
+The allowlisted `inspect_arm_symbol_branches` task scans sized ELF `STT_FUNC` symbols only. It infers ARM versus Thumb from the function symbol's low address bit, verifies the full range is file-backed executable `PT_LOAD`, and emits direct branch references with target symbol candidates when a target falls within a known function extent.
+
+Default limits: 2,000 functions and 2 MiB total scanned bytes; configurable per job up to 10,000 functions and 8 MiB. Individual functions above 64 KiB are skipped. Stripped binaries or functions without sizes produce incomplete coverage; this is not a full CFG/disassembler.
+
+The inventory job remains the first queue item. After its SHA-256 and function-symbol coverage are known, submit a separate `inspect_arm_symbol_branches` job against that exact binary build.
