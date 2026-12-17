@@ -114,19 +114,19 @@ class WorkerTests(unittest.TestCase):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
         data[0x180:0x186] = b"\0func\0"
         struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
-        struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 8, 0x12, 0, 1)
+        struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2223, 8, 0x12, 0, 1)
         # GNU hash: one bucket, first hashed symbol index 1, one bloom word.
         struct.pack_into("<IIII", data, 0x1C0, 1, 1, 1, 5)
         struct.pack_into("<I", data, 0x1D0, 0xFFFFFFFF)
         struct.pack_into("<I", data, 0x1D4, 1)
         struct.pack_into("<I", data, 0x1D8, 0x12345679)  # low bit terminates chain
-        struct.pack_into("<II", data, 0x1E0, 0x3000, (1 << 8) | 22)
+        struct.pack_into("<I", data, 0x200, 0x2223)\n        struct.pack_into("<II", data, 0x1E0, 0x1200, (1 << 8) | 22)
         parsed = W["parse_elf32"](bytes(data))
         dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
         self.assertEqual(dynamic["symbol_count"], 2)
         self.assertEqual(dynamic["symbols"][1]["name"], "func")
         self.assertEqual(dynamic["relocations"][0]["type_name"], "R_ARM_JUMP_SLOT")
-        self.assertEqual(dynamic["relocations"][0]["symbol"], "func")
+        self.assertEqual(dynamic["relocations"][0]["symbol"], "func")\n        self.assertEqual(dynamic["relocations"][0]["target_file_offset"], 0x200)\n        self.assertEqual(dynamic["relocations"][0]["target_value"], 0x2223)\n        self.assertTrue(dynamic["relocations"][0]["target_thumb"])\n        self.assertTrue(dynamic["symbols"][1]["thumb"])\n        self.assertEqual(dynamic["symbols"][1]["address"], 0x2222)
 
     def test_gnu_symbol_version_definition_is_attached(self):
         data = bytearray(0x300)
