@@ -99,6 +99,35 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(len(dynamic["relocations"]), 1)
         self.assertEqual(dynamic["relocations"][0]["type"], 22)
 
+    def test_pt_dynamic_gnu_hash_and_plt_relocation(self):
+        data = bytearray(0x300)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<HH", data, 16, 3, 40)
+        struct.pack_into("<I", data, 28, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 2, 40, 0, 0)
+        struct.pack_into("<IIIIIIII", data, 52, 1, 0, 0x1000, 0, len(data), len(data), 6, 0x1000)
+        struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 72, 72, 6, 4)
+        entries = [(5, 0x1180), (10, 6), (6, 0x11A0), (11, 16),
+                   (0x6FFFFEF5, 0x11C0), (23, 0x11E0), (2, 8), (20, 17), (0, 0)]
+        for i, pair in enumerate(entries):
+            struct.pack_into("<II", data, 0x100 + i * 8, *pair)
+        data[0x180:0x186] = b"\0func\0"
+        struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
+        struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 8, 0x12, 0, 1)
+        # GNU hash: one bucket, first hashed symbol index 1, one bloom word.
+        struct.pack_into("<IIII", data, 0x1C0, 1, 1, 1, 5)
+        struct.pack_into("<I", data, 0x1D0, 0xFFFFFFFF)
+        struct.pack_into("<I", data, 0x1D4, 1)
+        struct.pack_into("<I", data, 0x1D8, 0x12345679)  # low bit terminates chain
+        struct.pack_into("<II", data, 0x1E0, 0x3000, (1 << 8) | 22)
+        parsed = W["parse_elf32"](bytes(data))
+        dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
+        self.assertEqual(dynamic["symbol_count"], 2)
+        self.assertEqual(dynamic["symbols"][1]["name"], "func")
+        self.assertEqual(dynamic["relocations"][0]["type_name"], "R_ARM_JUMP_SLOT")
+        self.assertEqual(dynamic["relocations"][0]["symbol"], "func")
+
     def test_pt_dynamic_rejects_unmapped_dynamic_va(self):
         data = bytearray(0x100)
         data[:4] = b"\x7fELF"
