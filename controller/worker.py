@@ -584,6 +584,104 @@ def decode_arm_branch(data: bytes, offset: int, address: int, mode: str) -> dict
     raise ValueError("mode must be 'arm' or 'thumb'")
 
 
+
+def inspect_arm_symbol_branches(job: dict) -> dict:
+    """Recover direct branch xrefs from sized STT_FUNC symbols, respecting ARM/Thumb state."""
+    path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
+    if not path.is_file():
+        raise FileNotFoundError(f"ELF not found: {path}")
+    data = path.read_bytes()
+    parsed = parse_elf32(data)
+    if parsed.get("machine") != 40:
+        raise ValueError("symbol branch recovery currently supports ELF machine ARM (40) only")
+    max_functions = min(max(int(job.get("max_functions", 2000)), 1), 10000)
+    max_total_bytes = min(max(int(job.get("max_total_bytes", 2 * 1024 * 1024)), 4096), 8 * 1024 * 1024)
+    symbols = [s for s in parsed["symbols"]
+               if s["type"] == 2 and s["shndx"] != 0 and s["size"] > 0 and s["value"] != 0]
+    # Dynamic and full symbol tables may describe the same function; retain distinct ranges.
+    unique = {}
+    for sym in symbols:
+        thumb = bool(sym["value"] & 1)
+        start = sym["value"] & ~1
+        key = (start, sym["size"], thumb)
+        if key not in unique:
+            unique[key] = sym
+    candidates = sorted(unique.items(), key=lambda item: (item[0][0], item[0][1], item[0][2]))
+    name_index = {}
+    for (start, size, thumb), sym in candidates:
+        name_index.setdefault(start, []).append(sym["name"])
+    branches, scanned = [], 0
+    skipped = {"empty_name": 0, "bad_alignment": 0, "not_file_backed_executable": 0,
+               "budget": 0, "oversized": 0}
+    analyzed_functions = []
+    for (start, size, thumb), sym in candidates:
+        if len(analyzed_functions) >= max_functions:
+            skipped["budget"] += 1
+            continue
+        if size > 65536:
+            skipped["oversized"] += 1
+            continue
+        mode = "thumb" if thumb else "arm"
+        alignment = 2 if thumb else 4
+        if start % alignment or size % alignment:
+            skipped["bad_alignment"] += 1
+            continue
+        if scanned + size > max_total_bytes:
+            skipped["budget"] += 1
+            continue
+        try:
+            off = va_to_offset(data, start)
+        except ValueError:
+            skipped["not_file_backed_executable"] += 1
+            continue
+        end = start + size
+        executable = any(p["type"] == 1 and (p["flags"] & 1)
+                         and p["vaddr"] <= start and end <= p["vaddr"] + p["filesz"]
+                         for p in parsed["program_headers"])
+        if not executable or off + size > len(data):
+            skipped["not_file_backed_executable"] += 1
+            continue
+        function_branches = []
+        pos = 0
+        while pos < size:
+            if mode == "thumb":
+                hw = struct.unpack_from("<H", data, off + pos)[0]
+                if (hw & 0xF800) in (0xE800, 0xF000, 0xF800):
+                    pos += 4
+                    continue
+            branch = decode_arm_branch(data, off + pos, start + pos, mode)
+            if branch is not None:
+                target = branch["target"]
+                matches = []
+                for target_start, target_size, target_thumb in unique:
+                    if target_start <= target < target_start + target_size:
+                        matches.extend(unique[(target_start, target_size, target_thumb)]["name"] for _ in (0,))
+                branch["target_symbols"] = sorted(set(matches))[:16]
+                branch["file_offset"] = f"0x{off + pos:X}"
+                function_branches.append(branch)
+            pos += alignment
+        branches.extend(function_branches)
+        analyzed_functions.append({
+            "name": sym["name"], "aliases": sorted(set(name_index[start])),
+            "start_va": f"0x{start:08X}", "size": size, "mode": mode,
+            "file_offset": f"0x{off:X}", "branch_count": len(function_branches)
+        })
+        scanned += size
+    return {
+        "task": "inspect_arm_symbol_branches", "file": str(path), "size": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(), "function_count": len(analyzed_functions),
+        "scanned_bytes": scanned, "branch_count": len(branches),
+        "functions": analyzed_functions, "branches": branches, "skipped": skipped,
+        "limits": {"max_functions": max_functions, "max_total_bytes": max_total_bytes},
+        "limitations": [
+            "Only sized STT_FUNC symbols are scanned; stripped/local unnamed functions may be absent.",
+            "ARM/Thumb state is inferred from ELF symbol value bit 0 and validated by alignment.",
+            "Only direct ARM B/BL/BLX-immediate and Thumb-16 B/conditional-B encodings are decoded.",
+            "Indirect branches, Thumb-2 branches, data-flow references and complete control-flow recovery are not implemented."
+        ]
+    }
+
+
 def inspect_arm_branches(job: dict) -> dict:
     """Linear-scan a caller-selected executable range in one explicit ARM/Thumb state."""
     path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
@@ -758,7 +856,7 @@ def inspect_reloc_xrefs(job: dict) -> dict:
         "note": "Raw 32-bit literal matches only; does not detect ARM/Thumb PC-relative, ADR, MOVW/MOVT, or computed references."
     }
 
-HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs, "inspect_elf_inventory": inspect_elf_inventory, "inspect_arm_branches": inspect_arm_branches}
+HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs, "inspect_elf_inventory": inspect_elf_inventory, "inspect_arm_branches": inspect_arm_branches, "inspect_arm_symbol_branches": inspect_arm_symbol_branches}
 
 def persist_runtime_state(job_id: str, status: str, detail: str = ""):
     """Best-effort durable heartbeat/checkpoint; Drive survives Colab runtime resets."""
