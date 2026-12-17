@@ -1,10 +1,8 @@
 {
-  "id": "xref-cec98-001",
-  "status": "done",
-  "task": "inspect_reloc_xrefs",
+  "id": "elf-inventory-libextractor-001",
+  "status": "pending",
+  "task": "inspect_elf_inventory",
   "file_path": "/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so",
-  "va": "0xCEC98",
-  "description": "Inspect ELF relocations affecting VA 0xCEC98 and scan raw 32-bit literal references to this address.",
-  "result_path": "results/xref-cec98-001.json",
-  "completed_utc": "2026-12-15T13:38:12Z"
+  "description": "Build ELF32 inventory: PT_LOAD segments, section table, .dynsym entries, and relocation counts. Preserve binary SHA-256 for reproducibility.",
+  "created_utc": "2026-12-16T19:10:00Z"
 }
