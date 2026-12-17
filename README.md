@@ -1151,7 +1151,7 @@ Edit `controller/job.json` on GitHub. Set a new unique `id`, `status` to `pendin
 
 - `inspect_elf_va`: read a 32-bit little-endian ELF virtual address and report its file mapping, bytes, pointer value and Thumb bit.
 - `inspect_reloc_xrefs`: inspect section-based REL/RELA entries and raw 32-bit literal references to a target VA.
-- `inspect_elf_inventory`: produce a bounded ELF32 inventory of PT_LOAD segments, sections, dynamic symbols and relocations. It also parses PT_DYNAMIC for stripped binaries, recovers symbol counts from SysV/GNU hash tables, resolves relocation symbol names, and decodes common ARM relocation types, parses GNU symbol version definitions/requirements, and annotates ARM Thumb symbols and file-backed relocation targets, and deduplicates overlapping DT_REL/DT_RELA and DT_JMPREL records.
+- `inspect_elf_inventory`: produce a bounded ELF32 inventory of PT_LOAD segments, sections, dynamic symbols and relocations. It also parses PT_DYNAMIC for stripped binaries, recovers symbol counts from SysV/GNU hash tables, resolves relocation symbol names, decodes common ARM relocation types, parses GNU symbol version definitions and requirements with bounded linked-list traversal, annotates ARM Thumb symbols and file-backed relocation targets, and deduplicates overlapping DT_REL/DT_RELA and DT_JMPREL records.
 
 The default binary path is the existing Colab Drive path:
 `/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so`.
