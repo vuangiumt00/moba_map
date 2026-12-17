@@ -367,7 +367,7 @@ class WorkerTests(unittest.TestCase):
         import tempfile
         from pathlib import Path
         blob = bytearray(0x180)
-        blob[:4] = b"\\x7fELF"
+        blob[:4] = bytes([0x7f]) + b"ELF"
         blob[4], blob[5] = 1, 1
         struct.pack_into("<HH", blob, 16, 3, 40)
         struct.pack_into("<I", blob, 28, 52)
