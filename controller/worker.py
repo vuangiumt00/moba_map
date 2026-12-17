@@ -205,14 +205,175 @@ def parse_elf32(data: bytes) -> dict:
             "symbols": symbols, "relocations": relocations}
 
 
+
+def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
+    """Recover dynamic metadata without section headers, using PT_DYNAMIC/PT_LOAD."""
+    loads = [p for p in parsed["program_headers"] if p["type"] == 1]
+    dynamics = [p for p in parsed["program_headers"] if p["type"] == 2]
+    if not dynamics:
+        return {"present": False, "tags": {}, "needed": [], "symbols": [],
+                "symbol_count": None, "relocations": [], "warnings": ["PT_DYNAMIC absent"]}
+
+    def va_to_file(va: int, size: int = 1) -> int:
+        for seg in loads:
+            start, filesz = seg["vaddr"], seg["filesz"]
+            if start <= va and size <= filesz and va - start <= filesz - size:
+                return seg["offset"] + va - start
+        raise ValueError(f"dynamic VA range 0x{va:X}+0x{size:X} is not file-backed")
+
+    tags: dict[int, list[int]] = {}
+    warnings = []
+    entries_seen = 0
+    for seg in dynamics:
+        if seg["filesz"] > seg["memsz"] or seg["filesz"] % 8:
+            raise ValueError("PT_DYNAMIC has invalid file/memory size")
+        start, end = seg["offset"], seg["offset"] + seg["filesz"]
+        if start > len(data) or end > len(data):
+            raise ValueError("PT_DYNAMIC file range is out of bounds")
+        terminated = False
+        for pos in range(start, end, 8):
+            tag, value = struct.unpack_from("<II", data, pos)
+            entries_seen += 1
+            if tag == 0:
+                terminated = True
+                break
+            tags.setdefault(tag, []).append(value)
+        if not terminated:
+            warnings.append("PT_DYNAMIC segment has no DT_NULL terminator")
+
+    def one(tag: int, default=None):
+        vals = tags.get(tag)
+        return vals[0] if vals else default
+
+    strtab_va, strsz = one(5), one(10)
+    strings = b""
+    if strtab_va is not None and strsz is not None:
+        strings = data[va_to_file(strtab_va, strsz):][:strsz]
+
+    def dynstr(offset: int) -> str:
+        if offset < 0 or offset >= len(strings):
+            return ""
+        end = strings.find(b"\0", offset)
+        if end < 0:
+            end = len(strings)
+        return strings[offset:end].decode("utf-8", "replace")
+
+    needed = [dynstr(x) for x in tags.get(1, [])]
+    soname = dynstr(one(14, -1)) if one(14) is not None else None
+    rpath = dynstr(one(15, -1)) if one(15) is not None else None
+    runpath = dynstr(one(29, -1)) if one(29) is not None else None
+
+    symtab_va, syment = one(6), one(11, 16)
+    if syment < 16:
+        raise ValueError("DT_SYMENT is smaller than ELF32 symbol size")
+    symbol_count = None
+
+    # SysV DT_HASH: nbucket, nchain, then buckets and chains.
+    hash_va = one(4)
+    if hash_va is not None:
+        off = va_to_file(hash_va, 8)
+        nbucket, nchain = struct.unpack_from("<II", data, off)
+        total_words = 2 + nbucket + nchain
+        va_to_file(hash_va, total_words * 4)
+        symbol_count = nchain
+
+    # GNU hash supports stripped binaries that omit section headers.
+    gnu_hash_va = one(0x6FFFFEF5)
+    if symbol_count is None and gnu_hash_va is not None:
+        off = va_to_file(gnu_hash_va, 16)
+        nbuckets, symoffset, bloom_size, bloom_shift = struct.unpack_from("<IIII", data, off)
+        if bloom_size > (len(data) // 4) or nbuckets > (len(data) // 4):
+            raise ValueError("DT_GNU_HASH dimensions are unreasonable")
+        buckets_off = off + 16 + bloom_size * 4
+        chains_off = buckets_off + nbuckets * 4
+        if chains_off > len(data):
+            raise ValueError("DT_GNU_HASH buckets exceed file bounds")
+        max_symbol = symoffset - 1
+        for i in range(nbuckets):
+            bucket = struct.unpack_from("<I", data, buckets_off + i * 4)[0]
+            if bucket == 0:
+                continue
+            if bucket < symoffset:
+                raise ValueError("DT_GNU_HASH bucket precedes symoffset")
+            idx = bucket
+            for _ in range((len(data) - chains_off) // 4):
+                chain_pos = chains_off + (idx - symoffset) * 4
+                if chain_pos + 4 > len(data):
+                    raise ValueError("DT_GNU_HASH chain exceeds file bounds")
+                h = struct.unpack_from("<I", data, chain_pos)[0]
+                max_symbol = max(max_symbol, idx)
+                idx += 1
+                if h & 1:
+                    break
+            else:
+                raise ValueError("DT_GNU_HASH chain lacks terminator")
+        symbol_count = max_symbol + 1 if max_symbol >= 0 else symoffset
+
+    dynamic_symbols = []
+    if symtab_va is not None and symbol_count is not None:
+        if symbol_count > 2_000_000:
+            raise ValueError("Dynamic symbol count exceeds safety limit")
+        sym_off = va_to_file(symtab_va, symbol_count * syment)
+        for idx in range(symbol_count):
+            pos = sym_off + idx * syment
+            st_name, st_value, st_size, st_info, st_other, st_shndx = struct.unpack_from("<IIIBBH", data, pos)
+            dynamic_symbols.append({
+                "index": idx, "name": dynstr(st_name), "value": st_value,
+                "size": st_size, "bind": st_info >> 4, "type": st_info & 0xF,
+                "visibility": st_other & 3, "shndx": st_shndx
+            })
+    elif symtab_va is not None:
+        warnings.append("DT_SYMTAB present but no safe symbol count source (DT_HASH/DT_GNU_HASH)")
+
+    relocations = []
+    def parse_reloc_table(va, size, stride, rela, label):
+        if va is None or not size:
+            return
+        minimum = 12 if rela else 8
+        stride = stride or minimum
+        if stride < minimum or size % stride:
+            raise ValueError(f"{label} has invalid entry size")
+        off = va_to_file(va, size)
+        for idx, pos in enumerate(range(off, off + size, stride)):
+            r_offset, r_info = struct.unpack_from("<II", data, pos)
+            addend = struct.unpack_from("<i", data, pos + 8)[0] if rela else None
+            sym_idx, r_type = r_info >> 8, r_info & 0xFF
+            sym_name = dynamic_symbols[sym_idx]["name"] if sym_idx < len(dynamic_symbols) else None
+            relocations.append({"table": label, "index": idx, "offset": r_offset,
+                                "symbol_index": sym_idx, "symbol": sym_name,
+                                "type": r_type, "addend": addend})
+
+    parse_reloc_table(one(17), one(18, 0), one(19, 8), False, "DT_REL")
+    parse_reloc_table(one(7), one(8, 0), one(9, 12), True, "DT_RELA")
+    jmprel, pltrelsz, pltrel = one(23), one(2, 0), one(20)
+    if jmprel is not None and pltrelsz:
+        if pltrel == 17:
+            parse_reloc_table(jmprel, pltrelsz, one(19, 8), False, "DT_JMPREL_REL")
+        elif pltrel == 7:
+            parse_reloc_table(jmprel, pltrelsz, one(9, 12), True, "DT_JMPREL_RELA")
+        else:
+            warnings.append(f"Unsupported DT_PLTREL value: {pltrel}")
+
+    return {
+        "present": True, "entries_seen": entries_seen,
+        "tags": {f"0x{k:X}": v for k, v in tags.items()},
+        "needed": needed, "soname": soname, "rpath": rpath, "runpath": runpath,
+        "symbol_count": symbol_count, "symbols": dynamic_symbols,
+        "relocations": relocations, "warnings": warnings
+    }
+
+
 def inspect_elf_inventory(job: dict) -> dict:
     path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
     if not path.is_file():
         raise FileNotFoundError(f"ELF not found: {path}")
     data = path.read_bytes()
     parsed = parse_elf32(data)
+    dynamic = parse_elf32_dynamic(data, parsed)
     loads = [p for p in parsed["program_headers"] if p["type"] == 1]
     dynsyms = [s for s in parsed["symbols"] if s["table"] == ".dynsym"]
+    if not dynsyms:
+        dynsyms = dynamic["symbols"]
     if not dynsyms:
         dynsyms = [s for s in parsed["symbols"] if "dynsym" in s["table"]]
     reloc_summary = {}
@@ -240,7 +401,13 @@ def inspect_elf_inventory(job: dict) -> dict:
         "dynamic_symbol_count": len(dynsyms),
         "relocation_counts": reloc_summary,
         "relocation_count": len(parsed["relocations"]),
-        "note": "ELF32 little-endian section-based inventory. Stripped binaries without section headers may require PT_DYNAMIC parsing."
+        "dynamic": {"present": dynamic["present"], "needed": dynamic.get("needed", []),
+                    "soname": dynamic.get("soname"), "rpath": dynamic.get("rpath"),
+                    "runpath": dynamic.get("runpath"), "symbol_count": dynamic.get("symbol_count"),
+                    "symbols_recovered": len(dynamic.get("symbols", [])),
+                    "relocations": dynamic.get("relocations", []),
+                    "warnings": dynamic.get("warnings", [])},
+        "note": "Combines section headers with PT_DYNAMIC recovery; dynamic metadata remains available when section headers are stripped."
     }
 
 def inspect_elf_va(job: dict) -> dict:
