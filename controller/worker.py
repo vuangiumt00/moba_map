@@ -337,15 +337,25 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         for _ in range(min(verdef_num, 65536)):
             off = va_to_file(cur, 20)
             vd_version, vd_flags, vd_ndx, vd_cnt, vd_hash, vd_aux, vd_next = struct.unpack_from("<HHHHIII", data, off)
-            if vd_version != 1 or vd_cnt == 0:
-                version_warnings.append("Malformed DT_VERDEF record")
-                break
-            aux_off = va_to_file(cur + vd_aux, 8)
-            vda_name, vda_next = struct.unpack_from("<II", data, aux_off)
-            version_map[vd_ndx & 0x7FFF] = {"name": dynstr(vda_name), "kind": "definition", "flags": vd_flags}
-            if vd_next == 0:
-                break
-            cur += vd_next
+            if vd_version != 1 or vd_cnt == 0 or vd_aux < 20:
+                raise ValueError("Malformed DT_VERDEF header/aux offset")
+            aux_va = cur + vd_aux
+            for aux_index in range(vd_cnt):
+                aux_off = va_to_file(aux_va, 8)
+                vda_name, vda_next = struct.unpack_from("<II", data, aux_off)
+                if aux_index == 0:
+                    version_map[vd_ndx & 0x7FFF] = {
+                        "name": dynstr(vda_name), "kind": "definition", "flags": vd_flags}
+                if aux_index + 1 < vd_cnt:
+                    if vda_next < 8:
+                        raise ValueError("DT_VERDEF auxiliary chain ended before vd_cnt")
+                    aux_va += vda_next
+            if _ + 1 < min(verdef_num, 65536):
+                if vd_next < 20:
+                    raise ValueError("DT_VERDEF chain ended before DT_VERDEFNUM")
+                cur += vd_next
+            elif vd_next:
+                version_warnings.append("DT_VERDEF has trailing records beyond DT_VERDEFNUM")
         else:
             version_warnings.append("DT_VERDEF traversal reached safety limit")
 
@@ -355,23 +365,26 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         for _ in range(min(verneed_num, 65536)):
             off = va_to_file(cur, 16)
             vn_version, vn_cnt, vn_file, vn_aux, vn_next = struct.unpack_from("<HHIII", data, off)
-            if vn_version != 1:
-                version_warnings.append("Unsupported DT_VERNEED version")
-                break
+            if vn_version != 1 or vn_cnt == 0 or vn_aux < 16:
+                raise ValueError("Malformed DT_VERNEED header/aux offset")
             aux_va = cur + vn_aux
-            for _ in range(min(vn_cnt, 65536)):
+            for aux_index in range(vn_cnt):
                 aux_off = va_to_file(aux_va, 16)
                 vna_hash, vna_flags, vna_other, vna_name, vna_next = struct.unpack_from("<IHHII", data, aux_off)
                 version_map[vna_other & 0x7FFF] = {
                     "name": dynstr(vna_name), "kind": "requirement",
                     "library": dynstr(vn_file), "flags": vna_flags, "hash": vna_hash
                 }
-                if vna_next == 0:
-                    break
-                aux_va += vna_next
-            if vn_next == 0:
-                break
-            cur += vn_next
+                if aux_index + 1 < vn_cnt:
+                    if vna_next < 16:
+                        raise ValueError("DT_VERNEED auxiliary chain ended before vn_cnt")
+                    aux_va += vna_next
+            if _ + 1 < min(verneed_num, 65536):
+                if vn_next < 16:
+                    raise ValueError("DT_VERNEED chain ended before DT_VERNEEDNUM")
+                cur += vn_next
+            elif vn_next:
+                version_warnings.append("DT_VERNEED has trailing records beyond DT_VERNEEDNUM")
         else:
             version_warnings.append("DT_VERNEED traversal reached safety limit")
 
