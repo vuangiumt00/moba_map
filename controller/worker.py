@@ -317,9 +317,12 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         for idx in range(symbol_count):
             pos = sym_off + idx * syment
             st_name, st_value, st_size, st_info, st_other, st_shndx = struct.unpack_from("<IIIBBH", data, pos)
+            sym_type = st_info & 0xF
             dynamic_symbols.append({
                 "index": idx, "name": dynstr(st_name), "value": st_value,
-                "size": st_size, "bind": st_info >> 4, "type": st_info & 0xF,
+                "address": st_value & ~1 if parsed.get("machine") == 40 else st_value,
+                "thumb": bool(st_value & 1) if parsed.get("machine") == 40 and sym_type == 2 else False,
+                "size": st_size, "bind": st_info >> 4, "type": sym_type,
                 "visibility": st_other & 3, "shndx": st_shndx
             })
     elif symtab_va is not None:
@@ -403,7 +406,22 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
                 23: "R_ARM_RELATIVE", 28: "R_ARM_CALL", 29: "R_ARM_JUMP24",
                 42: "R_ARM_PREL31"
             }
+            target_file_offset = None
+            implicit_addend = None
+            target_value = None
+            target_thumb = False
+            try:
+                target_file_offset = va_to_file(r_offset, 4)
+                if not rela:
+                    implicit_addend = struct.unpack_from("<I", data, target_file_offset)[0]
+                    target_value = implicit_addend
+                    target_thumb = bool(target_value & 1) if parsed.get("machine") == 40 else False
+            except ValueError:
+                pass
             relocations.append({"table": label, "index": idx, "offset": r_offset,
+                                "target_file_offset": target_file_offset,
+                                "implicit_addend": implicit_addend,
+                                "target_value": target_value, "target_thumb": target_thumb,
                                 "symbol_index": sym_idx, "symbol": sym_name,
                                 "type": r_type,
                                 "type_name": arm_reloc_names.get(r_type, f"R_ARM_{r_type}") if parsed.get("machine") == 40 else f"ELF32_RELOC_{r_type}",
