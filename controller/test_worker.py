@@ -175,7 +175,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<HHHHHH", data, 40, 52, 32, 2, 40, 0, 0)
         struct.pack_into("<IIIIIIII", data, 52, 1, 0, 0x1000, 0, len(data), len(data), 6, 0x1000)
         struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 80, 80, 6, 4)
-        entries = [(5, 0x1180), (10, 22), (6, 0x11A0), (11, 16),
+        entries = [(5, 0x1180), (10, 24), (6, 0x11A0), (11, 16),
                    (4, 0x11C0), (0x6FFFFFF0, 0x11D0),
                    (0x6FFFFFFE, 0x11E0), (0x6FFFFFFF, 1), (0, 0)]
         struct.pack_into("<I", data, 84 + 16, len(entries) * 8)
@@ -188,8 +188,8 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 4, 0x12, 0, 1)
         struct.pack_into("<II", data, 0x1C0, 1, 2)
         struct.pack_into("<HH", data, 0x1D0, 0, 3)
-        struct.pack_into("<HHIII", data, 0x1E0, 1, 1, 17, 16, 0)
-        struct.pack_into("<IHHII", data, 0x1F0, 0x1234, 0, 3, 7, 0)
+        struct.pack_into("<HHIII", data, 0x1E0, 1, 1, 16, 16, 0)
+        struct.pack_into("<IHHII", data, 0x1F0, 0x1234, 0, 3, 6, 0)
         parsed = W["parse_elf32"](bytes(data))
         dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
         self.assertEqual(dynamic["version_map"][3]["name"], "GLIBC_2.0")
