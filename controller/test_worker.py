@@ -88,6 +88,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
         struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0, 0, 0x12, 0, 0)
         struct.pack_into("<II", data, 0x1C0, 1, 2)  # SysV hash: nchain=2
+        struct.pack_into("<II", data, 0x1E0, 0x2000, (1 << 8) | 22)
         parsed = W["parse_elf32"](bytes(data))
         dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
         self.assertTrue(dynamic["present"])
