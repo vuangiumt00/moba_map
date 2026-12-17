@@ -390,6 +390,7 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
     relocation_keys = set()
     duplicate_relocation_count = 0
     def parse_reloc_table(va, size, stride, rela, label):
+        nonlocal duplicate_relocation_count
         if va is None or not size:
             return
         minimum = 12 if rela else 8
