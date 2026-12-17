@@ -337,5 +337,53 @@ class WorkerTests(unittest.TestCase):
         finally:
             W["load_existing_result"].__globals__["get_text"] = original
 
+
+    def test_arm_branch_decoder_b_bl_and_blx(self):
+        raw = struct.pack("<III", 0xEA000001, 0xEBFFFFFE, 0xFA000000)
+        b = W["decode_arm_branch"](raw, 0, 0x1000, "arm")
+        bl = W["decode_arm_branch"](raw, 4, 0x1004, "arm")
+        blx = W["decode_arm_branch"](raw, 8, 0x1008, "arm")
+        self.assertEqual((b["mnemonic"], b["target"], b["target_mode"]), ("b", 0x100C, "arm"))
+        self.assertEqual((bl["mnemonic"], bl["target"], bl["link"]), ("bl", 0x1004, True))
+        self.assertEqual((blx["mnemonic"], blx["target_mode"]), ("blx", "thumb"))
+
+    def test_thumb16_branch_decoder_forward_backward_and_conditional(self):
+        raw = struct.pack("<HHH", 0xE002, 0xE7FD, 0xD1FE)
+        forward = W["decode_arm_branch"](raw, 0, 0x2000, "thumb")
+        backward = W["decode_arm_branch"](raw, 2, 0x2002, "thumb")
+        conditional = W["decode_arm_branch"](raw, 4, 0x2004, "thumb")
+        self.assertEqual(forward["target"], 0x2008)
+        self.assertEqual(backward["target"], 0x2000)
+        self.assertEqual(conditional["target"], 0x2004)
+        self.assertEqual(conditional["condition"], 1)
+
+    def test_branch_decoder_rejects_misaligned_and_unknown_mode(self):
+        with self.assertRaisesRegex(ValueError, "misaligned"):
+            W["decode_arm_branch"](b"\\0" * 4, 0, 0x1002, "arm")
+        with self.assertRaisesRegex(ValueError, "mode must"):
+            W["decode_arm_branch"](b"\\0" * 4, 0, 0x1000, "mips")
+
+    def test_branch_scanner_requires_executable_load_range(self):
+        import tempfile
+        from pathlib import Path
+        blob = bytearray(0x180)
+        blob[:4] = b"\\x7fELF"
+        blob[4], blob[5] = 1, 1
+        struct.pack_into("<HH", blob, 16, 3, 40)
+        struct.pack_into("<I", blob, 28, 52)
+        struct.pack_into("<HHHHHH", blob, 40, 52, 32, 1, 40, 0, 0)
+        struct.pack_into("<IIIIIIII", blob, 52, 1, 0, 0x1000, 0, len(blob), len(blob), 5, 0x1000)
+        struct.pack_into("<I", blob, 0x100, 0xEA000000)
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "fixture.so"
+            p.write_bytes(blob)
+            result = W["inspect_arm_branches"](
+                {"file_path": str(p), "start_va": "0x1100", "size": 4, "mode": "arm"})
+            self.assertEqual(result["branch_count"], 1)
+            self.assertEqual(result["branches"][0]["target"], 0x1108)
+            thumb_result = W["inspect_arm_branches"](
+                {"file_path": str(p), "start_va": "0x1100", "size": 4, "mode": "thumb"})
+            self.assertEqual(thumb_result["range"]["mode"], "thumb")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
