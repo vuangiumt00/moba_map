@@ -168,7 +168,7 @@ class WorkerTests(unittest.TestCase):
 
     def test_gnu_symbol_version_requirement_is_attached(self):
         data = bytearray(0x300)
-        data[:4] = b"\\x7fELF"
+        data[:4] = bytes([0x7f]) + b"ELF"
         data[4], data[5] = 1, 1
         struct.pack_into("<HH", data, 16, 3, 40)
         struct.pack_into("<I", data, 28, 52)
@@ -182,7 +182,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
         for i, pair in enumerate(entries):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
-        strings = b"\\0func\\0GLIBC_2.0\\0libc.so\\0"
+        strings = b"\0func\\0GLIBC_2.0\\0libc.so\\0"
         data[0x180:0x180 + len(strings)] = strings
         struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
         struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 4, 0x12, 0, 1)
@@ -199,7 +199,7 @@ class WorkerTests(unittest.TestCase):
 
     def test_gnu_verneed_rejects_broken_auxiliary_chain(self):
         data = bytearray(0x300)
-        data[:4] = b"\\x7fELF"
+        data[:4] = bytes([0x7f]) + b"ELF"
         data[4], data[5] = 1, 1
         struct.pack_into("<HH", data, 16, 3, 40)
         struct.pack_into("<I", data, 28, 52)
@@ -212,7 +212,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
         for i, pair in enumerate(entries):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
-        data[0x180:0x180 + 22] = b"\\0func\\0GLIBC_2.0\\0libc.so\\0"
+        data[0x180:0x180 + 22] = b"\0func\\0GLIBC_2.0\\0libc.so\\0"
         struct.pack_into("<HHIII", data, 0x1E0, 1, 2, 17, 16, 0)
         struct.pack_into("<IHHII", data, 0x1F0, 0x1234, 0, 3, 7, 0)
         parsed = W["parse_elf32"](bytes(data))
