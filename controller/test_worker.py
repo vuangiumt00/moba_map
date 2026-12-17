@@ -182,7 +182,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
         for i, pair in enumerate(entries):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
-        strings = b"\0func\\0GLIBC_2.0\\0libc.so\\0"
+        strings = b"\0func\0GLIBC_2.0\0libc.so\0"
         data[0x180:0x180 + len(strings)] = strings
         struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
         struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 4, 0x12, 0, 1)
@@ -212,7 +212,7 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
         for i, pair in enumerate(entries):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
-        data[0x180:0x180 + 22] = b"\0func\\0GLIBC_2.0\\0libc.so\\0"
+        data[0x180:0x180 + 22] = b"\0func\0GLIBC_2.0\0libc.so\0"
         struct.pack_into("<HHIII", data, 0x1E0, 1, 2, 17, 16, 0)
         struct.pack_into("<IHHII", data, 0x1F0, 0x1234, 0, 3, 7, 0)
         parsed = W["parse_elf32"](bytes(data))
