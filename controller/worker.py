@@ -387,6 +387,8 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
             sym["version_kind"] = version_map.get(version_index, {}).get("kind")
 
     relocations = []
+    relocation_keys = set()
+    duplicate_relocation_count = 0
     def parse_reloc_table(va, size, stride, rela, label):
         if va is None or not size:
             return
@@ -418,6 +420,11 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
                     target_thumb = bool(target_value & 1) if parsed.get("machine") == 40 else False
             except ValueError:
                 pass
+            relocation_key = (r_offset, r_info, addend)
+            if relocation_key in relocation_keys:
+                duplicate_relocation_count += 1
+                continue
+            relocation_keys.add(relocation_key)
             relocations.append({"table": label, "index": idx, "offset": r_offset,
                                 "target_file_offset": target_file_offset,
                                 "implicit_addend": implicit_addend,
@@ -443,7 +450,7 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         "tags": {f"0x{k:X}": v for k, v in tags.items()},
         "needed": needed, "soname": soname, "rpath": rpath, "runpath": runpath,
         "symbol_count": symbol_count, "symbols": dynamic_symbols,
-        "relocations": relocations, "warnings": warnings,
+        "relocations": relocations, "duplicate_relocation_count": duplicate_relocation_count, "warnings": warnings,
         "version_map": version_map, "version_warnings": version_warnings,
         "pltgot": one(3), "init": one(12), "fini": one(13),
         "init_array": one(25), "init_arraysz": one(27),
@@ -501,6 +508,7 @@ def inspect_elf_inventory(job: dict) -> dict:
                     "symbol_versions": dynamic.get("version_map", {}),
                     "version_warnings": dynamic.get("version_warnings", []),
                     "relocations": dynamic.get("relocations", []),
+                    "duplicate_relocation_count": dynamic.get("duplicate_relocation_count", 0),
                     "warnings": dynamic.get("warnings", [])},
         "note": "Combines section headers with PT_DYNAMIC recovery; dynamic metadata remains available when section headers are stripped."
     }
