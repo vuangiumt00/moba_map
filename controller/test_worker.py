@@ -106,9 +106,10 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<HH", data, 16, 3, 40)
         struct.pack_into("<I", data, 28, 52)
         struct.pack_into("<HHHHHH", data, 40, 52, 32, 1, 40, 0, 0)
-        struct.pack_into("<IIIIIIII", data, 52, 2, 0x80, 0x9000, 0, 16, 16, 6, 4)
+        struct.pack_into("<IIIIIIII", data, 52, 2, 0x80, 0x9000, 0, 24, 24, 6, 4)
         struct.pack_into("<II", data, 0x80, 5, 0xA000)  # DT_STRTAB points outside PT_LOAD
-        struct.pack_into("<II", data, 0x88, 0, 0)
+        struct.pack_into("<II", data, 0x88, 10, 1)     # DT_STRSZ activates mapping
+        struct.pack_into("<II", data, 0x90, 0, 0)
         parsed = W["parse_elf32"](bytes(data))
         with self.assertRaisesRegex(ValueError, "not file-backed"):
             W["parse_elf32_dynamic"](bytes(data), parsed)
