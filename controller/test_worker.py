@@ -62,6 +62,55 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(parsed["symbols"][1]["name"], "foo")
         self.assertEqual(parsed["symbols"][1]["value"], 0x1234)
 
+    def test_pt_dynamic_recovers_stripped_dynsym_needed_and_rel(self):
+        data = bytearray(0x300)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<HH", data, 16, 3, 40)
+        struct.pack_into("<I", data, 24, 0x1000)
+        struct.pack_into("<I", data, 28, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 2, 40, 0, 0)
+        # PT_LOAD maps the whole file at VA 0x1000; PT_DYNAMIC at file +0x100.
+        struct.pack_into("<IIIIIIII", data, 52, 1, 0, 0x1000, 0, len(data), len(data), 6, 0x1000)
+        struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 64, 64, 6, 4)
+        entries = [
+            (5, 0x1180), (10, 18), (6, 0x11A0), (11, 16),
+            (4, 0x11C0), (1, 9), (14, 1), (17, 0x11E0), (18, 8), (19, 8), (0, 0)
+        ]
+        # 11 dynamic entries => update PT_DYNAMIC lengths.
+        struct.pack_into("<II", data, 84 + 16, 0, 0) if False else None
+        struct.pack_into("<I", data, 84 + 16, len(entries) * 8)
+        struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
+        for i, pair in enumerate(entries):
+            struct.pack_into("<II", data, 0x100 + i * 8, *pair)
+        strings = b"\0libc.so\0libm.so\0"
+        data[0x180:0x180 + len(strings)] = strings
+        struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
+        struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0, 0, 0x12, 0, 0)
+        struct.pack_into("<II", data, 0x1C0, 1, 2)  # SysV hash: nchain=2
+        struct.pack_into("<II", data, 0x1E0, 0x2000, (1 << 8) | 22)
+        parsed = W["parse_elf32"](bytes(data))
+        dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
+        self.assertTrue(dynamic["present"])
+        self.assertEqual(dynamic["needed"], ["libm.so"])
+        self.assertEqual(dynamic["soname"], "libc.so")
+        self.assertEqual(dynamic["symbol_count"], 2)
+        self.assertEqual(dynamic["symbols"][1]["name"], "libc.so")
+        self.assertEqual(len(dynamic["relocations"]), 1)
+        self.assertEqual(dynamic["relocations"][0]["type"], 22)
+
+    def test_pt_dynamic_rejects_unmapped_dynamic_va(self):
+        data = bytearray(0x100)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<HH", data, 16, 3, 40)
+        struct.pack_into("<I", data, 28, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 1, 40, 0, 0)
+        struct.pack_into("<IIIIIIII", data, 52, 2, 0x80, 0x9000, 0, 8, 8, 6, 4)
+        parsed = W["parse_elf32"](bytes(data))
+        with self.assertRaisesRegex(ValueError, "not file-backed"):
+            W["parse_elf32_dynamic"](bytes(data), parsed)
+
     def test_parse_elf32_rejects_out_of_bounds_section(self):
         data = bytearray(128)
         data[:4] = b"\x7fELF"
