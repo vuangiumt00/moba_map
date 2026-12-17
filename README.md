@@ -1212,3 +1212,26 @@ This improves recovery; it does **not** keep a Colab Free runtime alive after Go
 - Regression tests: run `python controller/test_worker.py` from the repository root. The tests use only Python standard library and do not access GitHub or Drive.
 
 Current automated tests cover ELF32 VA-to-file-offset mapping, malformed program-header/segment/section bounds, section and .dynsym parsing, PT_DYNAMIC recovery without section headers, SysV/GNU hash symbol counting, DT_NEEDED/SONAME extraction, PLT relocation decoding, GNU symbol version definitions, Thumb symbol/relocation annotations, overlapping REL/JMPREL deduplication, and unmapped dynamic VA rejection, conditional claims, active-lease protection, stale-lease reclaim, invalid-job rejection, competing claims, ambiguous network outcomes, and durable result reuse. Latest Colab regression run: **17/17 PASS**, and both Python files pass `py_compile`. This is an offline regression test, not an end-to-end test against the user's mounted Drive and real binary.
+
+
+### ARM/Thumb direct-branch recovery (2026-12-17)
+
+The allowlisted `inspect_arm_branches` task scans a caller-selected range (maximum 64 KiB) wholly inside a file-backed executable `PT_LOAD`. The job must explicitly specify `start_va`, `size`, and `mode` (`arm` or `thumb`); no automatic instruction-set guessing is performed.
+
+Supported encodings: ARM `B`/`BL`, ARM `BLX` immediate, Thumb-16 unconditional `B`, and Thumb-16 conditional `B`. Thumb-2 wide instructions are skipped as 32-bit units rather than mis-decoding their halfwords. Indirect/computed branches and full disassembly are out of scope.
+
+Example queue payload (replace the ID and select a verified executable code range):
+
+```json
+{
+  "id": "arm-branches-sample-001",
+  "status": "pending",
+  "task": "inspect_arm_branches",
+  "file_path": "/content/drive/MyDrive/LQ_ANALYSIS/WORK/EXTRACTED/02_config.armeabi_v7a/lib/armeabi-v7a/libextractor.so",
+  "start_va": "0x12700",
+  "size": 256,
+  "mode": "arm"
+}
+```
+
+Do not use the example range until confirmed executable for the exact binary build. Regression tests cover branch displacement/PC bias, ARM-to-Thumb BLX state transition, alignment and executable-segment enforcement.
