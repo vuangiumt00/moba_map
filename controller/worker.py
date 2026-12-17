@@ -339,9 +339,17 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
             addend = struct.unpack_from("<i", data, pos + 8)[0] if rela else None
             sym_idx, r_type = r_info >> 8, r_info & 0xFF
             sym_name = dynamic_symbols[sym_idx]["name"] if sym_idx < len(dynamic_symbols) else None
+            arm_reloc_names = {
+                2: "R_ARM_ABS32", 3: "R_ARM_REL32", 10: "R_ARM_THM_CALL",
+                21: "R_ARM_GLOB_DAT", 22: "R_ARM_JUMP_SLOT",
+                23: "R_ARM_RELATIVE", 28: "R_ARM_CALL", 29: "R_ARM_JUMP24",
+                42: "R_ARM_PREL31"
+            }
             relocations.append({"table": label, "index": idx, "offset": r_offset,
                                 "symbol_index": sym_idx, "symbol": sym_name,
-                                "type": r_type, "addend": addend})
+                                "type": r_type,
+                                "type_name": arm_reloc_names.get(r_type, f"R_ARM_{r_type}") if parsed.get("machine") == 40 else f"ELF32_RELOC_{r_type}",
+                                "addend": addend})
 
     parse_reloc_table(one(17), one(18, 0), one(19, 8), False, "DT_REL")
     parse_reloc_table(one(7), one(8, 0), one(9, 12), True, "DT_RELA")
@@ -359,7 +367,11 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         "tags": {f"0x{k:X}": v for k, v in tags.items()},
         "needed": needed, "soname": soname, "rpath": rpath, "runpath": runpath,
         "symbol_count": symbol_count, "symbols": dynamic_symbols,
-        "relocations": relocations, "warnings": warnings
+        "relocations": relocations, "warnings": warnings,
+        "pltgot": one(3), "init": one(12), "fini": one(13),
+        "init_array": one(25), "init_arraysz": one(27),
+        "fini_array": one(26), "fini_arraysz": one(28),
+        "flags": one(30), "flags_1": one(0x6FFFFFFB)
     }
 
 
@@ -403,7 +415,11 @@ def inspect_elf_inventory(job: dict) -> dict:
         "relocation_count": len(parsed["relocations"]),
         "dynamic": {"present": dynamic["present"], "needed": dynamic.get("needed", []),
                     "soname": dynamic.get("soname"), "rpath": dynamic.get("rpath"),
-                    "runpath": dynamic.get("runpath"), "symbol_count": dynamic.get("symbol_count"),
+                    "runpath": dynamic.get("runpath"), "pltgot": dynamic.get("pltgot"),
+                    "init": dynamic.get("init"), "fini": dynamic.get("fini"),
+                    "init_array": dynamic.get("init_array"), "fini_array": dynamic.get("fini_array"),
+                    "flags": dynamic.get("flags"), "flags_1": dynamic.get("flags_1"),
+                    "symbol_count": dynamic.get("symbol_count"),
                     "symbols_recovered": len(dynamic.get("symbols", [])),
                     "relocations": dynamic.get("relocations", []),
                     "warnings": dynamic.get("warnings", [])},
