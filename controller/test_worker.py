@@ -128,6 +128,35 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(dynamic["relocations"][0]["type_name"], "R_ARM_JUMP_SLOT")
         self.assertEqual(dynamic["relocations"][0]["symbol"], "func")
 
+    def test_gnu_symbol_version_definition_is_attached(self):
+        data = bytearray(0x300)
+        data[:4] = b"\x7fELF"
+        data[4], data[5] = 1, 1
+        struct.pack_into("<HH", data, 16, 3, 40)
+        struct.pack_into("<I", data, 28, 52)
+        struct.pack_into("<HHHHHH", data, 40, 52, 32, 2, 40, 0, 0)
+        struct.pack_into("<IIIIIIII", data, 52, 1, 0, 0x1000, 0, len(data), len(data), 6, 0x1000)
+        struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 64, 64, 6, 4)
+        entries = [(5, 0x1180), (10, 11), (6, 0x11A0), (11, 16),
+                   (4, 0x11C0), (0x6FFFFFF0, 0x11D0),
+                   (0x6FFFFFFC, 0x11E0), (0x6FFFFFFD, 1), (0, 0)]
+        struct.pack_into("<I", data, 84 + 16, len(entries) * 8)
+        struct.pack_into("<I", data, 84 + 20, len(entries) * 8)
+        for i, pair in enumerate(entries):
+            struct.pack_into("<II", data, 0x100 + i * 8, *pair)
+        data[0x180:0x18B] = b"\0foo\0VER_1\0"
+        struct.pack_into("<IIIBBH", data, 0x1A0, 0, 0, 0, 0, 0, 0)
+        struct.pack_into("<IIIBBH", data, 0x1B0, 1, 0x2222, 4, 0x12, 0, 1)
+        struct.pack_into("<II", data, 0x1C0, 1, 2)
+        struct.pack_into("<HH", data, 0x1D0, 0, 2)
+        struct.pack_into("<HHHHIII", data, 0x1E0, 1, 0, 2, 1, 0, 20, 0)
+        struct.pack_into("<II", data, 0x1F4, 5, 0)
+        parsed = W["parse_elf32"](bytes(data))
+        dynamic = W["parse_elf32_dynamic"](bytes(data), parsed)
+        self.assertEqual(dynamic["version_map"][2]["name"], "VER_1")
+        self.assertEqual(dynamic["symbols"][1]["version"], "VER_1")
+        self.assertEqual(dynamic["symbols"][1]["version_kind"], "definition")
+
     def test_pt_dynamic_rejects_unmapped_dynamic_va(self):
         data = bytearray(0x100)
         data[:4] = b"\x7fELF"
