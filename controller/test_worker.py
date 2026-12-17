@@ -107,9 +107,10 @@ class WorkerTests(unittest.TestCase):
         struct.pack_into("<I", data, 28, 52)
         struct.pack_into("<HHHHHH", data, 40, 52, 32, 2, 40, 0, 0)
         struct.pack_into("<IIIIIIII", data, 52, 1, 0, 0x1000, 0, len(data), len(data), 6, 0x1000)
-        struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 72, 72, 6, 4)
+        struct.pack_into("<IIIIIIII", data, 84, 2, 0x100, 0x1100, 0, 96, 96, 6, 4)
         entries = [(5, 0x1180), (10, 6), (6, 0x11A0), (11, 16),
-                   (0x6FFFFEF5, 0x11C0), (23, 0x11E0), (2, 8), (20, 17), (0, 0)]
+                   (0x6FFFFEF5, 0x11C0), (17, 0x11E0), (18, 8), (19, 8),
+                   (23, 0x11E0), (2, 8), (20, 17), (0, 0)]
         for i, pair in enumerate(entries):
             struct.pack_into("<II", data, 0x100 + i * 8, *pair)
         data[0x180:0x186] = b"\0func\0"
@@ -130,6 +131,8 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(dynamic["relocations"][0]["symbol"], "func")
         self.assertEqual(dynamic["relocations"][0]["target_file_offset"], 0x200)
         self.assertEqual(dynamic["relocations"][0]["target_value"], 0x2223)
+        self.assertEqual(len(dynamic["relocations"]), 1)
+        self.assertEqual(dynamic["duplicate_relocation_count"], 1)
         self.assertTrue(dynamic["relocations"][0]["target_thumb"])
         self.assertTrue(dynamic["symbols"][1]["thumb"])
         self.assertEqual(dynamic["symbols"][1]["address"], 0x2222)
