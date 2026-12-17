@@ -385,5 +385,24 @@ class WorkerTests(unittest.TestCase):
                 {"file_path": str(p), "start_va": "0x1100", "size": 4, "mode": "thumb"})
             self.assertEqual(thumb_result["range"]["mode"], "thumb")
 
+
+    def test_symbol_branch_recovery_handles_stripped_symbol_table(self):
+        import tempfile
+        from pathlib import Path
+        blob = bytearray(0x180)
+        blob[:4] = bytes([0x7f]) + b"ELF"
+        blob[4], blob[5] = 1, 1
+        struct.pack_into("<HH", blob, 16, 3, 40)
+        struct.pack_into("<I", blob, 28, 52)
+        struct.pack_into("<HHHHHH", blob, 40, 52, 32, 1, 40, 0, 0)
+        struct.pack_into("<IIIIIIII", blob, 52, 1, 0, 0x1000, 0, len(blob), len(blob), 5, 0x1000)
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "stripped.so"
+            p.write_bytes(blob)
+            result = W["inspect_arm_symbol_branches"]({"file_path": str(p)})
+            self.assertEqual(result["function_count"], 0)
+            self.assertEqual(result["branch_count"], 0)
+            self.assertEqual(result["scanned_bytes"], 0)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
