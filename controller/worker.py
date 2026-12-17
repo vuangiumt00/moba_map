@@ -325,6 +325,64 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
     elif symtab_va is not None:
         warnings.append("DT_SYMTAB present but no safe symbol count source (DT_HASH/DT_GNU_HASH)")
 
+    # GNU symbol versioning: map versym indexes to verdef/vernaux names.
+    version_map = {}
+    version_warnings = []
+    verdef_va, verdef_num = one(0x6FFFFFFC), one(0x6FFFFFFD, 0)
+    if verdef_va is not None and verdef_num:
+        cur = verdef_va
+        for _ in range(min(verdef_num, 65536)):
+            off = va_to_file(cur, 20)
+            vd_version, vd_flags, vd_ndx, vd_cnt, vd_hash, vd_aux, vd_next = struct.unpack_from("<HHHHIII", data, off)
+            if vd_version != 1 or vd_cnt == 0:
+                version_warnings.append("Malformed DT_VERDEF record")
+                break
+            aux_off = va_to_file(cur + vd_aux, 8)
+            vda_name, vda_next = struct.unpack_from("<II", data, aux_off)
+            version_map[vd_ndx & 0x7FFF] = {"name": dynstr(vda_name), "kind": "definition", "flags": vd_flags}
+            if vd_next == 0:
+                break
+            cur += vd_next
+        else:
+            version_warnings.append("DT_VERDEF traversal reached safety limit")
+
+    verneed_va, verneed_num = one(0x6FFFFFFE), one(0x6FFFFFFF, 0)
+    if verneed_va is not None and verneed_num:
+        cur = verneed_va
+        for _ in range(min(verneed_num, 65536)):
+            off = va_to_file(cur, 16)
+            vn_version, vn_cnt, vn_file, vn_aux, vn_next = struct.unpack_from("<HHIII", data, off)
+            if vn_version != 1:
+                version_warnings.append("Unsupported DT_VERNEED version")
+                break
+            aux_va = cur + vn_aux
+            for _ in range(min(vn_cnt, 65536)):
+                aux_off = va_to_file(aux_va, 16)
+                vna_hash, vna_flags, vna_other, vna_name, vna_next = struct.unpack_from("<IHHII", data, aux_off)
+                version_map[vna_other & 0x7FFF] = {
+                    "name": dynstr(vna_name), "kind": "requirement",
+                    "library": dynstr(vn_file), "flags": vna_flags, "hash": vna_hash
+                }
+                if vna_next == 0:
+                    break
+                aux_va += vna_next
+            if vn_next == 0:
+                break
+            cur += vn_next
+        else:
+            version_warnings.append("DT_VERNEED traversal reached safety limit")
+
+    versym_va = one(0x6FFFFFF0)
+    if versym_va is not None and symbol_count is not None:
+        versym_off = va_to_file(versym_va, symbol_count * 2)
+        for idx, sym in enumerate(dynamic_symbols):
+            raw_version = struct.unpack_from("<H", data, versym_off + idx * 2)[0]
+            version_index = raw_version & 0x7FFF
+            sym["version_index"] = version_index
+            sym["version_hidden"] = bool(raw_version & 0x8000)
+            sym["version"] = version_map.get(version_index, {}).get("name")
+            sym["version_kind"] = version_map.get(version_index, {}).get("kind")
+
     relocations = []
     def parse_reloc_table(va, size, stride, rela, label):
         if va is None or not size:
@@ -368,6 +426,7 @@ def parse_elf32_dynamic(data: bytes, parsed: dict) -> dict:
         "needed": needed, "soname": soname, "rpath": rpath, "runpath": runpath,
         "symbol_count": symbol_count, "symbols": dynamic_symbols,
         "relocations": relocations, "warnings": warnings,
+        "version_map": version_map, "version_warnings": version_warnings,
         "pltgot": one(3), "init": one(12), "fini": one(13),
         "init_array": one(25), "init_arraysz": one(27),
         "fini_array": one(26), "fini_arraysz": one(28),
@@ -421,6 +480,8 @@ def inspect_elf_inventory(job: dict) -> dict:
                     "flags": dynamic.get("flags"), "flags_1": dynamic.get("flags_1"),
                     "symbol_count": dynamic.get("symbol_count"),
                     "symbols_recovered": len(dynamic.get("symbols", [])),
+                    "symbol_versions": dynamic.get("version_map", {}),
+                    "version_warnings": dynamic.get("version_warnings", []),
                     "relocations": dynamic.get("relocations", []),
                     "warnings": dynamic.get("warnings", [])},
         "note": "Combines section headers with PT_DYNAMIC recovery; dynamic metadata remains available when section headers are stripped."
