@@ -527,6 +527,124 @@ def inspect_elf_inventory(job: dict) -> dict:
         "note": "Combines section headers with PT_DYNAMIC recovery; dynamic metadata remains available when section headers are stripped."
     }
 
+
+def decode_arm_branch(data: bytes, offset: int, address: int, mode: str) -> dict | None:
+    """Decode only documented direct branch encodings; return None for other instructions."""
+    if mode == "arm":
+        if offset < 0 or offset + 4 > len(data) or address & 3:
+            raise ValueError("ARM instruction is truncated or misaligned")
+        insn = struct.unpack_from("<I", data, offset)[0]
+        # ARM BLX (immediate): cond=1111, bits[27:25]=101; H is bit 24.
+        if (insn & 0xFE000000) == 0xFA000000:
+            imm24 = insn & 0x00FFFFFF
+            imm = (imm24 << 2) | ((insn >> 23) & 0x2)
+            if imm & (1 << 25):
+                imm -= 1 << 26
+            target = address + 8 + imm
+            return {"address": address, "instruction": f"0x{insn:08X}",
+                    "encoding": "ARM_BLX_IMM", "mnemonic": "blx",
+                    "target": target & ~1, "target_mode": "thumb", "link": True}
+        # B/BL immediate, condition field other than 0xF.
+        if (insn & 0x0E000000) == 0x0A000000 and (insn >> 28) != 0xF:
+            imm = insn & 0x00FFFFFF
+            if imm & 0x00800000:
+                imm -= 1 << 24
+            target = address + 8 + (imm << 2)
+            link = bool(insn & (1 << 24))
+            cond = (insn >> 28) & 0xF
+            return {"address": address, "instruction": f"0x{insn:08X}",
+                    "encoding": "ARM_B_BL_IMM", "mnemonic": "bl" if link else "b",
+                    "condition": cond, "target": target & ~3,
+                    "target_mode": "arm", "link": link}
+        return None
+    if mode == "thumb":
+        if offset < 0 or offset + 2 > len(data) or address & 1:
+            raise ValueError("Thumb instruction is truncated or misaligned")
+        hw = struct.unpack_from("<H", data, offset)[0]
+        # 16-bit unconditional B T2.
+        if (hw & 0xF800) == 0xE000:
+            imm = hw & 0x07FF
+            if imm & 0x0400:
+                imm -= 0x0800
+            target = address + 4 + (imm << 1)
+            return {"address": address, "instruction": f"0x{hw:04X}",
+                    "encoding": "THUMB16_B", "mnemonic": "b",
+                    "target": target & ~1, "target_mode": "thumb", "link": False}
+        # 16-bit conditional B; 0xE/0xF are not conditional branch conditions.
+        if (hw & 0xF000) == 0xD000 and ((hw >> 8) & 0xF) < 0xE:
+            imm = hw & 0xFF
+            if imm & 0x80:
+                imm -= 0x100
+            target = address + 4 + (imm << 1)
+            return {"address": address, "instruction": f"0x{hw:04X}",
+                    "encoding": "THUMB16_B_COND", "mnemonic": "b.cond",
+                    "condition": (hw >> 8) & 0xF, "target": target & ~1,
+                    "target_mode": "thumb", "link": False}
+        return None
+    raise ValueError("mode must be 'arm' or 'thumb'")
+
+
+def inspect_arm_branches(job: dict) -> dict:
+    """Linear-scan a caller-selected executable range in one explicit ARM/Thumb state."""
+    path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
+    if not path.is_file():
+        raise FileNotFoundError(f"ELF not found: {path}")
+    mode = str(job.get("mode", "")).lower()
+    if mode not in ("arm", "thumb"):
+        raise ValueError("job.mode must explicitly be 'arm' or 'thumb'")
+    start_va = int(str(job.get("start_va", "")), 0)
+    size = int(job.get("size", 0))
+    if size <= 0 or size > 65536:
+        raise ValueError("size must be between 1 and 65536 bytes")
+    alignment = 4 if mode == "arm" else 2
+    if start_va % alignment or size % alignment:
+        raise ValueError(f"{mode} range start and size must be {alignment}-byte aligned")
+    data = path.read_bytes()
+    parsed = parse_elf32(data)
+    if parsed.get("machine") != 40:
+        raise ValueError("branch scanner currently supports ELF machine ARM (40) only")
+    off = va_to_offset(data, start_va)
+    end_va = start_va + size
+    executable = [p for p in parsed["program_headers"]
+                  if p["type"] == 1 and (p["flags"] & 1)
+                  and p["vaddr"] <= start_va
+                  and end_va <= p["vaddr"] + p["filesz"]]
+    if not executable:
+        raise ValueError("requested range is not wholly inside one file-backed executable PT_LOAD")
+    if off + size > len(data):
+        raise ValueError("requested range exceeds file bounds")
+    step = alignment
+    branches = []
+    unknown_wide_thumb = 0
+    pos = 0
+    while pos < size:
+        if mode == "thumb":
+            hw = struct.unpack_from("<H", data, off + pos)[0]
+            # Do not decode the two halfwords of a Thumb-2 instruction independently.
+            if (hw & 0xF800) in (0xE800, 0xF000, 0xF800):
+                unknown_wide_thumb += 1
+                pos += 4
+                continue
+        branch = decode_arm_branch(data, off + pos, start_va + pos, mode)
+        if branch is not None:
+            branch["file_offset"] = f"0x{off + pos:X}"
+            branches.append(branch)
+        pos += step
+    return {
+        "task": "inspect_arm_branches", "file": str(path),
+        "size": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+        "range": {"start_va": f"0x{start_va:08X}", "size": size,
+                  "file_offset": f"0x{off:X}", "mode": mode},
+        "branch_count": len(branches), "branches": branches,
+        "skipped_thumb32_instruction_count": unknown_wide_thumb,
+        "limitations": [
+            "Only ARM B/BL, ARM BLX immediate, Thumb-16 B and conditional B are decoded.",
+            "Thumb-2 branches, indirect branches, computed targets, literal pools and data/code ambiguity are not resolved.",
+            "Linear scan assumes the caller-selected range is code in one instruction-set state."
+        ]
+    }
+
+
 def inspect_elf_va(job: dict) -> dict:
     path = Path(job.get("file_path") or os.environ.get("LQ_SO_PATH", str(DEFAULT_SO)))
     va = int(str(job.get("va", "0xCEC98")), 0)
@@ -640,7 +758,7 @@ def inspect_reloc_xrefs(job: dict) -> dict:
         "note": "Raw 32-bit literal matches only; does not detect ARM/Thumb PC-relative, ADR, MOVW/MOVT, or computed references."
     }
 
-HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs, "inspect_elf_inventory": inspect_elf_inventory}
+HANDLERS = {"inspect_elf_va": inspect_elf_va, "inspect_reloc_xrefs": inspect_reloc_xrefs, "inspect_elf_inventory": inspect_elf_inventory, "inspect_arm_branches": inspect_arm_branches}
 
 def persist_runtime_state(job_id: str, status: str, detail: str = ""):
     """Best-effort durable heartbeat/checkpoint; Drive survives Colab runtime resets."""
